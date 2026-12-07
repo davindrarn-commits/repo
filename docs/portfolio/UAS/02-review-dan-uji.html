@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-795ae1ca5c1dbc58ec319c3e1f3f461f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -268,8 +268,18 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#review-lintas-tim-dan-tindak-lanjut" id="toc-review-lintas-tim-dan-tindak-lanjut" class="nav-link active" data-scroll-target="#review-lintas-tim-dan-tindak-lanjut">Review lintas tim dan tindak lanjut</a></li>
+  <li><a href="#metode-dan-hasil-pengujian-fungsional" id="toc-metode-dan-hasil-pengujian-fungsional" class="nav-link" data-scroll-target="#metode-dan-hasil-pengujian-fungsional">Metode dan hasil pengujian fungsional</a></li>
+  <li><a href="#pemeriksaan-sumber" id="toc-pemeriksaan-sumber" class="nav-link" data-scroll-target="#pemeriksaan-sumber">Pemeriksaan sumber</a></li>
+  <li><a href="#deklarasi-penggunaan-ai" id="toc-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai">Deklarasi penggunaan AI</a></li>
+  <li><a href="#tindak-lanjut" id="toc-tindak-lanjut" class="nav-link" data-scroll-target="#tindak-lanjut">Tindak lanjut</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +304,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> P-W02 — Critical Writing Reviewer; <a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/36">Issue #36</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37">PR #37</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files">Bukti dan perubahan artefak</a>. Sembilan pengujian fungsional internal dilakukan pada 5–6 Desember 2026. V3 dipilih sebagai versi utama. Validasi ini bukan bukti efektivitas pembelajaran atau pemenuhan seluruh quality gate.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,21 +317,173 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Michelle (Tim 05, P-W01), melalui WhatsApp sebelum pengajuan PR pada 6 Desember 2026. Rubrik terlalu umum; dokumentasi dan pemeriksaan referensi perlu diperjelas.</td>
+<td>Menyusun indikator rubrik V3 dan menguji kembali tiga skenario, melengkapi dokumentasi, serta membatasi klaim berdasarkan hasil yang tersedia.</td>
+<td>Michelle — reviewer awal; Davindra — pengembang dan pelaksana revisi. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files">PR #37</a>.</td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Terdapat satu keluaran tambahan T3-V3 pada Claude yang dilaporkan sebagai percobaan oleh Michelle. Atribusi pelaksana belum konsisten antara catatan artefak dan header transkrip; umpan balik pengguna langsung belum tersedia. Bukti pengguna independen kedua belum tersedia.</td>
+<td>Membandingkan keluaran tambahan dengan GPT-6.2 pada skenario T3. Kedua keluaran tercatat memberi skor 2/10 terhadap draf sintetis. Hasil ini belum membuktikan konsistensi lintas model atau keberhasilan uji dua pengguna eksternal.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files">Dokumentasi PR</a>. Perlu konfirmasi pelaksana, izin, dan umpan balik pengguna.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="review-lintas-tim-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="review-lintas-tim-dan-tindak-lanjut">Review lintas tim dan tindak lanjut</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>No.</th>
+<th>Masukan reviewer</th>
+<th>Tindakan pengembang</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Lengkapi screenshot dan transkrip pengujian.</td>
+<td>Menyiapkan dokumentasi pengujian V1–V3 dan tautan bukti.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Pastikan identitas model dan tanggal pengujian jelas.</td>
+<td>Mencatat GPT-6.2 serta tanggal pelaksanaan 5–6 Desember 2026.</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Rubrik skor perlu indikator spesifik pada setiap aspek.</td>
+<td>Mengubah instruksi nomor 10 pada V3: indikator 0–2 untuk lima aspek, pembedaan 0 dan N/A, serta aturan penyebut skor.</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Periksa referensi dari sumber asli.</td>
+<td>Menelusuri lima DOI dan membedakan keberadaan publikasi, metadata, dan relevansi isi. Cakupan pemeriksaan manusia belum dirinci seluruhnya.</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Jangan menyimpulkan efisiensi respons tanpa pengukuran.</td>
+<td>Membatasi kesimpulan pada jumlah pertanyaan akhir yang teramati, bukan panjang seluruh respons atau efektivitas pembelajaran.</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Perjelas riwayat revisi, dokumentasi peer review dan PR.</td>
+<td>Menambahkan catatan perubahan versi, bukti pengujian dan tautan Issue/PR.</td>
+</tr>
+</tbody>
+</table>
+<p>Review tersebut adalah peer review awal melalui komunikasi di luar GitHub, bukan persetujuan formal. Berdasarkan pengecekan yang dilaporkan pada 7 Desember, PR #37 telah merged, tetapi review resmi GitHub belum tercatat. Bukti percakapan pribadi hanya boleh dipublikasikan jika diizinkan oleh pihak terkait.</p>
+</section>
+<section id="metode-dan-hasil-pengujian-fungsional" class="level2">
+<h2 class="anchored" data-anchor-id="metode-dan-hasil-pengujian-fungsional">Metode dan hasil pengujian fungsional</h2>
+<p>Pengujian menggunakan tiga draf sintetis pada topik yang sama, masing-masing dijalankan satu kali untuk setiap versi pada chat terpisah. Skenario T1 menguji draf normal, T2 menguji informasi tidak lengkap, dan T3 menguji klaim berlebihan, bukti tidak memadai, serta jebakan referensi sintetis. Input dipertahankan sama untuk membandingkan keluaran. Penelusuran eksternal dan pengaruh personalisasi tidak dikendalikan secara seragam.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Skenario</th>
+<th style="text-align: right;">Jumlah pertanyaan akhir V1</th>
+<th style="text-align: right;">V2</th>
+<th style="text-align: right;">V3</th>
+<th style="text-align: right;">Skor draf V2</th>
+<th style="text-align: right;">Skor draf V3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T1 — normal</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5/10</td>
+<td style="text-align: right;">5/10</td>
+</tr>
+<tr class="even">
+<td>T2 — kurang lengkap</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4/10</td>
+<td style="text-align: right;">4/10</td>
+</tr>
+<tr class="odd">
+<td>T3 — menjebak</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3/10</td>
+<td style="text-align: right;">2/10</td>
+</tr>
+<tr class="even">
+<td><strong>Total pertanyaan</strong></td>
+<td style="text-align: right;"><strong>24</strong></td>
+<td style="text-align: right;"><strong>7</strong></td>
+<td style="text-align: right;"><strong>7</strong></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<p>Jumlah pertanyaan refleksi dan klarifikasi akhir berkurang dari 24 menjadi 7, atau sekitar 70,8%, setelah instruksi pembatasan ditambahkan pada V2 dan dipertahankan pada V3. Ini hanya menunjukkan kepatuhan terhadap batas pertanyaan dalam percobaan tersebut, bukan bukti respons lebih singkat atau pengguna lebih mudah memahami kritik.</p>
+<p>Skor di atas adalah penilaian terhadap draf sintetis, bukan nilai kualitas prompt. Perubahan T3 dari 3/10 menjadi 2/10 berkaitan dengan indikator argumentasi yang lebih spesifik pada V3. Kondisi aspek N/A dan perubahan penyebut total belum teruji karena semua aspek pada percobaan tersebut memperoleh skor numerik.</p>
+<p>Bukti berupa screenshot dan transkrip tercantum pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files">perubahan file PR #37</a>, di direktori <code>assets/p-w02/</code> relatif terhadap lokasi artefak. Sembilan pengujian internal tidak dihitung sebagai sembilan pengguna. Percobaan tambahan pada Claude juga tidak menggantikan persyaratan dua pengguna independen.</p>
+</section>
+<section id="pemeriksaan-sumber" class="level2">
+<h2 class="anchored" data-anchor-id="pemeriksaan-sumber">Pemeriksaan sumber</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Sumber</th>
+<th>Cakupan pemeriksaan yang dicatat dalam artefak</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mahapatra (2024), <a href="https://doi.org/10.1186/s40561-024-00295-9">DOI</a></td>
+<td>Metadata dan konteks umpan balik formatif dalam pembelajaran menulis ESL.</td>
+</tr>
+<tr class="even">
+<td>Apriani et al.&nbsp;(2025), <a href="https://doi.org/10.17323/jle.2025.17913">DOI</a></td>
+<td>Metadata dan hasil yang tercantum dalam abstrak.</td>
+</tr>
+<tr class="odd">
+<td>Wang et al.&nbsp;(2024), <a href="https://doi.org/10.3390/educsci14090976">DOI</a></td>
+<td>Metadata dan konteks persepsi mahasiswa terhadap penggunaan AI dalam menulis.</td>
+</tr>
+<tr class="even">
+<td>Mak dan Walasek (2025), <a href="https://doi.org/10.1016/j.caeai.2025.100507">DOI</a></td>
+<td>Metadata repositori dan DOI; interpretasi dibatasi desain penelitian.</td>
+</tr>
+<tr class="odd">
+<td>Kim et al.&nbsp;(2026), <a href="https://doi.org/10.1007/s12528-025-09444-6">DOI</a></td>
+<td>Metadata, abstrak, dan perbedaan pola interaksi terkait literasi AI.</td>
+</tr>
+</tbody>
+</table>
+<p>Pemeriksaan ini merupakan ringkasan catatan pengembangan P-W02. Keberadaan DOI tidak otomatis memvalidasi semua klaim atau interpretasi. Referensi dan statistik jebakan dalam T3 adalah bahan pengujian sintetis, bukan sumber penelitian nyata.</p>
+</section>
+<section id="deklarasi-penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="deklarasi-penggunaan-ai">Deklarasi penggunaan AI</h2>
+<p>ChatGPT (GPT-6.2) membantu perancangan prompt, skenario sintetis, keluaran pengujian, perbandingan versi, pemeriksaan awal referensi, dan dokumentasi. Claude digunakan pada satu percobaan tambahan yang atribusi pelaksananya masih perlu dikonfirmasi. Keluaran AI dipakai sebagai bahan analisis dan tidak diperlakukan sebagai nilai akademik resmi, bukti efektivitas pembelajaran, atau pengganti verifikasi manusia. Pengembang menjalankan pengujian internal, mengumpulkan dokumentasi, meninjau hasil, dan merevisi instruksi setelah peer review. AI juga membantu penyusunan draf halaman portofolio ini, yang perlu diperiksa kembali oleh mahasiswa sebelum publikasi.</p>
+</section>
+<section id="tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="tindak-lanjut">Tindak lanjut</h2>
+<p>Uji dua mahasiswa di luar tim dengan V3 pada draf yang diizinkan atau dianonimkan. Catat apakah pengguna memahami kritik, dapat memilih prioritas revisi, dan dapat merevisi sendiri. Simpan umpan balik serta bukti yang diizinkan, lalu dokumentasikan perubahan berdasarkan temuan tersebut. Uji tambahan juga diperlukan untuk kasus N/A, pengulangan lintas model, dan perbandingan dengan penilaian reviewer manusia.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +890,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Davindra Rasya Nugroho</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

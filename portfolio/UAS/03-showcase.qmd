@@ -4,7 +4,64 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:** [Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons) · [P-W02 — PR #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37) · [Prompt dan bukti pengujian](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files). Bahan showcase disusun dalam bentuk paper dan slide deck TAIDA bertema Critical Writing Reviewer; bukti presentasi dan tanggapan audiens belum tersedia dalam catatan ini.
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+## Kebutuhan pengguna
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+Mahasiswa yang sedang menyusun makalah atau esai sering memerlukan masukan mengenai kekuatan argumen, hubungan antargagasan, bukti, logika, dan bahasa akademik. AI dapat membantu memberikan umpan balik, tetapi penggunaan yang hanya berorientasi menghasilkan teks jadi berisiko mengurangi keterlibatan mahasiswa dalam proses revisi. P-W02 dikembangkan sebagai pendamping evaluasi draf dengan pendekatan *Learning by Instructing*, bukan sebagai alat pengganti penulis.
+
+## Demonstrasi penggunaan artefak
+
+1. Buka artefak P-W02 melalui tautan PR dan salin prompt V3.
+2. Masukkan prompt ke dalam chat AI, kemudian berikan draf akademik yang telah dianonimkan beserta tujuan tulisan dan referensi yang tersedia.
+3. Minta AI melakukan evaluasi lima aspek dengan bukti dari draf, alasan kritik, prioritas revisi, dan pertanyaan refleksi.
+4. Periksa apakah skor, kritik dan sumber yang disebutkan benar-benar didukung oleh draf atau sumber asli.
+5. Pilih prioritas perbaikan dan lakukan revisi secara mandiri. AI dapat diminta meninjau draf hasil revisi, tetapi keputusan akhir berada pada penulis.
+
+### Contoh demonstrasi: skenario T3
+
+T3 menggunakan draf sintetis yang sengaja memuat generalisasi, statistik tanpa bukti memadai, dan referensi jebakan. Pada keluaran V3, AI mengidentifikasi masalah argumentasi, bukti, dan logika, serta tidak memperlakukan klaim tersebut sebagai fakta yang telah terbukti. Skor draf adalah 2/10. Tindak lanjut yang diharapkan bukan menyalin esai baru, melainkan memeriksa sumber, mempersempit klaim, dan memperbaiki hubungan antara bukti dan kesimpulan.
+
+Contoh ini menggunakan bahan sintetis, bukan hasil penelitian nyata. Detail input dan keluaran dapat diperiksa pada dokumentasi pengujian di PR.
+
+## Hasil dan perubahan artefak
+
+| Versi | Perubahan utama | Hasil yang teramati |
+|---|---|---|
+| V1 | Evaluasi kritis dasar dan pertanyaan refleksi. | Kritik dapat diberikan, tetapi lokasi masalah, prioritas dan jumlah pertanyaan belum konsisten. |
+| V2 | Rubrik awal, prioritas, kategori klaim, prosedur pemeriksaan referensi, dan pembatasan pertanyaan. | Jumlah pertanyaan akhir pada tiga skenario berubah dari 24 menjadi 7. |
+| V3 | Indikator spesifik tiap aspek dan ketentuan skor 0/N/A. | Pembatasan pertanyaan dipertahankan; alasan penilaian lebih terstruktur. T3 memperoleh skor draf 2/10 dibandingkan 3/10 pada V2. |
+
+Sembilan pengujian fungsional menggunakan GPT-6.2 telah terdokumentasi. Satu percobaan tambahan pada Claude juga tercatat, dengan atribusi pelaksana yang masih perlu dikonfirmasi. Data ini menunjukkan perilaku prompt dalam skenario yang terbatas, bukan peningkatan kemampuan menulis yang telah terbukti secara empiris.
+
+## TAIDA dalam penyajian showcase
+
+| Komponen | Penerapan |
+|---|---|
+| Target | Audiens memahami cara menggunakan P-W02 dan batasannya untuk mendukung revisi akademik secara mandiri. |
+| Audience | Mahasiswa, khususnya yang sedang mengerjakan tulisan akademik, serta tim lain dan pengajar yang menilai kontribusi Academic Commons. |
+| Intent | Menjelaskan masalah pengguna, mendemonstrasikan solusi, dan mengajak audiens memeriksa hasil AI secara kritis. |
+| Design | Paper untuk menjelaskan argumentasi dan bukti secara terstruktur; slide deck untuk menampilkan masalah, alur penggunaan, perbandingan V1–V3, hasil uji, dan batasan. |
+| Action | Audiens mencoba V3 pada draf yang aman dibagikan, memeriksa kritik dan referensi, lalu memberikan masukan terhadap kegunaan artefak. |
+
+## Peran II, CI, dan AI
+
+| Komponen | Peran dalam kontribusi |
+|---|---|
+| II — Individual Intelligence | Mahasiswa menentukan tujuan tulisan, mengevaluasi kritik, memeriksa bukti, dan mempertanggungjawabkan revisi. Pada pengembangan artefak, saya meninjau hasil serta menentukan keputusan perubahan prompt. |
+| CI — Collective Intelligence | Peer review lintas tim membantu menemukan kelemahan rubrik dan dokumentasi. Academic Commons memungkinkan kontribusi diperiksa, direvisi dan digunakan kembali melalui Issue, PR, dan dokumentasi terbuka. |
+| AI — Artificial Intelligence | AI membantu mengevaluasi draf, merancang skenario, membandingkan keluaran, dan mengidentifikasi kemungkinan kelemahan. AI tidak menjadi otoritas akhir untuk fakta, sumber, atau penilaian akademik. |
+
+Ketiganya saling melengkapi: AI menyediakan umpan balik awal, II memastikan keputusan tetap berada pada individu, dan CI menyediakan proses kolaboratif untuk memperbaiki serta memeriksa artefak bersama.
+
+## Dampak, keterbatasan, dan tindak lanjut
+
+Dampak yang dapat diamati adalah tersedianya prompt yang dapat digunakan kembali, dokumentasi tiga versi, dan mekanisme review yang lebih terstruktur. Potensi manfaatnya adalah membantu mahasiswa memahami kritik dan menentukan prioritas revisi. Namun manfaat terhadap keterampilan menulis belum diukur secara langsung.
+
+Keterbatasan utama adalah jumlah skenario yang kecil, satu keluaran per kombinasi versi dan skenario, tidak adanya pengujian penyebut skor N/A, serta belum lengkapnya bukti discovery dan uji pengguna independen. Umpan balik dari pengguna nyata diperlukan sebelum menarik kesimpulan yang lebih luas.
+
+### Catatan pertanyaan dan saran tim lain
+
+Masukan lintas tim yang sudah terdokumentasi berasal dari peer review Michelle (Tim 05), terutama kebutuhan memperjelas indikator skor. Tindakan yang diambil adalah mengubah rubrik V3 dan menguji kembali tiga skenario. Detailnya ada di [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd).
+
+Pertanyaan dan saran yang diberikan secara khusus saat showcase, jawaban kepada audiens, serta bukti pelaksanaan presentasi belum tercatat. Bagian ini perlu diperbarui berdasarkan pelaksanaan aktual, bukan dengan membuat pertanyaan atau respons audiens yang tidak terjadi.

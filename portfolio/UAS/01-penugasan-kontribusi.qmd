@@ -4,11 +4,48 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
+**Tim, tema, periode dan tautan repo resmi:** Tim 06 — AI for Academic Writing; periode pengembangan dan pengujian yang terdokumentasi 5–7 Desember 2026. [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons).
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+## Identifikasi kontribusi
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| P-W02 — Critical Writing Reviewer | Mahasiswa membutuhkan umpan balik yang menjelaskan kelemahan draf, alasan kritik, kualitas bukti, serta langkah revisi tanpa mengambil alih penulisan. Kebutuhan ini menjadi dasar rancangan prompt dan tiga skenario uji. Hasil discovery minimal tiga calon pengguna per tim belum tersedia dalam dokumentasi individu ini. | Davindra Rasya Nugroho — pengembang template prompt, pengujian, revisi dan dokumentasi. Pembagian tugas anggota lainnya dijelaskan di bawah. | [Issue #36](https://github.com/azral1962/kipp-triune-academic-commons/issues/36) · [PR #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37) | V3 selesai dikembangkan dan diuji secara fungsional; masukan peer review awal ditindaklanjuti. PR telah merged. review resmi GitHub belum tercatat dan status artefak masih draft dalam naskah yang tersedia. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+## Pembagian tugas Tim 06
+
+| Anggota | Peran berdasarkan pembagian tugas tim |
+|---|---|
+| Rijal Kholis Al-Ausath | Ketua tim dan studi kasus |
+| Kezia Caren Cahyadi | Studi kasus |
+| Muhammad Rizqi Azhar | Materi konsep |
+| Omerio Orlando Manalu | Tutorial praktik |
+| Davindra Rasya Nugroho | Template Prompt AI — P-W02 Critical Writing Reviewer |
+
+Tabel tersebut menunjukkan pembagian tanggung jawab tim, bukan klaim bahwa seluruh pekerjaan anggota telah selesai. Halaman ini berfokus pada kontribusi individu saya.
+
+## Kontribusi individu
+
+Saya mengembangkan artefak P-W02, yaitu prompt untuk membantu mahasiswa mengevaluasi tulisan akademik melalui pendekatan *Learning by Instructing*. Pengguna tetap menjadi penulis utama, sedangkan AI memberikan kritik, alasan dan arahan revisi.
+
+Pekerjaan yang saya lakukan meliputi:
+
+- Menyusun prompt awal (V1) dengan lima aspek evaluasi: argumentasi, koherensi, bukti dan sitasi, logika, serta bahasa akademik.
+- Mengembangkan V2 dengan prioritas revisi, status klaim, prosedur pemeriksaan sumber, rubrik awal, dan pembatasan pertanyaan refleksi.
+- Menindaklanjuti peer review lintas tim dengan menyusun V3 yang memperjelas indikator skor 0–2, kondisi N/A, dan cara menghitung total skor.
+- Menjalankan sembilan percobaan internal menggunakan tiga skenario yang sama pada tiga versi prompt; menyusun dokumentasi screenshot, transkrip, dan catatan evaluasi.
+- Mengajukan kontribusi melalui Issue #36 dan PR #37, serta memperbarui dokumentasi untuk kebutuhan pemeriksaan dan integrasi ke repositori bersama.
+
+## Bukti kontribusi
+
+- [Repositori resmi Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons)
+- [Issue #36 — P-W02](https://github.com/azral1962/kipp-triune-academic-commons/issues/36)
+- [PR #37 — Critical Writing Reviewer](https://github.com/azral1962/kipp-triune-academic-commons/pull/37)
+- [Perubahan file dalam PR](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files)
+- [Riwayat commit PR](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/commits)
+
+Lokasi artefak: `topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd`. Bukti pengujian tersedia melalui dokumentasi perubahan PR.
+
+## Kendala dan pekerjaan lanjutan
+
+Discovery tiga calon pengguna merupakan ketentuan tingkat tim. Saya belum memiliki catatan wawancara atau temuan aktual yang dapat dikutip, sehingga tidak menganggap tiga skenario sintetis sebagai tiga calon pengguna. Selain itu, status merged pada PR tidak otomatis membuktikan bahwa review resmi, seluruh quality gate, atau uji pengguna independen telah terpenuhi. Bukti dan konfirmasi yang masih kurang perlu dilengkapi sebelum kontribusi dinyatakan tervalidasi sepenuhnya.

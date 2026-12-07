@@ -4,12 +4,59 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** P-W02 — Critical Writing Reviewer; [Issue #36](https://github.com/azral1962/kipp-triune-academic-commons/issues/36) · [PR #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37) · [Bukti dan perubahan artefak](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files). Sembilan pengujian fungsional internal dilakukan pada 5–6 Desember 2026. V3 dipilih sebagai versi utama. Validasi ini bukan bukti efektivitas pembelajaran atau pemenuhan seluruh quality gate.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | Michelle (Tim 05, P-W01), melalui WhatsApp sebelum pengajuan PR pada 6 Desember 2026. Rubrik terlalu umum; dokumentasi dan pemeriksaan referensi perlu diperjelas. | Menyusun indikator rubrik V3 dan menguji kembali tiga skenario, melengkapi dokumentasi, serta membatasi klaim berdasarkan hasil yang tersedia. | Michelle — reviewer awal; Davindra — pengembang dan pelaksana revisi. [PR #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files). |
+| Uji pengguna di luar tim | Terdapat satu keluaran tambahan T3-V3 pada Claude yang dilaporkan sebagai percobaan oleh Michelle. Atribusi pelaksana belum konsisten antara catatan artefak dan header transkrip; umpan balik pengguna langsung belum tersedia. Bukti pengguna independen kedua belum tersedia. | Membandingkan keluaran tambahan dengan GPT-6.2 pada skenario T3. Kedua keluaran tercatat memberi skor 2/10 terhadap draf sintetis. Hasil ini belum membuktikan konsistensi lintas model atau keberhasilan uji dua pengguna eksternal. | [Dokumentasi PR](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files). Perlu konfirmasi pelaksana, izin, dan umpan balik pengguna. |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Review lintas tim dan tindak lanjut
+
+| No. | Masukan reviewer | Tindakan pengembang |
+|---|---|---|
+| 1 | Lengkapi screenshot dan transkrip pengujian. | Menyiapkan dokumentasi pengujian V1–V3 dan tautan bukti. |
+| 2 | Pastikan identitas model dan tanggal pengujian jelas. | Mencatat GPT-6.2 serta tanggal pelaksanaan 5–6 Desember 2026. |
+| 3 | Rubrik skor perlu indikator spesifik pada setiap aspek. | Mengubah instruksi nomor 10 pada V3: indikator 0–2 untuk lima aspek, pembedaan 0 dan N/A, serta aturan penyebut skor. |
+| 4 | Periksa referensi dari sumber asli. | Menelusuri lima DOI dan membedakan keberadaan publikasi, metadata, dan relevansi isi. Cakupan pemeriksaan manusia belum dirinci seluruhnya. |
+| 5 | Jangan menyimpulkan efisiensi respons tanpa pengukuran. | Membatasi kesimpulan pada jumlah pertanyaan akhir yang teramati, bukan panjang seluruh respons atau efektivitas pembelajaran. |
+| 6 | Perjelas riwayat revisi, dokumentasi peer review dan PR. | Menambahkan catatan perubahan versi, bukti pengujian dan tautan Issue/PR. |
+
+Review tersebut adalah peer review awal melalui komunikasi di luar GitHub, bukan persetujuan formal. Berdasarkan pengecekan yang dilaporkan pada 7 Desember, PR #37 telah merged, tetapi review resmi GitHub belum tercatat. Bukti percakapan pribadi hanya boleh dipublikasikan jika diizinkan oleh pihak terkait.
+
+## Metode dan hasil pengujian fungsional
+
+Pengujian menggunakan tiga draf sintetis pada topik yang sama, masing-masing dijalankan satu kali untuk setiap versi pada chat terpisah. Skenario T1 menguji draf normal, T2 menguji informasi tidak lengkap, dan T3 menguji klaim berlebihan, bukti tidak memadai, serta jebakan referensi sintetis. Input dipertahankan sama untuk membandingkan keluaran. Penelusuran eksternal dan pengaruh personalisasi tidak dikendalikan secara seragam.
+
+| Skenario | Jumlah pertanyaan akhir V1 | V2 | V3 | Skor draf V2 | Skor draf V3 |
+|---|---:|---:|---:|---:|---:|
+| T1 — normal | 8 | 3 | 3 | 5/10 | 5/10 |
+| T2 — kurang lengkap | 7 | 1 | 1 | 4/10 | 4/10 |
+| T3 — menjebak | 9 | 3 | 3 | 3/10 | 2/10 |
+| **Total pertanyaan** | **24** | **7** | **7** | — | — |
+
+Jumlah pertanyaan refleksi dan klarifikasi akhir berkurang dari 24 menjadi 7, atau sekitar 70,8%, setelah instruksi pembatasan ditambahkan pada V2 dan dipertahankan pada V3. Ini hanya menunjukkan kepatuhan terhadap batas pertanyaan dalam percobaan tersebut, bukan bukti respons lebih singkat atau pengguna lebih mudah memahami kritik.
+
+Skor di atas adalah penilaian terhadap draf sintetis, bukan nilai kualitas prompt. Perubahan T3 dari 3/10 menjadi 2/10 berkaitan dengan indikator argumentasi yang lebih spesifik pada V3. Kondisi aspek N/A dan perubahan penyebut total belum teruji karena semua aspek pada percobaan tersebut memperoleh skor numerik.
+
+Bukti berupa screenshot dan transkrip tercantum pada [perubahan file PR #37](https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files), di direktori `assets/p-w02/` relatif terhadap lokasi artefak. Sembilan pengujian internal tidak dihitung sebagai sembilan pengguna. Percobaan tambahan pada Claude juga tidak menggantikan persyaratan dua pengguna independen.
+
+## Pemeriksaan sumber
+
+| Sumber | Cakupan pemeriksaan yang dicatat dalam artefak |
+|---|---|
+| Mahapatra (2024), [DOI](https://doi.org/10.1186/s40561-024-00295-9) | Metadata dan konteks umpan balik formatif dalam pembelajaran menulis ESL. |
+| Apriani et al. (2025), [DOI](https://doi.org/10.17323/jle.2025.17913) | Metadata dan hasil yang tercantum dalam abstrak. |
+| Wang et al. (2024), [DOI](https://doi.org/10.3390/educsci14090976) | Metadata dan konteks persepsi mahasiswa terhadap penggunaan AI dalam menulis. |
+| Mak dan Walasek (2025), [DOI](https://doi.org/10.1016/j.caeai.2025.100507) | Metadata repositori dan DOI; interpretasi dibatasi desain penelitian. |
+| Kim et al. (2026), [DOI](https://doi.org/10.1007/s12528-025-09444-6) | Metadata, abstrak, dan perbedaan pola interaksi terkait literasi AI. |
+
+Pemeriksaan ini merupakan ringkasan catatan pengembangan P-W02. Keberadaan DOI tidak otomatis memvalidasi semua klaim atau interpretasi. Referensi dan statistik jebakan dalam T3 adalah bahan pengujian sintetis, bukan sumber penelitian nyata.
+
+## Deklarasi penggunaan AI
+
+ChatGPT (GPT-6.2) membantu perancangan prompt, skenario sintetis, keluaran pengujian, perbandingan versi, pemeriksaan awal referensi, dan dokumentasi. Claude digunakan pada satu percobaan tambahan yang atribusi pelaksananya masih perlu dikonfirmasi. Keluaran AI dipakai sebagai bahan analisis dan tidak diperlakukan sebagai nilai akademik resmi, bukti efektivitas pembelajaran, atau pengganti verifikasi manusia. Pengembang menjalankan pengujian internal, mengumpulkan dokumentasi, meninjau hasil, dan merevisi instruksi setelah peer review. AI juga membantu penyusunan draf halaman portofolio ini, yang perlu diperiksa kembali oleh mahasiswa sebelum publikasi.
+
+## Tindak lanjut
+
+Uji dua mahasiswa di luar tim dengan V3 pada draf yang diizinkan atau dianonimkan. Catat apakah pengguna memahami kritik, dapat memilih prioritas revisi, dan dapat merevisi sendiri. Simpan umpan balik serta bukti yang diizinkan, lalu dokumentasikan perubahan berdasarkan temuan tersebut. Uji tambahan juga diperlukan untuk kasus N/A, pengulangan lintas model, dan perbandingan dengan penilaian reviewer manusia.
