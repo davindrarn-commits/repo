@@ -1146,29 +1146,51 @@
     "href": "portfolio/week-14.html#evidence-wajib",
     "title": "AI-Mediated Communication Design",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPersons, characters, objective, dan state.\nAI role, prompt/output, serta human revision.\nPrivacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 14 untuk melihat contoh penggunaan AI dan revisi manusia.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#konteks-dan-tujuan",
+    "href": "portfolio/week-14.html#konteks-dan-tujuan",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks dan tujuan",
+    "text": "Konteks dan tujuan\nSaat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), saya mengusulkan ide website presensi untuk menangani persoalan titip absen di ITB. Waktu itu saya sudah punya gambaran tentang aplikasi yang ingin dibuat. Hal yang masih perlu saya cari tahu adalah apakah mahasiswa lain juga merasa solusi seperti itu dibutuhkan.\nUntuk mengambil data, saya menyusun Google Form yang bisa diisi mahasiswa ITB dari semua angkatan di kampus Ganesha, Jatinangor, dan Cirebon. Saya menentukan tujuan form dan sasaran respondennya. Untuk menyusun draf awal pertanyaan, saya meminta bantuan AI.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#penggunaan-ai-dan-revisi-saya",
+    "href": "portfolio/week-14.html#penggunaan-ai-dan-revisi-saya",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Penggunaan AI dan revisi saya",
+    "text": "Penggunaan AI dan revisi saya\nInti permintaan saya kepada AI adalah membuat draf pertanyaan untuk mencari tahu apakah mahasiswa membutuhkan solusi presensi yang saya usulkan. Saya merangkum instruksi itu berdasarkan ingatan saya.\n\n\n\n\n\n\n\nTahap\nProses penyusunan Google Form\n\n\n\n\nSebelum menggunakan AI\nSaya menentukan persoalan yang ingin dibahas dan siapa yang bisa mengisi form. Kebutuhan mahasiswa terhadap aplikasi masih menjadi pertanyaan.\n\n\nOutput AI\nAI menghasilkan draf pertanyaan yang saya gunakan sebagai bahan awal untuk menyusun form.\n\n\nRevisi saya\nSaya membaca kembali pertanyaan dari AI, lalu mengubah redaksinya agar sesuai dengan gaya penulisan saya sebelum memasukkannya ke Google Form.\n\n\n\nDalam proses ini, AI berperan sebagai copilot. Saya meminta bantuan untuk menyusun draf awal, lalu saya sendiri yang menentukan kalimat yang akhirnya dibaca mahasiswa. Perubahan yang paling saya ingat ada pada pilihan kata dan cara menyusun pertanyaan.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#evidence-dan-kontribusi-saya",
+    "href": "portfolio/week-14.html#evidence-dan-kontribusi-saya",
+    "title": "AI-Mediated Communication Design",
+    "section": "Evidence dan kontribusi saya",
+    "text": "Evidence dan kontribusi saya\n\nPortofolio Week 7 memuat konteks tugas besar PRD dan prototipe website presensi yang kemudian dipresentasikan kelompok saya kepada dosen.\nUntuk proses penyusunan Google Form, saya menggunakan catatan pengalaman saya sendiri. Kontribusi saya mencakup penentuan tujuan dan sasaran form, pemberian instruksi kepada AI, serta penulisan ulang pertanyaan. Pasangan kalimat asli dari AI dan versi akhirnya di form belum saya sertakan, sehingga perubahan redaksi yang bisa saya jelaskan di sini masih sebatas prosesnya.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#privasi-risiko-dan-batas-penggunaan-ai",
+    "href": "portfolio/week-14.html#privasi-risiko-dan-batas-penggunaan-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "Privasi, risiko, dan batas penggunaan AI",
+    "text": "Privasi, risiko, dan batas penggunaan AI\nSaat melihat kembali prosesnya, saya menyadari bahwa posisi saya sebagai pengusul aplikasi bisa memengaruhi cara saya bertanya. Saya sudah tertarik mengembangkan website presensi tersebut. Kalau pertanyaan di form sejak awal memberi kesan bahwa aplikasi itu pasti diperlukan, mahasiswa yang merasa sistem presensinya sudah cukup akan kesulitan menyampaikan pengalamannya. Saya pun akan sulit membedakan apakah jawaban yang terkumpul mencerminkan kebutuhan mereka atau dipengaruhi cara saya bertanya.\nUntuk membuat draf pertanyaan, AI cukup diberi konteks proyek, tujuan survei, dan gambaran umum calon responden. Nama, NIM, dan jawaban pribadi mahasiswa tidak diperlukan untuk pekerjaan tersebut.\nSaya membatasi peran AI sampai penyusunan draf karena hal yang ingin saya ketahui adalah pengalaman mahasiswa. AI bisa membantu merumuskan pertanyaan. Alasan seseorang membutuhkan atau tidak membutuhkan aplikasi tetap perlu datang dari orang yang mengisi form.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1179,18 +1201,7 @@
     "href": "portfolio/week-14.html#analisis-komunikasi",
     "title": "AI-Mediated Communication Design",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "AI-Mediated Communication Design"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-14.html#penggunaan-ai",
-    "href": "portfolio/week-14.html#penggunaan-ai",
-    "title": "AI-Mediated Communication Design",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nBukti dan analisis\n\n\n\n\nPerson & character\nSaya adalah anggota kelompok yang mengusulkan ide website. Mahasiswa dari tiga kampus menjadi calon responden karena pengalaman merekalah yang ingin saya pahami.\n\n\nObjective & state\nSaya sudah memiliki ide solusi, tetapi saat menyusun form saya belum tahu apakah kebutuhan itu juga dirasakan mahasiswa lain.\n\n\nRepertoire & language\nSaya memilih Google Form agar mahasiswa dari berbagai kampus dan angkatan bisa mengisinya. Saya menyesuaikan bahasa draf AI dengan gaya penulisan saya.\n\n\nResponse & adaptation\nSetelah membaca output AI, saya mengubah cara penyampaian pertanyaannya sebelum menggunakannya di form.\n\n\nAgreement/action\nSaya menyusun form untuk meminta masukan langsung dari mahasiswa. Pengaruh jawaban mereka terhadap keputusan proyek belum terdokumentasi di sini.\n\n\nRelationship outcome\nMahasiswa mendapat ruang untuk menilai ide dari sudut pandang mereka. Sebagai pengusul, saya perlu mempertimbangkan juga jawaban dari orang yang merasa aplikasi tersebut tidak diperlukan.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1201,7 +1212,7 @@
     "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
     "title": "AI-Mediated Communication Design",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nSaat meninjau draf AI, perhatian saya waktu itu paling banyak tertuju pada pilihan kata. Saya ingin pertanyaan di form terasa wajar saat saya sendiri yang menyampaikannya. Perubahan yang bisa saya ceritakan berasal dari peninjauan tersebut. Saya belum menyertakan contoh masukan responden yang kemudian mengubah isi form.\nKalau menyusun form serupa lagi, saya ingin membaca setiap pertanyaan dari sudut pandang mahasiswa yang belum pernah mengalami masalah presensi. Hal yang ingin saya periksa sederhana: apakah mereka bisa menjawab sesuai pengalamannya tanpa harus menyetujui asumsi saya? Kalau jawabannya sulit, berarti ada bagian dari pertanyaan yang perlu saya tulis ulang meskipun bahasanya sudah terdengar natural.\nUntuk penulisan portofolio ini, saya juga menggunakan AI untuk menyusun draf berdasarkan pengalaman yang saya ceritakan. Saya memeriksa drafnya dan memastikan ringkasan instruksi serta penjelasan tentang revisi sesuai dengan yang masih saya ingat.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1212,7 +1223,7 @@
     "href": "portfolio/week-14.html#self-assessment",
     "title": "AI-Mediated Communication Design",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nDasar penilaian\n\n\n\n\nPerson & Character\n3/4\nSaya menjelaskan peran saya sebagai pengusul ide dan alasan mahasiswa dari tiga kampus menjadi pihak yang perlu saya dengar.\n\n\nObjective & State\n3/4\nSaya membedakan solusi yang sudah saya bayangkan dari kebutuhan mahasiswa yang masih perlu diperiksa melalui form.\n\n\nRepertoire, Language & AI\n3/4\nSaya menggunakan AI untuk menyusun draf awal, lalu menentukan sendiri redaksi yang dipakai di Google Form.\n\n\nResponse & Adaptation\n3/4\nSaya menindaklanjuti output AI dengan menulis ulang pertanyaannya sesuai gaya saya sebelum digunakan.\n\n\nAgreement, Action & Relationship\n3/4\nSaya menyusun Google Form sebagai langkah konkret untuk meminta pandangan mahasiswa dan menempatkan mereka sebagai pihak yang menilai apakah solusi tersebut dibutuhkan.\n\n\n\nTotal penilaian diri: 15/20 — Kompeten.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1256,18 +1267,62 @@
     "href": "portfolio/week-12.html#konteks-performance",
     "title": "Community Communication Challenge",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nSaat SMA, saya menjadi Ketua Pelaksana Peringatan Isra Mikraj 1445 H. Pada tahun-tahun sebelumnya, siswa Muslim dan non-Muslim ikut makan bersama di aula sekolah. Karena kegiatan ini sudah menjadi bagian dari acara, sejak awal panitia ingin tetap mengundang seluruh siswa.\nSebelum bertemu pihak sekolah, saya memimpin rapat internal Rohis. Panitia sepakat untuk mempertahankan kegiatan makan bersama seperti tahun-tahun sebelumnya. Saya kemudian membawa hasil rapat tersebut kepada pembina Rohis dan wakil kepala sekolah bidang kesiswaan. Dalam pertemuan itu, pihak sekolah tidak mengizinkan siswa non-Muslim dilibatkan karena saat itu ada konflik antara orang tua siswa Muslim dan non-Muslim. Sebagai ketua pelaksana, saya bisa menyampaikan pertimbangan panitia, sedangkan keputusan tentang izin kegiatan tetap berada pada pihak sekolah.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#peta-pihak-yang-terlibat-dan-terdampak",
+    "href": "portfolio/week-12.html#peta-pihak-yang-terlibat-dan-terdampak",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Peta pihak yang terlibat dan terdampak",
+    "text": "Peta pihak yang terlibat dan terdampak\n\n\n\n\n\n\n\n\n\nPihak\nFakta yang saya ketahui\nCara memandang masalah dan nilai yang terlihat\nPosisi atau usulan awal\n\n\n\n\nSaya dan panitia Rohis\nPada tahun-tahun sebelumnya, seluruh siswa ikut makan bersama. Kami sudah membahasnya dalam rapat internal.\nKami melihat makan bersama sebagai kesempatan menjaga kebersamaan di sekolah.\nTetap mengundang siswa Muslim dan non-Muslim.\n\n\nPembina Rohis\nPembina menyampaikan bahwa kegiatan bersama tidak diizinkan dan mengaitkannya dengan konflik orang tua.\nDari alasan yang disampaikan, saya memahami bahwa pembina mempertimbangkan risiko memperburuk konflik.\nKegiatan makan bersama tidak melibatkan siswa non-Muslim pada tahun itu.\n\n\nWakil kepala sekolah bidang kesiswaan\nWakil kepala sekolah ikut dalam pertemuan dan memiliki wewenang akhir terkait pelaksanaan kegiatan siswa.\nDari sisi kesiswaan, rancangan acara perlu bisa dijalankan dalam kondisi sekolah saat itu.\nAcara dapat dilaksanakan dengan menyesuaikan pesertanya.\n\n\nSiswa non-Muslim\nPada tahun sebelumnya mereka ikut makan bersama. Tahun itu mereka terdampak oleh perubahan keputusan dan tidak hadir dalam rapat.\nSaya tidak mendengar pandangan mereka secara langsung. Yang dapat saya pastikan adalah kesempatan mereka untuk ikut berubah.\nSaya tidak memiliki dasar untuk menyatakan mereka setuju atau keberatan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#tiga-cara-memandang-masalah",
+    "href": "portfolio/week-12.html#tiga-cara-memandang-masalah",
+    "title": "Community Communication Challenge",
+    "section": "Tiga cara memandang masalah",
+    "text": "Tiga cara memandang masalah\n\nKebersamaan antarsiswa. Dari sudut pandang panitia, yang berubah bukan sekadar jumlah porsi makanan. Ada siswa yang tahun sebelumnya ikut berkumpul di aula, lalu tahun itu tidak lagi diundang. Itu yang membuat panitia tetap menyayangkan keputusan tersebut.\nTanggung jawab sekolah saat ada konflik. Panitia memikirkan hubungan antarsiswa, sementara alasan yang disampaikan pihak sekolah berkaitan dengan konflik orang tua. Perbedaan ini membantu saya memahami mengapa kesepakatan seluruh panitia belum cukup untuk mendapatkan izin.\nKesempatan pihak terdampak untuk didengar. Saat melihat kembali prosesnya, saya menyadari bahwa kami membahas keterlibatan siswa non-Muslim dalam dua rapat yang tidak mereka hadiri. Kami tahu apa yang diinginkan panitia, tetapi belum tahu bagaimana siswa yang terdampak memandang perubahan itu.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#opsi-tindakan",
+    "href": "portfolio/week-12.html#opsi-tindakan",
+    "title": "Community Communication Challenge",
+    "section": "Opsi tindakan",
+    "text": "Opsi tindakan\n\n\n\n\n\n\n\n\nOpsi\nKapan muncul\nPertimbangan\n\n\n\n\n1. Membatalkan kegiatan makan bersama.\nDibahas saat itu.\nPanitia tidak perlu menjalankan kegiatan dengan mengubah siapa yang diundang, tetapi seluruh siswa kehilangan agenda makan bersama.\n\n\n2. Tetap mengadakan makan bersama tanpa melibatkan siswa non-Muslim pada tahun tersebut.\nDibahas saat itu dan dipilih.\nAcara masih bisa berjalan sesuai izin sekolah. Konsekuensinya, tujuan awal untuk makan bersama seluruh siswa tidak tercapai.\n\n\n3. Mengusulkan kegiatan kebersamaan seluruh siswa pada kesempatan terpisah.\nAlternatif saat refleksi.\nKesempatan berkumpul masih bisa diupayakan, tetapi perlu izin dan penanggung jawab baru.\n\n\n4. Meminta sekolah memfasilitasi percakapan singkat dengan perwakilan siswa terdampak sebelum format acara ditetapkan.\nAlternatif saat refleksi.\nPanitia bisa mendengar pandangan mereka secara langsung. Siswa yang diajak bicara juga perlu diberi ruang untuk menolak atau menyampaikan pendapat pribadi tanpa dianggap mewakili semuanya.\n\n\n5. Menunda keputusan khusus untuk agenda makan bersama sampai ada pembahasan lanjutan, sambil meneruskan persiapan bagian acara yang lain.\nAlternatif saat refleksi.\nAda waktu untuk mencari masukan, tetapi panitia perlu menetapkan batas waktu agar perubahan jumlah peserta tidak menghambat penyusunan anggaran.\n\n\n\nHanya opsi pertama dan kedua yang benar-benar dibahas. Sebelum rapat dengan pihak sekolah, kami sudah menyelesaikan rapat internal dan membawa satu usulan bersama. Tiga opsi terakhir merupakan hasil melihat kembali pengalaman tersebut ketika menyusun portofolio.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#diskusi-kesepakatan-dan-tindakan",
+    "href": "portfolio/week-12.html#diskusi-kesepakatan-dan-tindakan",
+    "title": "Community Communication Challenge",
+    "section": "Diskusi, kesepakatan, dan tindakan",
+    "text": "Diskusi, kesepakatan, dan tindakan\nDalam rapat internal, seluruh panitia sepakat ingin mempertahankan makan bersama untuk semua siswa. Ketika saya membawa hasil itu ke rapat dengan pembina dan wakil kepala sekolah, pihak sekolah tetap tidak memberikan izin. Setelah itu, pembahasan kami bergeser dari siapa yang ingin kami undang menjadi apa yang masih bisa dijalankan panitia.\nAkhirnya, makan bersama tetap dilaksanakan dengan peserta sesuai izin sekolah. Panitia menerima keputusan itu agar persiapan bisa dilanjutkan. Kami menyesuaikan Rencana Anggaran Biaya (RAB) dan rundown. Sebagai langkah untuk mengurangi kesalahpahaman, panitia juga meminta agar pembina dan wakil kepala sekolah menjelaskan perubahan tersebut kepada siswa non-Muslim. Saya mengetahui adanya permintaan itu, tetapi saya tidak dapat memastikan apakah penjelasannya kemudian disampaikan.\nKesepakatan yang tercapai cukup untuk membagi tanggung jawab dan menjalankan acara. Namun, panitia tetap menyayangkan perubahan pesertanya. Saya juga tidak bisa menyimpulkan bahwa siswa non-Muslim menerima keputusan tersebut karena saya tidak mendengar tanggapan mereka secara langsung.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#evidence-dan-kontribusi-saya",
+    "href": "portfolio/week-12.html#evidence-dan-kontribusi-saya",
+    "title": "Community Communication Challenge",
+    "section": "Evidence dan kontribusi saya",
+    "text": "Evidence dan kontribusi saya\n\nDokumentasi pelaksanaan acara sudah tercantum pada portofolio Week 11. Foto tersebut menunjukkan bahwa acara berlangsung di aula sekolah. Untuk proses rapat dan evaluasi, saya menggunakan catatan pengalaman saya sebagai ketua pelaksana.\nKontribusi saya adalah memimpin rapat internal Rohis, membawa hasilnya ke pertemuan dengan pihak sekolah, dan memimpin evaluasi setelah acara. Dalam evaluasi tersebut, kami tidak membahas panjang persoalan keterlibatan siswa non-Muslim. Hal yang muncul adalah kami tetap menyayangkan bahwa tahun itu acara tidak bisa dilaksanakan bersama seluruh siswa seperti sebelumnya.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1278,18 +1333,7 @@
     "href": "portfolio/week-12.html#analisis-komunikasi",
     "title": "Community Communication Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "Community Communication Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-12.html#penggunaan-ai",
-    "href": "portfolio/week-12.html#penggunaan-ai",
-    "title": "Community Communication Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nBukti dan analisis\n\n\n\n\nPerson & character\nSaya membawa suara panitia berdasarkan rapat yang saya pimpin. Untuk siswa non-Muslim, saya hanya bisa menjelaskan dampak keputusan yang terlihat. Saya tidak mengetahui pendapat pribadi mereka.\n\n\nObjective & state\nTujuan awal kami adalah mempertahankan makan bersama seluruh siswa. Setelah izin tidak diberikan, saya dan panitia perlu menentukan bentuk acara yang masih bisa dijalankan.\n\n\nRepertoire & language\nRapat internal membantu saya membawa usulan yang jelas ke pihak sekolah. Keterbatasannya, pembicaraan langsung berpusat pada usulan panitia dan batas izin sekolah.\n\n\nResponse & adaptation\nSetelah pihak sekolah mempertahankan keputusannya, panitia menyesuaikan peserta, RAB, dan rundown. Kami juga meminta pihak sekolah ikut menjelaskan perubahan tersebut.\n\n\nAgreement/action\nKeputusan akhirnya cukup jelas untuk dilaksanakan. Evaluasi setelah acara menunjukkan bahwa keberatan panitia mengenai keterlibatan seluruh siswa masih ada.\n\n\nRelationship outcome\nPanitia dan sekolah tetap dapat bekerja sama sampai acara terlaksana. Saya belum memiliki tanggapan langsung dari siswa non-Muslim untuk menilai bagaimana keputusan itu memengaruhi hubungan mereka dengan panitia.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1300,7 +1344,7 @@
     "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
     "title": "Community Communication Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang diterima. Dalam evaluasi setelah acara, persoalan ini hanya dibahas singkat. Kami tetap menyayangkan bahwa kegiatan makan bersama tidak dapat melibatkan seluruh siswa. Evaluasi itu memberi gambaran tentang tanggapan dari forum yang saya pimpin. Saya belum memiliki masukan langsung dari siswa non-Muslim sebagai pihak yang terdampak.\nAdaptasi yang dilakukan. Saat persiapan, kami menyesuaikan anggaran dan susunan acara setelah mendapat keputusan sekolah. Setelah pelaksanaan, saya memimpin evaluasi. Dari pembahasan yang saya ingat, saya belum bisa menyebut ada perubahan lanjutan terkait persoalan ini.\nLatihan berikutnya. Jika kembali memimpin rapat serupa, saya ingin menambahkan satu pertanyaan sebelum keputusan ditutup, yaitu “Siapa yang terdampak oleh keputusan ini dan belum kita dengar?” Kalau memungkinkan, saya ingin menyepakati siapa yang akan meminta masukan mereka dan kapan masukan itu dibahas kembali.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1311,7 +1355,7 @@
     "href": "portfolio/week-12.html#self-assessment",
     "title": "Community Communication Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nDasar penilaian\n\n\n\n\nPerson & Character\n3/4\nSaya dapat membedakan peran, wewenang, dan dampak pada tiap pihak. Pandangan siswa non-Muslim belum tergali secara langsung.\n\n\nObjective & State\n3/4\nTujuan awal dan perubahannya terlihat dari rapat internal, pertemuan dengan sekolah, dan keputusan pelaksanaan.\n\n\nRepertoire, Language & AI\n3/4\nSaya menggunakan dua forum untuk membawa aspirasi panitia. Pilihan yang dibahas saat kejadian masih terbatas pada dua opsi.\n\n\nResponse & Adaptation\n3/4\nPenolakan izin diikuti penyesuaian anggaran dan rundown. Evaluasi dilakukan, meskipun persoalan keterlibatan siswa hanya dibahas singkat.\n\n\nAgreement, Action & Relationship\n3/4\nAcara terlaksana dan keberatan panitia dapat dijelaskan. Pelaksanaan penjelasan kepada siswa terdampak serta tanggapan mereka belum terkonfirmasi.\n\n\n\nTotal penilaian diri: 15/20.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -7603,29 +7647,62 @@
     "href": "portfolio/week-13.html#evidence-wajib",
     "title": "Public Contribution Challenge",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nPublic character, target, objective, dan TAIDA map.\nPublic artifact serta sumber evidence.\nContext-collapse/reputation check, response, dan correction bila diperlukan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 13 untuk melihat contoh artefak dan analisis komunikasi publik.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#konteks-performance",
-    "href": "portfolio/week-13.html#konteks-performance",
+    "objectID": "portfolio/week-13.html#konteks-dan-peran-saya",
+    "href": "portfolio/week-13.html#konteks-dan-peran-saya",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks dan peran saya",
+    "text": "Konteks dan peran saya\nSaat SMA, saya menjadi Ketua Pelaksana Peringatan Isra Mikraj 1445 H. Pada tahun-tahun sebelumnya, siswa Muslim dan non-Muslim ikut makan bersama di aula sekolah. Ketika muncul persoalan tentang keterlibatan siswa non-Muslim pada tahun itu, saya mengirim pengumuman rapat darurat melalui grup panitia.\nSeluruh anggota panitia sudah mengetahui persoalannya, jadi saya langsung menyebut apa yang perlu kami bahas. Tujuan saya saat mengirim pesan itu adalah mengumpulkan panitia agar kami bisa membicarakan usulan yang akan saya bawa ke pihak sekolah. Sebagai ketua pelaksana, saya berwenang mengadakan rapat dan menyampaikan hasilnya. Izin mengenai pelaksanaan kegiatan tetap menjadi wewenang sekolah.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#pengumuman-dan-sumber-evidence",
+    "href": "portfolio/week-13.html#pengumuman-dan-sumber-evidence",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Pengumuman dan sumber evidence",
+    "text": "Pengumuman dan sumber evidence\n\nRingkasan pengumuman berdasarkan ingatan saya. Saya mengajak anggota panitia mengikuti rapat darurat untuk membahas keterlibatan siswa non-Muslim dalam kegiatan makan bersama pada Peringatan Isra Mikraj 1445 H.\nSaya sendiri yang mengirim pengumuman itu ke grup panitia. Saya sudah tidak memiliki tangkapan layar percakapannya, sehingga isi pesan di atas saya tuliskan kembali dengan kata-kata saya sekarang.\nPortofolio Week 12 memuat catatan saya tentang rapat internal yang kemudian berlangsung dan usulan yang saya bawa ke pihak sekolah. Foto di portofolio Week 11 mendokumentasikan pelaksanaan acara di aula. Keterangan mengenai pengumuman dan balasan di grup bersumber dari ingatan saya sebagai pengirim pesan.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#peta-taida",
+    "href": "portfolio/week-13.html#peta-taida",
+    "title": "Public Contribution Challenge",
+    "section": "Peta TAIDA",
+    "text": "Peta TAIDA\n\n\n\n\n\n\n\nTahap\nPenerapannya dalam pengumuman\n\n\n\n\nTarget\nAnggota panitia Isra Mikraj yang tergabung dalam grup. Mereka sudah mengetahui persoalan makan bersama.\n\n\nAttention\nSaya mengumumkan adanya rapat darurat dan langsung menyebut persoalan yang perlu dibahas.\n\n\nInterest\nAgenda rapat menyangkut kegiatan yang sedang kami siapkan. Anggota bisa memahami mengapa persoalan itu perlu dibicarakan bersama.\n\n\nDesire\nSaya ingin anggota bersedia hadir dan menyampaikan pandangan sebelum saya membawa usulan panitia ke pihak sekolah.\n\n\nAction\nSaya meminta anggota mengikuti rapat internal.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#respons-dan-hasil-rapat",
+    "href": "portfolio/week-13.html#respons-dan-hasil-rapat",
+    "title": "Public Contribution Challenge",
+    "section": "Respons dan hasil rapat",
+    "text": "Respons dan hasil rapat\nSeingat saya, ada anggota yang membalas dengan menyatakan siap. Dari balasan itu, yang bisa saya simpulkan adalah kesiapan mengikuti rapat. Saya baru mengetahui sikap panitia mengenai peserta makan bersama setelah kami membahasnya dalam rapat.\nDalam rapat yang saya pimpin, panitia sepakat ingin tetap mengundang siswa non-Muslim seperti pada tahun-tahun sebelumnya. Saya kemudian membawa usulan itu kepada pembina Rohis dan wakil kepala sekolah bidang kesiswaan. Urutannya penting karena saat saya mengirim undangan, pembahasan internal belum berlangsung dan keputusan akhir sekolah belum kami peroleh.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#risiko-salah-paham-dan-refleksi",
+    "href": "portfolio/week-13.html#risiko-salah-paham-dan-refleksi",
+    "title": "Public Contribution Challenge",
+    "section": "Risiko salah paham dan refleksi",
+    "text": "Risiko salah paham dan refleksi\nDi dalam grup, anggota sudah tahu mengapa saya mengajak mereka rapat. Saya baru melihat risiko salah paham ketika membayangkan pengumuman itu diteruskan ke siswa di luar panitia. Kalau yang mereka baca hanya bagian tentang keterlibatan siswa non-Muslim, mereka bisa mengira keputusan soal peserta makan bersama sudah final. Nama saya sebagai ketua pelaksana juga bisa membuat pesan tersebut dibaca sebagai pengumuman resmi tentang siapa yang boleh hadir.\nKalau menulis pengumuman serupa sekarang, saya akan menambahkan kalimat berikut.\n\nRapat ini kita adakan untuk membahas usulan yang akan kita sampaikan ke pihak sekolah. Keputusan akhir tentang peserta makan bersama masih menunggu pembahasan dengan sekolah.\n\nTambahan itu merupakan hasil refleksi saat menyusun portofolio ini. Saya ingin pembaca bisa memahami dua hal dari pesan yang sama, yaitu apa yang akan dibahas panitia dan siapa yang berwenang mengambil keputusan akhir.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7636,18 +7713,7 @@
     "href": "portfolio/week-13.html#analisis-komunikasi",
     "title": "Public Contribution Challenge",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "Public Contribution Challenge"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-13.html#penggunaan-ai",
-    "href": "portfolio/week-13.html#penggunaan-ai",
-    "title": "Public Contribution Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nBukti dan analisis\n\n\n\n\nPerson & character\nSaya mengirim pesan sebagai ketua pelaksana. Peran itu memberi saya wewenang untuk mengundang panitia dan membawa usulan mereka kepada pihak sekolah.\n\n\nObjective & state\nAnggota sudah mengetahui persoalannya. Hal yang perlu saya sampaikan saat itu adalah tujuan rapat dan alasan mereka perlu hadir.\n\n\nRepertoire & language\nSaya menggunakan grup panitia dan menyebut topik rapat secara langsung. Pilihan ini sesuai dengan pengetahuan anggota, tetapi pembaca di luar grup mungkin memerlukan penjelasan tambahan.\n\n\nResponse & adaptation\nSaya mengingat adanya balasan yang menyatakan siap. Perbaikan kalimat untuk memperjelas status keputusan baru saya rumuskan saat refleksi.\n\n\nAgreement/action\nAnggota berkumpul, membahas persoalan, dan menyepakati usulan yang kemudian saya sampaikan kepada pihak sekolah.\n\n\nRelationship outcome\nRapat memberi anggota ruang menyampaikan pandangan sebelum saya membawa sikap panitia. Saya tidak memiliki tanggapan dari siswa di luar grup untuk menilai bagaimana mereka akan membaca pesan tersebut.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7658,7 +7724,7 @@
     "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
     "title": "Public Contribution Challenge",
     "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Feedback dan tindak lanjut\nFeedback yang saya terima. Balasan siap memberi saya gambaran bahwa ada anggota yang bersedia mengikuti rapat. Pandangan mereka mengenai makan bersama baru saya dengar saat rapat berlangsung.\nLatihan berikutnya. Sebelum mengirim undangan yang membahas persoalan sensitif, saya akan membaca ulang pesannya dari sudut pandang orang di luar grup. Hal pertama yang akan saya periksa adalah apakah pembaca bisa membedakan usulan yang masih akan dibahas dan keputusan yang sudah ditetapkan.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7669,7 +7735,7 @@
     "href": "portfolio/week-13.html#self-assessment",
     "title": "Public Contribution Challenge",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nDasar penilaian\n\n\n\n\nPerson & Character\n3/4\nSaya menjelaskan siapa penerima pengumuman, peran saya sebagai ketua, dan batas wewenang saya.\n\n\nObjective & State\n3/4\nSaya mengetahui bahwa panitia sudah memahami persoalannya dan menetapkan tindakan yang jelas, yaitu hadir dalam rapat.\n\n\nRepertoire, Language & AI\n3/4\nSaya memilih grup panitia dan menyampaikan agenda secara langsung. Redaksi asli pesan sudah tidak tersedia untuk ditinjau kembali.\n\n\nResponse & Adaptation\n2/4\nSaya mengingat respons kesiapan anggota. Usulan perbaikan kalimat baru muncul saat saya merefleksikan pengalaman ini.\n\n\nAgreement, Action & Relationship\n3/4\nRapat terlaksana dan menghasilkan usulan bersama yang saya bawa kepada pihak sekolah.\n\n\n\nTotal penilaian diri: 14/20.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -7702,29 +7768,62 @@
     "href": "portfolio/week-15.html#evidence-wajib",
     "title": "Capstone Performance Portfolio",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\nHalaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai UAS dikumpulkan serta dicatat terpisah pada jadwal ujian.\n\nPerson/character/state map dan performance plan.\nRekaman/transcript, observer feedback, serta decisive adaptation.\nAgreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 15 untuk melihat contoh analisis percakapan, feedback, dan replay.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#konteks-performance",
-    "href": "portfolio/week-15.html#konteks-performance",
+    "objectID": "portfolio/week-15.html#konteks-dan-rencana-komunikasi",
+    "href": "portfolio/week-15.html#konteks-dan-rencana-komunikasi",
     "title": "Capstone Performance Portfolio",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "Konteks dan rencana komunikasi",
+    "text": "Konteks dan rencana komunikasi\nSaat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), kelompok saya mengembangkan prototipe website presensi untuk mengurangi titip absen. Rancangan awal kami menggunakan lokasi GPS dan selfie untuk memeriksa kehadiran mahasiswa. Saya mengerjakan antarmuka website dan membantu sebagian pemrogramannya.\nSaat asistensi, tujuan kami adalah menjelaskan alur presensi dan menunjukkan bagaimana kedua langkah verifikasi itu bekerja. Dosen memahami alurnya, tetapi menilai bahwa lokasi dan foto masih bisa dimanipulasi. Ia menginginkan perangkat fisik di ruang kelas. Setelah asistensi selesai, saya membawa masukan itu ke diskusi kelompok. Saya mengusulkan RFID agar ada satu tahap presensi yang dilakukan menggunakan perangkat di kelas.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#evidence",
-    "href": "portfolio/week-15.html#evidence",
+    "objectID": "portfolio/week-15.html#peta-pihak-yang-terlibat",
+    "href": "portfolio/week-15.html#peta-pihak-yang-terlibat",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "Peta pihak yang terlibat",
+    "text": "Peta pihak yang terlibat\n\n\n\n\n\n\n\n\nPihak\nPeran\nPandangan dan tujuan saat itu\n\n\n\n\nSaya\nAnggota kelompok yang mengerjakan antarmuka website, membantu pemrograman, dan mengusulkan RFID.\nAwalnya saya ikut menjelaskan rancangan berbasis GPS dan selfie. Setelah asistensi, saya ingin mencari cara menghubungkan perangkat di kelas dengan website yang sudah kami buat.\n\n\nDosen PRD\nPembimbing dan penilai yang memberi masukan saat asistensi.\nDosen sudah memahami cara kerja website. Hal yang masih menjadi perhatian beliau adalah bagaimana proses presensi bisa dikaitkan dengan kehadiran fisik di kelas.\n\n\nTeman sekelompok\nIkut mempertimbangkan usulan dan mengerjakan perubahan rancangan.\nMereka menyetujui ide RFID. Salah seorang teman juga mengingatkan saya agar menjelaskan alasan perangkat itu diperlukan.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#evidence-percakapan-dan-perubahan-rancangan",
+    "href": "portfolio/week-15.html#evidence-percakapan-dan-perubahan-rancangan",
+    "title": "Capstone Performance Portfolio",
+    "section": "Evidence percakapan dan perubahan rancangan",
+    "text": "Evidence percakapan dan perubahan rancangan\n\nSaya tidak menyertakan rekaman atau transkrip asli. Tabel berikut merangkum dua percakapan berdasarkan ingatan saya dan catatan proyek. Masukan dosen saya terima saat asistensi, sedangkan usulan RFID saya sampaikan kepada kelompok setelah asistensi selesai.\n\n\n\n\n\n\n\n\nMomen\nRingkasan percakapan\nTindak lanjut\n\n\n\n\nAsistensi dengan dosen\nKami menjelaskan verifikasi melalui GPS dan selfie. Dosen menyampaikan bahwa keduanya masih bisa dimanipulasi dan menginginkan perangkat di ruang kelas.\nSaya membawa kebutuhan tersebut ke diskusi kelompok.\n\n\nDiskusi kelompok setelah asistensi\nSaya mengusulkan agar mahasiswa melakukan tap kartu pada pembaca RFID di kelas sebelum melanjutkan presensi melalui website. Teman-teman menyetujui ide itu.\nKelompok sepakat menambahkan RFID ke prototipe.\n\n\nMasukan dari teman dalam diskusi\nSalah seorang teman menyarankan agar saya menjelaskan mengapa RFID dibutuhkan. Saya masih mengingat inti sarannya, tetapi tidak mengingat kalimat lengkapnya.\nSaat menyusun replay untuk portofolio ini, saya mendahulukan alasan penambahan RFID sebelum menjelaskan cara kerjanya.\n\n\n\nPortofolio Week 9 memuat catatan asistensi dan foto demonstrasi perangkat RFID bersama website. Portofolio Week 10 memuat proses pengadaan komponen, penggantian modul RFID, dan dokumentasi prototipe akhir. Foto-foto tersebut mendukung keterangan bahwa perubahan rancangan benar-benar dikerjakan. Keterangan tentang saran teman bersumber dari ingatan saya.\n\nPerubahan terpenting terjadi ketika kami menanggapi keberatan dosen. Sebelumnya, mahasiswa bisa memulai presensi langsung dari website. Dalam rancangan yang kami kerjakan setelah diskusi, kartu perlu dibaca oleh perangkat RFID di kelas agar nama mahasiswa muncul sebagai pilihan di website. Setelah itu, mahasiswa dapat melanjutkan verifikasi dengan selfie. Masukan saat asistensi akhirnya mengubah urutan tindakan yang harus dilakukan pengguna.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#kesepakatan-tindakan-dan-hubungan-kerja",
+    "href": "portfolio/week-15.html#kesepakatan-tindakan-dan-hubungan-kerja",
+    "title": "Capstone Performance Portfolio",
+    "section": "Kesepakatan, tindakan, dan hubungan kerja",
+    "text": "Kesepakatan, tindakan, dan hubungan kerja\nSetelah kelompok menyetujui usulan RFID, saya membeli komponen yang dibutuhkan. Modul RFID pertama tidak bisa digunakan sehingga saya membeli penggantinya. Kelompok kemudian melanjutkan perakitan dan pengujian sampai prototipe dapat didemonstrasikan.\nHal yang saya ingat dari diskusi kelompok itu adalah teman saya bisa menyetujui idenya sekaligus memberi masukan tentang cara saya menjelaskannya. Persetujuan teman-teman membuat kami bisa mulai mengerjakan prototipe. Sementara itu, saran untuk menjelaskan alasan penggunaan RFID memberi saya bahan untuk memperbaiki cara menyampaikan usulan. Hasil yang bisa saya pastikan adalah kelompok menjalankan keputusan tersebut sampai tahap demonstrasi. Saya belum memiliki catatan tanggapan akhir dosen terhadap hasilnya.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "href": "portfolio/week-15.html#observer-feedback-dan-replay",
+    "title": "Capstone Performance Portfolio",
+    "section": "Observer feedback dan replay",
+    "text": "Observer feedback dan replay\nTeman yang mendengar usulan saya menyarankan agar saya menjelaskan kenapa RFID dibutuhkan. Kalau saya hanya menjelaskan urutan tap kartu lalu selfie, orang bisa mengikuti langkahnya tanpa memahami mengapa kelompok menambah perangkat baru.\nBerikut versi penjelasan yang akan saya gunakan sekarang jika mendapat kesempatan menyampaikan kembali usulan itu.\n\nWaktu asistensi, dosen menyoroti bahwa lokasi GPS dan selfie masih bisa dimanipulasi. Karena itu, saya mengusulkan satu langkah tambahan di kelas. Mahasiswa perlu tap kartu pada pembaca RFID sebelum namanya muncul di website dan ia bisa lanjut ke tahap selfie. Dari tap itu, yang bisa kita pastikan adalah kartunya terbaca di kelas. Identitas orang yang membawa kartu masih perlu diperiksa.\n\nDalam replay ini, saya mulai dari persoalan yang disampaikan dosen. Saya juga menjelaskan batas kemampuan alat supaya teman-teman bisa menilai apa yang benar-benar ditambahkan RFID ke sistem presensi.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7735,29 +7834,7 @@
     "href": "portfolio/week-15.html#analisis-komunikasi",
     "title": "Capstone Performance Portfolio",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#penggunaan-ai",
-    "href": "portfolio/week-15.html#penggunaan-ai",
-    "title": "Capstone Performance Portfolio",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
-    "crumbs": [
-      "Beranda",
-      "Capstone Performance Portfolio"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
-    "title": "Capstone Performance Portfolio",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nBukti dan analisis\n\n\n\n\nPerson & character\nDosen menyampaikan kebutuhan saat asistensi. Saya mengusulkan pilihan perangkat setelahnya, dan kelompok yang memutuskan untuk mengerjakannya.\n\n\nObjective & state\nDosen sudah memahami alur website. Keberatannya menunjukkan bahwa hal yang perlu kami jawab adalah bagaimana presensi dikaitkan dengan tindakan di ruang kelas.\n\n\nRepertoire & language\nPenjelasan saat asistensi berfokus pada alur GPS dan selfie. Dalam replay, saya menghubungkan keberatan dosen, alasan memilih RFID, dan batas verifikasinya.\n\n\nResponse & adaptation\nMasukan dosen mengubah rancangan dari verifikasi melalui website menjadi alur yang diawali dengan tap kartu. Saran teman mengubah cara saya menyusun penjelasan ulang.\n\n\nAgreement/action\nPersetujuan kelompok diikuti pembelian komponen, penggantian modul, perakitan, dan demonstrasi prototipe.\n\n\nRelationship outcome\nKelompok dapat menyepakati pilihan teknis sambil tetap memberi ruang bagi anggota untuk mengomentari cara usulan itu disampaikan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
@@ -7768,7 +7845,7 @@
     "href": "portfolio/week-15.html#self-assessment",
     "title": "Capstone Performance Portfolio",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nDasar penilaian\n\n\n\n\nPerson & Character\n3/4\nSaya membedakan peran dosen yang menyampaikan kebutuhan, peran saya sebagai pengusul RFID, dan peran kelompok yang mengambil keputusan.\n\n\nObjective & State\n3/4\nSaya dapat menjelaskan mengapa tujuan awal untuk memaparkan cara kerja website berubah setelah dosen menyampaikan keberatannya.\n\n\nRepertoire, Language & AI\n3/4\nSaya menggunakan ringkasan percakapan, dokumentasi demonstrasi, dan replay. Saya juga memeriksa urutan peristiwa serta batas klaim dalam draf yang dibantu AI.\n\n\nResponse & Adaptation\n4/4\nMasukan dosen mengubah alur presensi sampai ke prototipe yang didemonstrasikan. Masukan teman kemudian saya gunakan untuk memperbaiki penjelasan dalam replay.\n\n\nAgreement, Action & Relationship\n3/4\nKelompok menyepakati usulan dan bekerja sama sampai demonstrasi. Tanggapan akhir dosen belum terdokumentasi.\n\n\n\nTotal penilaian diri: 16/20 — Kompeten.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
