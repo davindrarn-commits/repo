@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "14/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -19,7 +19,85 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 - Context-collapse/reputation check, response, dan correction bila diperlukan.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat contoh artefak dan analisis komunikasi publik.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks dan peran saya
+
+Saat SMA, saya menjadi Ketua Pelaksana Peringatan Isra Mikraj 1445 H. Pada tahun-tahun sebelumnya, siswa Muslim dan non-Muslim ikut makan bersama di aula sekolah. Ketika muncul persoalan tentang keterlibatan siswa non-Muslim pada tahun itu, saya mengirim pengumuman rapat darurat melalui grup panitia.
+
+Seluruh anggota panitia sudah mengetahui persoalannya, jadi saya langsung menyebut apa yang perlu kami bahas. Tujuan saya saat mengirim pesan itu adalah mengumpulkan panitia agar kami bisa membicarakan usulan yang akan saya bawa ke pihak sekolah. Sebagai ketua pelaksana, saya berwenang mengadakan rapat dan menyampaikan hasilnya. Izin mengenai pelaksanaan kegiatan tetap menjadi wewenang sekolah.
+
+## Pengumuman dan sumber evidence
+
+::: {.evidence-block}
+**Ringkasan pengumuman berdasarkan ingatan saya.** Saya mengajak anggota panitia mengikuti rapat darurat untuk membahas keterlibatan siswa non-Muslim dalam kegiatan makan bersama pada Peringatan Isra Mikraj 1445 H.
+
+Saya sendiri yang mengirim pengumuman itu ke grup panitia. Saya sudah tidak memiliki tangkapan layar percakapannya, sehingga isi pesan di atas saya tuliskan kembali dengan kata-kata saya sekarang.
+
+[Portofolio Week 12](week-12.qmd) memuat catatan saya tentang rapat internal yang kemudian berlangsung dan usulan yang saya bawa ke pihak sekolah. Foto di [portofolio Week 11](week-11.qmd) mendokumentasikan pelaksanaan acara di aula. Keterangan mengenai pengumuman dan balasan di grup bersumber dari ingatan saya sebagai pengirim pesan.
+:::
+
+## Peta TAIDA
+
+| Tahap | Penerapannya dalam pengumuman |
+|---|---|
+| **Target** | Anggota panitia Isra Mikraj yang tergabung dalam grup. Mereka sudah mengetahui persoalan makan bersama. |
+| **Attention** | Saya mengumumkan adanya rapat darurat dan langsung menyebut persoalan yang perlu dibahas. |
+| **Interest** | Agenda rapat menyangkut kegiatan yang sedang kami siapkan. Anggota bisa memahami mengapa persoalan itu perlu dibicarakan bersama. |
+| **Desire** | Saya ingin anggota bersedia hadir dan menyampaikan pandangan sebelum saya membawa usulan panitia ke pihak sekolah. |
+| **Action** | Saya meminta anggota mengikuti rapat internal. |
+
+## Respons dan hasil rapat
+
+Seingat saya, ada anggota yang membalas dengan menyatakan siap. Dari balasan itu, yang bisa saya simpulkan adalah kesiapan mengikuti rapat. Saya baru mengetahui sikap panitia mengenai peserta makan bersama setelah kami membahasnya dalam rapat.
+
+Dalam rapat yang saya pimpin, panitia sepakat ingin tetap mengundang siswa non-Muslim seperti pada tahun-tahun sebelumnya. Saya kemudian membawa usulan itu kepada pembina Rohis dan wakil kepala sekolah bidang kesiswaan. Urutannya penting karena saat saya mengirim undangan, pembahasan internal belum berlangsung dan keputusan akhir sekolah belum kami peroleh.
+
+## Risiko salah paham dan refleksi
+
+Di dalam grup, anggota sudah tahu mengapa saya mengajak mereka rapat. Saya baru melihat risiko salah paham ketika membayangkan pengumuman itu diteruskan ke siswa di luar panitia. Kalau yang mereka baca hanya bagian tentang keterlibatan siswa non-Muslim, mereka bisa mengira keputusan soal peserta makan bersama sudah final. Nama saya sebagai ketua pelaksana juga bisa membuat pesan tersebut dibaca sebagai pengumuman resmi tentang siapa yang boleh hadir.
+
+Kalau menulis pengumuman serupa sekarang, saya akan menambahkan kalimat berikut.
+
+> Rapat ini kita adakan untuk membahas usulan yang akan kita sampaikan ke pihak sekolah. Keputusan akhir tentang peserta makan bersama masih menunggu pembahasan dengan sekolah.
+
+Tambahan itu merupakan hasil refleksi saat menyusun portofolio ini. Saya ingin pembaca bisa memahami dua hal dari pesan yang sama, yaitu apa yang akan dibahas panitia dan siapa yang berwenang mengambil keputusan akhir.
+
+## Analisis komunikasi
+
+| Elemen | Bukti dan analisis |
+|---|---|
+| Person & character | Saya mengirim pesan sebagai ketua pelaksana. Peran itu memberi saya wewenang untuk mengundang panitia dan membawa usulan mereka kepada pihak sekolah. |
+| Objective & state | Anggota sudah mengetahui persoalannya. Hal yang perlu saya sampaikan saat itu adalah tujuan rapat dan alasan mereka perlu hadir. |
+| Repertoire & language | Saya menggunakan grup panitia dan menyebut topik rapat secara langsung. Pilihan ini sesuai dengan pengetahuan anggota, tetapi pembaca di luar grup mungkin memerlukan penjelasan tambahan. |
+| Response & adaptation | Saya mengingat adanya balasan yang menyatakan siap. Perbaikan kalimat untuk memperjelas status keputusan baru saya rumuskan saat refleksi. |
+| Agreement/action | Anggota berkumpul, membahas persoalan, dan menyepakati usulan yang kemudian saya sampaikan kepada pihak sekolah. |
+| Relationship outcome | Rapat memberi anggota ruang menyampaikan pandangan sebelum saya membawa sikap panitia. Saya tidak memiliki tanggapan dari siswa di luar grup untuk menilai bagaimana mereka akan membaca pesan tersebut. |
+
+## Feedback dan tindak lanjut
+
+**Feedback yang saya terima.** Balasan siap memberi saya gambaran bahwa ada anggota yang bersedia mengikuti rapat. Pandangan mereka mengenai makan bersama baru saya dengar saat rapat berlangsung.
+
+**Latihan berikutnya.** Sebelum mengirim undangan yang membahas persoalan sensitif, saya akan membaca ulang pesannya dari sudut pandang orang di luar grup. Hal pertama yang akan saya periksa adalah apakah pembaca bisa membedakan usulan yang masih akan dibahas dan keputusan yang sudah ditetapkan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Dasar penilaian |
+|---|---:|---|
+| Person & Character | 3/4 | Saya menjelaskan siapa penerima pengumuman, peran saya sebagai ketua, dan batas wewenang saya. |
+| Objective & State | 3/4 | Saya mengetahui bahwa panitia sudah memahami persoalannya dan menetapkan tindakan yang jelas, yaitu hadir dalam rapat. |
+| Repertoire, Language & AI | 3/4 | Saya memilih grup panitia dan menyampaikan agenda secara langsung. Redaksi asli pesan sudah tidak tersedia untuk ditinjau kembali. |
+| Response & Adaptation | 2/4 | Saya mengingat respons kesiapan anggota. Usulan perbaikan kalimat baru muncul saat saya merefleksikan pengalaman ini. |
+| Agreement, Action & Relationship | 3/4 | Rapat terlaksana dan menghasilkan usulan bersama yang saya bawa kepada pihak sekolah. |
+
+**Total penilaian diri: 14/20.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

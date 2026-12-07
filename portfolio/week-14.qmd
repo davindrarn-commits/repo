@@ -1,10 +1,10 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15/20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "Penggunaan AI untuk menyusun draf pertanyaan Google Form tentang kebutuhan sistem presensi mahasiswa ITB."
 categories: [AI, Ethics]
 ---
 
@@ -19,7 +19,79 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 - Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat contoh penggunaan AI dan revisi manusia.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks dan tujuan
+
+Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), saya mengusulkan ide website presensi untuk menangani persoalan titip absen di ITB. Waktu itu saya sudah punya gambaran tentang aplikasi yang ingin dibuat. Hal yang masih perlu saya cari tahu adalah apakah mahasiswa lain juga merasa solusi seperti itu dibutuhkan.
+
+Untuk mengambil data, saya menyusun Google Form yang bisa diisi mahasiswa ITB dari semua angkatan di kampus Ganesha, Jatinangor, dan Cirebon. Saya menentukan tujuan form dan sasaran respondennya. Untuk menyusun draf awal pertanyaan, saya meminta bantuan AI.
+
+## Penggunaan AI dan revisi saya
+
+Inti permintaan saya kepada AI adalah membuat draf pertanyaan untuk mencari tahu apakah mahasiswa membutuhkan solusi presensi yang saya usulkan. Saya merangkum instruksi itu berdasarkan ingatan saya.
+
+| Tahap | Proses penyusunan Google Form |
+|---|---|
+| Sebelum menggunakan AI | Saya menentukan persoalan yang ingin dibahas dan siapa yang bisa mengisi form. Kebutuhan mahasiswa terhadap aplikasi masih menjadi pertanyaan. |
+| Output AI | AI menghasilkan draf pertanyaan yang saya gunakan sebagai bahan awal untuk menyusun form. |
+| Revisi saya | Saya membaca kembali pertanyaan dari AI, lalu mengubah redaksinya agar sesuai dengan gaya penulisan saya sebelum memasukkannya ke Google Form. |
+
+Dalam proses ini, AI berperan sebagai *copilot*. Saya meminta bantuan untuk menyusun draf awal, lalu saya sendiri yang menentukan kalimat yang akhirnya dibaca mahasiswa. Perubahan yang paling saya ingat ada pada pilihan kata dan cara menyusun pertanyaan.
+
+## Evidence dan kontribusi saya
+
+::: {.evidence-block}
+[Portofolio Week 7](week-07.qmd) memuat konteks tugas besar PRD dan prototipe website presensi yang kemudian dipresentasikan kelompok saya kepada dosen.
+
+Untuk proses penyusunan Google Form, saya menggunakan catatan pengalaman saya sendiri. Kontribusi saya mencakup penentuan tujuan dan sasaran form, pemberian instruksi kepada AI, serta penulisan ulang pertanyaan. Pasangan kalimat asli dari AI dan versi akhirnya di form belum saya sertakan, sehingga perubahan redaksi yang bisa saya jelaskan di sini masih sebatas prosesnya.
+:::
+
+## Privasi, risiko, dan batas penggunaan AI
+
+Saat melihat kembali prosesnya, saya menyadari bahwa posisi saya sebagai pengusul aplikasi bisa memengaruhi cara saya bertanya. Saya sudah tertarik mengembangkan website presensi tersebut. Kalau pertanyaan di form sejak awal memberi kesan bahwa aplikasi itu pasti diperlukan, mahasiswa yang merasa sistem presensinya sudah cukup akan kesulitan menyampaikan pengalamannya. Saya pun akan sulit membedakan apakah jawaban yang terkumpul mencerminkan kebutuhan mereka atau dipengaruhi cara saya bertanya.
+
+Untuk membuat draf pertanyaan, AI cukup diberi konteks proyek, tujuan survei, dan gambaran umum calon responden. Nama, NIM, dan jawaban pribadi mahasiswa tidak diperlukan untuk pekerjaan tersebut.
+
+Saya membatasi peran AI sampai penyusunan draf karena hal yang ingin saya ketahui adalah pengalaman mahasiswa. AI bisa membantu merumuskan pertanyaan. Alasan seseorang membutuhkan atau tidak membutuhkan aplikasi tetap perlu datang dari orang yang mengisi form.
+
+## Analisis komunikasi
+
+| Elemen | Bukti dan analisis |
+|---|---|
+| Person & character | Saya adalah anggota kelompok yang mengusulkan ide website. Mahasiswa dari tiga kampus menjadi calon responden karena pengalaman merekalah yang ingin saya pahami. |
+| Objective & state | Saya sudah memiliki ide solusi, tetapi saat menyusun form saya belum tahu apakah kebutuhan itu juga dirasakan mahasiswa lain. |
+| Repertoire & language | Saya memilih Google Form agar mahasiswa dari berbagai kampus dan angkatan bisa mengisinya. Saya menyesuaikan bahasa draf AI dengan gaya penulisan saya. |
+| Response & adaptation | Setelah membaca output AI, saya mengubah cara penyampaian pertanyaannya sebelum menggunakannya di form. |
+| Agreement/action | Saya menyusun form untuk meminta masukan langsung dari mahasiswa. Pengaruh jawaban mereka terhadap keputusan proyek belum terdokumentasi di sini. |
+| Relationship outcome | Mahasiswa mendapat ruang untuk menilai ide dari sudut pandang mereka. Sebagai pengusul, saya perlu mempertimbangkan juga jawaban dari orang yang merasa aplikasi tersebut tidak diperlukan. |
+
+## Feedback dan tindak lanjut
+
+Saat meninjau draf AI, perhatian saya waktu itu paling banyak tertuju pada pilihan kata. Saya ingin pertanyaan di form terasa wajar saat saya sendiri yang menyampaikannya. Perubahan yang bisa saya ceritakan berasal dari peninjauan tersebut. Saya belum menyertakan contoh masukan responden yang kemudian mengubah isi form.
+
+Kalau menyusun form serupa lagi, saya ingin membaca setiap pertanyaan dari sudut pandang mahasiswa yang belum pernah mengalami masalah presensi. Hal yang ingin saya periksa sederhana: apakah mereka bisa menjawab sesuai pengalamannya tanpa harus menyetujui asumsi saya? Kalau jawabannya sulit, berarti ada bagian dari pertanyaan yang perlu saya tulis ulang meskipun bahasanya sudah terdengar natural.
+
+Untuk penulisan portofolio ini, saya juga menggunakan AI untuk menyusun draf berdasarkan pengalaman yang saya ceritakan. Saya memeriksa drafnya dan memastikan ringkasan instruksi serta penjelasan tentang revisi sesuai dengan yang masih saya ingat.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Dasar penilaian |
+|---|---:|---|
+| Person & Character | 3/4 | Saya menjelaskan peran saya sebagai pengusul ide dan alasan mahasiswa dari tiga kampus menjadi pihak yang perlu saya dengar. |
+| Objective & State | 3/4 | Saya membedakan solusi yang sudah saya bayangkan dari kebutuhan mahasiswa yang masih perlu diperiksa melalui form. |
+| Repertoire, Language & AI | 3/4 | Saya menggunakan AI untuk menyusun draf awal, lalu menentukan sendiri redaksi yang dipakai di Google Form. |
+| Response & Adaptation | 3/4 | Saya menindaklanjuti output AI dengan menulis ulang pertanyaannya sesuai gaya saya sebelum digunakan. |
+| Agreement, Action & Relationship | 3/4 | Saya menyusun Google Form sebagai langkah konkret untuk meminta pandangan mahasiswa dan menempatkan mereka sebagai pihak yang menilai apakah solusi tersebut dibutuhkan. |
+
+**Total penilaian diri: 15/20 — Kompeten.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

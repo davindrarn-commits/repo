@@ -1,10 +1,10 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Usulan RFID setelah asistensi PRD, masukan dari teman sekelompok, dan replay penjelasan rancangan presensi."
 categories: [Assessment, Capstone]
 ---
 
@@ -14,14 +14,91 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 
 ## Evidence wajib
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian.
 
 - Person/character/state map dan performance plan.
 - Rekaman/transcript, observer feedback, serta decisive adaptation.
 - Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat contoh analisis percakapan, feedback, dan replay.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks dan rencana komunikasi
+
+Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), kelompok saya mengembangkan prototipe website presensi untuk mengurangi titip absen. Rancangan awal kami menggunakan lokasi GPS dan *selfie* untuk memeriksa kehadiran mahasiswa. Saya mengerjakan antarmuka website dan membantu sebagian pemrogramannya.
+
+Saat asistensi, tujuan kami adalah menjelaskan alur presensi dan menunjukkan bagaimana kedua langkah verifikasi itu bekerja. Dosen memahami alurnya, tetapi menilai bahwa lokasi dan foto masih bisa dimanipulasi. Ia menginginkan perangkat fisik di ruang kelas. Setelah asistensi selesai, saya membawa masukan itu ke diskusi kelompok. Saya mengusulkan RFID agar ada satu tahap presensi yang dilakukan menggunakan perangkat di kelas.
+
+## Peta pihak yang terlibat
+
+| Pihak | Peran | Pandangan dan tujuan saat itu |
+|---|---|---|
+| Saya | Anggota kelompok yang mengerjakan antarmuka website, membantu pemrograman, dan mengusulkan RFID. | Awalnya saya ikut menjelaskan rancangan berbasis GPS dan *selfie*. Setelah asistensi, saya ingin mencari cara menghubungkan perangkat di kelas dengan website yang sudah kami buat. |
+| Dosen PRD | Pembimbing dan penilai yang memberi masukan saat asistensi. | Dosen sudah memahami cara kerja website. Hal yang masih menjadi perhatian beliau adalah bagaimana proses presensi bisa dikaitkan dengan kehadiran fisik di kelas. |
+| Teman sekelompok | Ikut mempertimbangkan usulan dan mengerjakan perubahan rancangan. | Mereka menyetujui ide RFID. Salah seorang teman juga mengingatkan saya agar menjelaskan alasan perangkat itu diperlukan. |
+
+## Evidence percakapan dan perubahan rancangan
+
+::: {.evidence-block}
+Saya tidak menyertakan rekaman atau transkrip asli. Tabel berikut merangkum dua percakapan berdasarkan ingatan saya dan catatan proyek. Masukan dosen saya terima saat asistensi, sedangkan usulan RFID saya sampaikan kepada kelompok setelah asistensi selesai.
+
+| Momen | Ringkasan percakapan | Tindak lanjut |
+|---|---|---|
+| Asistensi dengan dosen | Kami menjelaskan verifikasi melalui GPS dan *selfie*. Dosen menyampaikan bahwa keduanya masih bisa dimanipulasi dan menginginkan perangkat di ruang kelas. | Saya membawa kebutuhan tersebut ke diskusi kelompok. |
+| Diskusi kelompok setelah asistensi | Saya mengusulkan agar mahasiswa melakukan tap kartu pada pembaca RFID di kelas sebelum melanjutkan presensi melalui website. Teman-teman menyetujui ide itu. | Kelompok sepakat menambahkan RFID ke prototipe. |
+| Masukan dari teman dalam diskusi | Salah seorang teman menyarankan agar saya menjelaskan mengapa RFID dibutuhkan. Saya masih mengingat inti sarannya, tetapi tidak mengingat kalimat lengkapnya. | Saat menyusun *replay* untuk portofolio ini, saya mendahulukan alasan penambahan RFID sebelum menjelaskan cara kerjanya. |
+
+[Portofolio Week 9](week-09.qmd) memuat catatan asistensi dan foto demonstrasi perangkat RFID bersama website. [Portofolio Week 10](week-10.qmd) memuat proses pengadaan komponen, penggantian modul RFID, dan dokumentasi prototipe akhir. Foto-foto tersebut mendukung keterangan bahwa perubahan rancangan benar-benar dikerjakan. Keterangan tentang saran teman bersumber dari ingatan saya.
+:::
+
+Perubahan terpenting terjadi ketika kami menanggapi keberatan dosen. Sebelumnya, mahasiswa bisa memulai presensi langsung dari website. Dalam rancangan yang kami kerjakan setelah diskusi, kartu perlu dibaca oleh perangkat RFID di kelas agar nama mahasiswa muncul sebagai pilihan di website. Setelah itu, mahasiswa dapat melanjutkan verifikasi dengan *selfie*. Masukan saat asistensi akhirnya mengubah urutan tindakan yang harus dilakukan pengguna.
+
+## Kesepakatan, tindakan, dan hubungan kerja
+
+Setelah kelompok menyetujui usulan RFID, saya membeli komponen yang dibutuhkan. Modul RFID pertama tidak bisa digunakan sehingga saya membeli penggantinya. Kelompok kemudian melanjutkan perakitan dan pengujian sampai prototipe dapat didemonstrasikan.
+
+Hal yang saya ingat dari diskusi kelompok itu adalah teman saya bisa menyetujui idenya sekaligus memberi masukan tentang cara saya menjelaskannya. Persetujuan teman-teman membuat kami bisa mulai mengerjakan prototipe. Sementara itu, saran untuk menjelaskan alasan penggunaan RFID memberi saya bahan untuk memperbaiki cara menyampaikan usulan. Hasil yang bisa saya pastikan adalah kelompok menjalankan keputusan tersebut sampai tahap demonstrasi. Saya belum memiliki catatan tanggapan akhir dosen terhadap hasilnya.
+
+## Observer feedback dan replay
+
+Teman yang mendengar usulan saya menyarankan agar saya menjelaskan **kenapa RFID dibutuhkan**. Kalau saya hanya menjelaskan urutan tap kartu lalu *selfie*, orang bisa mengikuti langkahnya tanpa memahami mengapa kelompok menambah perangkat baru.
+
+Berikut versi penjelasan yang akan saya gunakan sekarang jika mendapat kesempatan menyampaikan kembali usulan itu.
+
+> Waktu asistensi, dosen menyoroti bahwa lokasi GPS dan *selfie* masih bisa dimanipulasi. Karena itu, saya mengusulkan satu langkah tambahan di kelas. Mahasiswa perlu tap kartu pada pembaca RFID sebelum namanya muncul di website dan ia bisa lanjut ke tahap *selfie*. Dari tap itu, yang bisa kita pastikan adalah kartunya terbaca di kelas. Identitas orang yang membawa kartu masih perlu diperiksa.
+
+Dalam *replay* ini, saya mulai dari persoalan yang disampaikan dosen. Saya juga menjelaskan batas kemampuan alat supaya teman-teman bisa menilai apa yang benar-benar ditambahkan RFID ke sistem presensi.
+
+## Analisis komunikasi
+
+| Elemen | Bukti dan analisis |
+|---|---|
+| Person & character | Dosen menyampaikan kebutuhan saat asistensi. Saya mengusulkan pilihan perangkat setelahnya, dan kelompok yang memutuskan untuk mengerjakannya. |
+| Objective & state | Dosen sudah memahami alur website. Keberatannya menunjukkan bahwa hal yang perlu kami jawab adalah bagaimana presensi dikaitkan dengan tindakan di ruang kelas. |
+| Repertoire & language | Penjelasan saat asistensi berfokus pada alur GPS dan *selfie*. Dalam *replay*, saya menghubungkan keberatan dosen, alasan memilih RFID, dan batas verifikasinya. |
+| Response & adaptation | Masukan dosen mengubah rancangan dari verifikasi melalui website menjadi alur yang diawali dengan tap kartu. Saran teman mengubah cara saya menyusun penjelasan ulang. |
+| Agreement/action | Persetujuan kelompok diikuti pembelian komponen, penggantian modul, perakitan, dan demonstrasi prototipe. |
+| Relationship outcome | Kelompok dapat menyepakati pilihan teknis sambil tetap memberi ruang bagi anggota untuk mengomentari cara usulan itu disampaikan. |
+
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Dasar penilaian |
+|---|---:|---|
+| Person & Character | 3/4 | Saya membedakan peran dosen yang menyampaikan kebutuhan, peran saya sebagai pengusul RFID, dan peran kelompok yang mengambil keputusan. |
+| Objective & State | 3/4 | Saya dapat menjelaskan mengapa tujuan awal untuk memaparkan cara kerja website berubah setelah dosen menyampaikan keberatannya. |
+| Repertoire, Language & AI | 3/4 | Saya menggunakan ringkasan percakapan, dokumentasi demonstrasi, dan *replay*. Saya juga memeriksa urutan peristiwa serta batas klaim dalam draf yang dibantu AI. |
+| Response & Adaptation | 4/4 | Masukan dosen mengubah alur presensi sampai ke prototipe yang didemonstrasikan. Masukan teman kemudian saya gunakan untuk memperbaiki penjelasan dalam *replay*. |
+| Agreement, Action & Relationship | 3/4 | Kelompok menyepakati usulan dan bekerja sama sampai demonstrasi. Tanggapan akhir dosen belum terdokumentasi. |
+
+**Total penilaian diri: 16/20 — Kompeten.**
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
