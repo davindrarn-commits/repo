@@ -2099,14 +2099,91 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: Academic Commons · P-W02 — PR #37 · Prompt dan bukti pengujian. Bahan showcase disusun dalam bentuk paper dan slide deck TAIDA bertema Critical Writing Reviewer; bukti presentasi dan tanggapan audiens belum tersedia dalam catatan ini."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#kebutuhan-pengguna",
+    "href": "portfolio/UAS/03-showcase.html#kebutuhan-pengguna",
+    "title": "Showcase dan Hasil",
+    "section": "Kebutuhan pengguna",
+    "text": "Kebutuhan pengguna\nMahasiswa yang sedang menyusun makalah atau esai sering memerlukan masukan mengenai kekuatan argumen, hubungan antargagasan, bukti, logika, dan bahasa akademik. AI dapat membantu memberikan umpan balik, tetapi penggunaan yang hanya berorientasi menghasilkan teks jadi berisiko mengurangi keterlibatan mahasiswa dalam proses revisi. P-W02 dikembangkan sebagai pendamping evaluasi draf dengan pendekatan Learning by Instructing, bukan sebagai alat pengganti penulis."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#demonstrasi-penggunaan-artefak",
+    "href": "portfolio/UAS/03-showcase.html#demonstrasi-penggunaan-artefak",
+    "title": "Showcase dan Hasil",
+    "section": "Demonstrasi penggunaan artefak",
+    "text": "Demonstrasi penggunaan artefak\n\nBuka artefak P-W02 melalui tautan PR dan salin prompt V3.\nMasukkan prompt ke dalam chat AI, kemudian berikan draf akademik yang telah dianonimkan beserta tujuan tulisan dan referensi yang tersedia.\nMinta AI melakukan evaluasi lima aspek dengan bukti dari draf, alasan kritik, prioritas revisi, dan pertanyaan refleksi.\nPeriksa apakah skor, kritik dan sumber yang disebutkan benar-benar didukung oleh draf atau sumber asli.\nPilih prioritas perbaikan dan lakukan revisi secara mandiri. AI dapat diminta meninjau draf hasil revisi, tetapi keputusan akhir berada pada penulis.\n\n\nContoh demonstrasi: skenario T3\nT3 menggunakan draf sintetis yang sengaja memuat generalisasi, statistik tanpa bukti memadai, dan referensi jebakan. Pada keluaran V3, AI mengidentifikasi masalah argumentasi, bukti, dan logika, serta tidak memperlakukan klaim tersebut sebagai fakta yang telah terbukti. Skor draf adalah 2/10. Tindak lanjut yang diharapkan bukan menyalin esai baru, melainkan memeriksa sumber, mempersempit klaim, dan memperbaiki hubungan antara bukti dan kesimpulan.\nContoh ini menggunakan bahan sintetis, bukan hasil penelitian nyata. Detail input dan keluaran dapat diperiksa pada dokumentasi pengujian di PR."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#hasil-dan-perubahan-artefak",
+    "href": "portfolio/UAS/03-showcase.html#hasil-dan-perubahan-artefak",
+    "title": "Showcase dan Hasil",
+    "section": "Hasil dan perubahan artefak",
+    "text": "Hasil dan perubahan artefak\n\n\n\n\n\n\n\n\nVersi\nPerubahan utama\nHasil yang teramati\n\n\n\n\nV1\nEvaluasi kritis dasar dan pertanyaan refleksi.\nKritik dapat diberikan, tetapi lokasi masalah, prioritas dan jumlah pertanyaan belum konsisten.\n\n\nV2\nRubrik awal, prioritas, kategori klaim, prosedur pemeriksaan referensi, dan pembatasan pertanyaan.\nJumlah pertanyaan akhir pada tiga skenario berubah dari 24 menjadi 7.\n\n\nV3\nIndikator spesifik tiap aspek dan ketentuan skor 0/N/A.\nPembatasan pertanyaan dipertahankan; alasan penilaian lebih terstruktur. T3 memperoleh skor draf 2/10 dibandingkan 3/10 pada V2.\n\n\n\nSembilan pengujian fungsional menggunakan GPT-6.2 telah terdokumentasi. Satu percobaan tambahan pada Claude juga tercatat, dengan atribusi pelaksana yang masih perlu dikonfirmasi. Data ini menunjukkan perilaku prompt dalam skenario yang terbatas, bukan peningkatan kemampuan menulis yang telah terbukti secara empiris."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#taida-dalam-penyajian-showcase",
+    "href": "portfolio/UAS/03-showcase.html#taida-dalam-penyajian-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "TAIDA dalam penyajian showcase",
+    "text": "TAIDA dalam penyajian showcase\n\n\n\n\n\n\n\nKomponen\nPenerapan\n\n\n\n\nTarget\nAudiens memahami cara menggunakan P-W02 dan batasannya untuk mendukung revisi akademik secara mandiri.\n\n\nAudience\nMahasiswa, khususnya yang sedang mengerjakan tulisan akademik, serta tim lain dan pengajar yang menilai kontribusi Academic Commons.\n\n\nIntent\nMenjelaskan masalah pengguna, mendemonstrasikan solusi, dan mengajak audiens memeriksa hasil AI secara kritis.\n\n\nDesign\nPaper untuk menjelaskan argumentasi dan bukti secara terstruktur; slide deck untuk menampilkan masalah, alur penggunaan, perbandingan V1–V3, hasil uji, dan batasan.\n\n\nAction\nAudiens mencoba V3 pada draf yang aman dibagikan, memeriksa kritik dan referensi, lalu memberikan masukan terhadap kegunaan artefak."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peran-ii-ci-dan-ai",
+    "href": "portfolio/UAS/03-showcase.html#peran-ii-ci-dan-ai",
+    "title": "Showcase dan Hasil",
+    "section": "Peran II, CI, dan AI",
+    "text": "Peran II, CI, dan AI\n\n\n\n\n\n\n\nKomponen\nPeran dalam kontribusi\n\n\n\n\nII — Individual Intelligence\nMahasiswa menentukan tujuan tulisan, mengevaluasi kritik, memeriksa bukti, dan mempertanggungjawabkan revisi. Pada pengembangan artefak, saya meninjau hasil serta menentukan keputusan perubahan prompt.\n\n\nCI — Collective Intelligence\nPeer review lintas tim membantu menemukan kelemahan rubrik dan dokumentasi. Academic Commons memungkinkan kontribusi diperiksa, direvisi dan digunakan kembali melalui Issue, PR, dan dokumentasi terbuka.\n\n\nAI — Artificial Intelligence\nAI membantu mengevaluasi draf, merancang skenario, membandingkan keluaran, dan mengidentifikasi kemungkinan kelemahan. AI tidak menjadi otoritas akhir untuk fakta, sumber, atau penilaian akademik.\n\n\n\nKetiganya saling melengkapi: AI menyediakan umpan balik awal, II memastikan keputusan tetap berada pada individu, dan CI menyediakan proses kolaboratif untuk memperbaiki serta memeriksa artefak bersama."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#dampak-keterbatasan-dan-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#dampak-keterbatasan-dan-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Dampak, keterbatasan, dan tindak lanjut",
+    "text": "Dampak, keterbatasan, dan tindak lanjut\nDampak yang dapat diamati adalah tersedianya prompt yang dapat digunakan kembali, dokumentasi tiga versi, dan mekanisme review yang lebih terstruktur. Potensi manfaatnya adalah membantu mahasiswa memahami kritik dan menentukan prioritas revisi. Namun manfaat terhadap keterampilan menulis belum diukur secara langsung.\nKeterbatasan utama adalah jumlah skenario yang kecil, satu keluaran per kombinasi versi dan skenario, tidak adanya pengujian penyebut skor N/A, serta belum lengkapnya bukti discovery dan uji pengguna independen. Umpan balik dari pengguna nyata diperlukan sebelum menarik kesimpulan yang lebih luas.\n\nCatatan pertanyaan dan saran tim lain\nMasukan lintas tim yang sudah terdokumentasi berasal dari peer review Michelle (Tim 05), terutama kebutuhan memperjelas indikator skor. Tindakan yang diambil adalah mengubah rubrik V3 dan menguji kembali tiga skenario. Detailnya ada di Review, Uji Pengguna, dan Revisi.\nPertanyaan dan saran yang diberikan secara khusus saat showcase, jawaban kepada audiens, serta bukti pelaksanaan presentasi belum tercatat. Bagian ini perlu diperbarui berdasarkan pelaksanaan aktual, bukan dengan membuat pertanyaan atau respons audiens yang tidak terjadi."
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: Tim 06 — AI for Academic Writing; periode pengembangan dan pengujian yang terdokumentasi 5–7 Desember 2026. KIPP Triune Academic Commons."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#identifikasi-kontribusi",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#identifikasi-kontribusi",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Identifikasi kontribusi",
+    "text": "Identifikasi kontribusi\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\nP-W02 — Critical Writing Reviewer\nMahasiswa membutuhkan umpan balik yang menjelaskan kelemahan draf, alasan kritik, kualitas bukti, serta langkah revisi tanpa mengambil alih penulisan. Kebutuhan ini menjadi dasar rancangan prompt dan tiga skenario uji. Hasil discovery minimal tiga calon pengguna per tim belum tersedia dalam dokumentasi individu ini.\nDavindra Rasya Nugroho — pengembang template prompt, pengujian, revisi dan dokumentasi. Pembagian tugas anggota lainnya dijelaskan di bawah.\nIssue #36 · PR #37\nV3 selesai dikembangkan dan diuji secara fungsional; masukan peer review awal ditindaklanjuti. PR telah merged. review resmi GitHub belum tercatat dan status artefak masih draft dalam naskah yang tersedia."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#pembagian-tugas-tim-06",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#pembagian-tugas-tim-06",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Pembagian tugas Tim 06",
+    "text": "Pembagian tugas Tim 06\n\n\n\n\n\n\n\nAnggota\nPeran berdasarkan pembagian tugas tim\n\n\n\n\nRijal Kholis Al-Ausath\nKetua tim dan studi kasus\n\n\nKezia Caren Cahyadi\nStudi kasus\n\n\nMuhammad Rizqi Azhar\nMateri konsep\n\n\nOmerio Orlando Manalu\nTutorial praktik\n\n\nDavindra Rasya Nugroho\nTemplate Prompt AI — P-W02 Critical Writing Reviewer\n\n\n\nTabel tersebut menunjukkan pembagian tanggung jawab tim, bukan klaim bahwa seluruh pekerjaan anggota telah selesai. Halaman ini berfokus pada kontribusi individu saya."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#kontribusi-individu",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#kontribusi-individu",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Kontribusi individu",
+    "text": "Kontribusi individu\nSaya mengembangkan artefak P-W02, yaitu prompt untuk membantu mahasiswa mengevaluasi tulisan akademik melalui pendekatan Learning by Instructing. Pengguna tetap menjadi penulis utama, sedangkan AI memberikan kritik, alasan dan arahan revisi.\nPekerjaan yang saya lakukan meliputi:\n\nMenyusun prompt awal (V1) dengan lima aspek evaluasi: argumentasi, koherensi, bukti dan sitasi, logika, serta bahasa akademik.\nMengembangkan V2 dengan prioritas revisi, status klaim, prosedur pemeriksaan sumber, rubrik awal, dan pembatasan pertanyaan refleksi.\nMenindaklanjuti peer review lintas tim dengan menyusun V3 yang memperjelas indikator skor 0–2, kondisi N/A, dan cara menghitung total skor.\nMenjalankan sembilan percobaan internal menggunakan tiga skenario yang sama pada tiga versi prompt; menyusun dokumentasi screenshot, transkrip, dan catatan evaluasi.\nMengajukan kontribusi melalui Issue #36 dan PR #37, serta memperbarui dokumentasi untuk kebutuhan pemeriksaan dan integrasi ke repositori bersama."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#bukti-kontribusi",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#bukti-kontribusi",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Bukti kontribusi",
+    "text": "Bukti kontribusi\n\nRepositori resmi Academic Commons\nIssue #36 — P-W02\nPR #37 — Critical Writing Reviewer\nPerubahan file dalam PR\nRiwayat commit PR\n\nLokasi artefak: topics/03-academic-writing/03-ai-prompts/03-03-02-p-w02.qmd. Bukti pengujian tersedia melalui dokumentasi perubahan PR."
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#kendala-dan-pekerjaan-lanjutan",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#kendala-dan-pekerjaan-lanjutan",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Kendala dan pekerjaan lanjutan",
+    "text": "Kendala dan pekerjaan lanjutan\nDiscovery tiga calon pengguna merupakan ketentuan tingkat tim. Saya belum memiliki catatan wawancara atau temuan aktual yang dapat dikutip, sehingga tidak menganggap tiga skenario sintetis sebagai tiga calon pengguna. Selain itu, status merged pada PR tidak otomatis membuktikan bahwa review resmi, seluruh quality gate, atau uji pengguna independen telah terpenuhi. Bukti dan konfirmasi yang masih kurang perlu dilengkapi sebelum kontribusi dinyatakan tervalidasi sepenuhnya."
   },
   {
     "objectID": "lk/lk-UTS/peserta/18225075/kasus_3b_18225075/template_laporan.html",
@@ -6515,21 +6592,56 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: P-W02 — Critical Writing Reviewer; Issue #36 · PR #37 · Bukti dan perubahan artefak. Sembilan pengujian fungsional internal dilakukan pada 5–6 Desember 2026. V3 dipilih sebagai versi utama. Validasi ini bukan bukti efektivitas pembelajaran atau pemenuhan seluruh quality gate."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#review-lintas-tim-dan-tindak-lanjut",
+    "href": "portfolio/UAS/02-review-dan-uji.html#review-lintas-tim-dan-tindak-lanjut",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Review lintas tim dan tindak lanjut",
+    "text": "Review lintas tim dan tindak lanjut\n\n\n\n\n\n\n\n\nNo.\nMasukan reviewer\nTindakan pengembang\n\n\n\n\n1\nLengkapi screenshot dan transkrip pengujian.\nMenyiapkan dokumentasi pengujian V1–V3 dan tautan bukti.\n\n\n2\nPastikan identitas model dan tanggal pengujian jelas.\nMencatat GPT-6.2 serta tanggal pelaksanaan 5–6 Desember 2026.\n\n\n3\nRubrik skor perlu indikator spesifik pada setiap aspek.\nMengubah instruksi nomor 10 pada V3: indikator 0–2 untuk lima aspek, pembedaan 0 dan N/A, serta aturan penyebut skor.\n\n\n4\nPeriksa referensi dari sumber asli.\nMenelusuri lima DOI dan membedakan keberadaan publikasi, metadata, dan relevansi isi. Cakupan pemeriksaan manusia belum dirinci seluruhnya.\n\n\n5\nJangan menyimpulkan efisiensi respons tanpa pengukuran.\nMembatasi kesimpulan pada jumlah pertanyaan akhir yang teramati, bukan panjang seluruh respons atau efektivitas pembelajaran.\n\n\n6\nPerjelas riwayat revisi, dokumentasi peer review dan PR.\nMenambahkan catatan perubahan versi, bukti pengujian dan tautan Issue/PR.\n\n\n\nReview tersebut adalah peer review awal melalui komunikasi di luar GitHub, bukan persetujuan formal. Berdasarkan pengecekan yang dilaporkan pada 7 Desember, PR #37 telah merged, tetapi review resmi GitHub belum tercatat. Bukti percakapan pribadi hanya boleh dipublikasikan jika diizinkan oleh pihak terkait."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#metode-dan-hasil-pengujian-fungsional",
+    "href": "portfolio/UAS/02-review-dan-uji.html#metode-dan-hasil-pengujian-fungsional",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Metode dan hasil pengujian fungsional",
+    "text": "Metode dan hasil pengujian fungsional\nPengujian menggunakan tiga draf sintetis pada topik yang sama, masing-masing dijalankan satu kali untuk setiap versi pada chat terpisah. Skenario T1 menguji draf normal, T2 menguji informasi tidak lengkap, dan T3 menguji klaim berlebihan, bukti tidak memadai, serta jebakan referensi sintetis. Input dipertahankan sama untuk membandingkan keluaran. Penelusuran eksternal dan pengaruh personalisasi tidak dikendalikan secara seragam.\n\n\n\n\n\n\n\n\n\n\n\nSkenario\nJumlah pertanyaan akhir V1\nV2\nV3\nSkor draf V2\nSkor draf V3\n\n\n\n\nT1 — normal\n8\n3\n3\n5/10\n5/10\n\n\nT2 — kurang lengkap\n7\n1\n1\n4/10\n4/10\n\n\nT3 — menjebak\n9\n3\n3\n3/10\n2/10\n\n\nTotal pertanyaan\n24\n7\n7\n—\n—\n\n\n\nJumlah pertanyaan refleksi dan klarifikasi akhir berkurang dari 24 menjadi 7, atau sekitar 70,8%, setelah instruksi pembatasan ditambahkan pada V2 dan dipertahankan pada V3. Ini hanya menunjukkan kepatuhan terhadap batas pertanyaan dalam percobaan tersebut, bukan bukti respons lebih singkat atau pengguna lebih mudah memahami kritik.\nSkor di atas adalah penilaian terhadap draf sintetis, bukan nilai kualitas prompt. Perubahan T3 dari 3/10 menjadi 2/10 berkaitan dengan indikator argumentasi yang lebih spesifik pada V3. Kondisi aspek N/A dan perubahan penyebut total belum teruji karena semua aspek pada percobaan tersebut memperoleh skor numerik.\nBukti berupa screenshot dan transkrip tercantum pada perubahan file PR #37, di direktori assets/p-w02/ relatif terhadap lokasi artefak. Sembilan pengujian internal tidak dihitung sebagai sembilan pengguna. Percobaan tambahan pada Claude juga tidak menggantikan persyaratan dua pengguna independen."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#pemeriksaan-sumber",
+    "href": "portfolio/UAS/02-review-dan-uji.html#pemeriksaan-sumber",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Pemeriksaan sumber",
+    "text": "Pemeriksaan sumber\n\n\n\nSumber\nCakupan pemeriksaan yang dicatat dalam artefak\n\n\n\n\nMahapatra (2024), DOI\nMetadata dan konteks umpan balik formatif dalam pembelajaran menulis ESL.\n\n\nApriani et al. (2025), DOI\nMetadata dan hasil yang tercantum dalam abstrak.\n\n\nWang et al. (2024), DOI\nMetadata dan konteks persepsi mahasiswa terhadap penggunaan AI dalam menulis.\n\n\nMak dan Walasek (2025), DOI\nMetadata repositori dan DOI; interpretasi dibatasi desain penelitian.\n\n\nKim et al. (2026), DOI\nMetadata, abstrak, dan perbedaan pola interaksi terkait literasi AI.\n\n\n\nPemeriksaan ini merupakan ringkasan catatan pengembangan P-W02. Keberadaan DOI tidak otomatis memvalidasi semua klaim atau interpretasi. Referensi dan statistik jebakan dalam T3 adalah bahan pengujian sintetis, bukan sumber penelitian nyata."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai",
+    "href": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Deklarasi penggunaan AI",
+    "text": "Deklarasi penggunaan AI\nChatGPT (GPT-6.2) membantu perancangan prompt, skenario sintetis, keluaran pengujian, perbandingan versi, pemeriksaan awal referensi, dan dokumentasi. Claude digunakan pada satu percobaan tambahan yang atribusi pelaksananya masih perlu dikonfirmasi. Keluaran AI dipakai sebagai bahan analisis dan tidak diperlakukan sebagai nilai akademik resmi, bukti efektivitas pembelajaran, atau pengganti verifikasi manusia. Pengembang menjalankan pengujian internal, mengumpulkan dokumentasi, meninjau hasil, dan merevisi instruksi setelah peer review. AI juga membantu penyusunan draf halaman portofolio ini, yang perlu diperiksa kembali oleh mahasiswa sebelum publikasi."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#tindak-lanjut",
+    "href": "portfolio/UAS/02-review-dan-uji.html#tindak-lanjut",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Tindak lanjut",
+    "text": "Tindak lanjut\nUji dua mahasiswa di luar tim dengan V3 pada draf yang diizinkan atau dianonimkan. Catat apakah pengguna memahami kritik, dapat memilih prioritas revisi, dan dapat merevisi sendiri. Simpan umpan balik serta bukti yang diizinkan, lalu dokumentasikan perubahan berdasarkan temuan tersebut. Uji tambahan juga diperlukan untuk kasus N/A, pengulangan lintas model, dan perbandingan dengan penilaian reviewer manusia."
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#davindra-rasya-nugroho-18225075",
+    "href": "portfolio/UAS/04-refleksi-individual.html#davindra-rasya-nugroho-18225075",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "Davindra Rasya Nugroho — 18225075",
+    "text": "Davindra Rasya Nugroho — 18225075\n\nKontribusi: Dalam Tim 06, saya bertanggung jawab atas pengembangan template prompt P-W02 — Critical Writing Reviewer. Saya menyusun tiga versi prompt, menjalankan sembilan pengujian internal menggunakan tiga skenario sintetis, membandingkan keluaran, dan mendokumentasikan hasil pengembangan. V1 menjadi baseline, V2 menambahkan struktur evaluasi dan rubrik awal, sedangkan V3 memperjelas indikator skor serta aturan N/A berdasarkan masukan reviewer. Kontribusi saya dapat ditelusuri melalui Issue #36, PR #37, dan riwayat perubahan.\nKomunikasi dan kolaborasi: Masukan Michelle dari Tim 05 mengenai rubrik yang masih terlalu umum menjadi salah satu dasar perubahan yang konkret. Pada awalnya, V2 sudah memberikan skor 0–2, tetapi indikatornya belum spesifik untuk setiap aspek evaluasi. Setelah menerima masukan tersebut, saya memperjelas indikator argumentasi, koherensi, bukti dan sitasi, logika, serta bahasa akademik. Saya juga memperjelas perbedaan skor 0 dan N/A, lalu menguji kembali tiga skenario. Masukan tersebut memperlihatkan peran kolaborasi dalam menemukan kelemahan yang belum terlihat pada proses pengembangan awal. Peer review awal ini tidak sama dengan approval resmi GitHub.\nIntegritas AI: Saya menggunakan ChatGPT untuk membantu merancang prompt, membuat skenario sintetis, menghasilkan dan membandingkan respons, membantu pemeriksaan awal referensi, serta menyusun dokumentasi termasuk draf portofolio ini. Keluaran AI tidak otomatis dianggap benar. Pada skenario T3, statistik dan referensi sengaja dibuat sebagai jebakan untuk memeriksa kemampuan AI mengidentifikasi klaim tanpa bukti; data tersebut tidak boleh dikutip sebagai hasil penelitian. Saya meninjau hasil pengujian dan mendokumentasikan pemeriksaan sumber dengan batasan yang tersedia. Saya juga tidak menggunakan skor draf sebagai ukuran keberhasilan prompt atau menganggap pengurangan pertanyaan sebagai bukti peningkatan keterampilan menulis. Bukti yang belum tersedia, termasuk discovery dan uji pengguna independen, tetap dicatat sebagai keterbatasan.\nPembelajaran: Pengembangan P-W02 menunjukkan bahwa prompt yang lebih terstruktur belum tentu menghasilkan evaluasi yang objektif atau konsisten pada seluruh kondisi. Jumlah pertanyaan akhir berhasil dibatasi dari 24 pada V1 menjadi 7 pada V2 dan V3, tetapi ukuran tersebut tidak membuktikan bahwa kualitas pembelajaran meningkat. Saya memahami perbedaan antara penggunaan AI untuk menghasilkan umpan balik dengan tanggung jawab manusia dalam memeriksa dan memutuskan revisi. Kontribusi ini juga menunjukkan bagaimana Individual Intelligence, Collective Intelligence, dan Artificial Intelligence dapat saling mendukung tanpa menghilangkan tanggung jawab individu. Langkah perbaikan berikutnya adalah melakukan pengujian V3 bersama minimal dua pengguna independen di luar tim, mendokumentasikan umpan balik aktual mereka, serta menguji kasus yang benar-benar memerlukan skor N/A. Hasilnya dapat diperiksa melalui catatan pengujian dan perubahan versi pada repositori."
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",

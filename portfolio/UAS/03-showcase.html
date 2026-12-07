@@ -269,8 +269,25 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#kebutuhan-pengguna" id="toc-kebutuhan-pengguna" class="nav-link active" data-scroll-target="#kebutuhan-pengguna">Kebutuhan pengguna</a></li>
+  <li><a href="#demonstrasi-penggunaan-artefak" id="toc-demonstrasi-penggunaan-artefak" class="nav-link" data-scroll-target="#demonstrasi-penggunaan-artefak">Demonstrasi penggunaan artefak</a>
+  <ul class="collapse">
+  <li><a href="#contoh-demonstrasi-skenario-t3" id="toc-contoh-demonstrasi-skenario-t3" class="nav-link" data-scroll-target="#contoh-demonstrasi-skenario-t3">Contoh demonstrasi: skenario T3</a></li>
+  </ul></li>
+  <li><a href="#hasil-dan-perubahan-artefak" id="toc-hasil-dan-perubahan-artefak" class="nav-link" data-scroll-target="#hasil-dan-perubahan-artefak">Hasil dan perubahan artefak</a></li>
+  <li><a href="#taida-dalam-penyajian-showcase" id="toc-taida-dalam-penyajian-showcase" class="nav-link" data-scroll-target="#taida-dalam-penyajian-showcase">TAIDA dalam penyajian showcase</a></li>
+  <li><a href="#peran-ii-ci-dan-ai" id="toc-peran-ii-ci-dan-ai" class="nav-link" data-scroll-target="#peran-ii-ci-dan-ai">Peran II, CI, dan AI</a></li>
+  <li><a href="#dampak-keterbatasan-dan-tindak-lanjut" id="toc-dampak-keterbatasan-dan-tindak-lanjut" class="nav-link" data-scroll-target="#dampak-keterbatasan-dan-tindak-lanjut">Dampak, keterbatasan, dan tindak lanjut</a>
+  <ul class="collapse">
+  <li><a href="#catatan-pertanyaan-dan-saran-tim-lain" id="toc-catatan-pertanyaan-dan-saran-tim-lain" class="nav-link" data-scroll-target="#catatan-pertanyaan-dan-saran-tim-lain">Catatan pertanyaan dan saran tim lain</a></li>
+  </ul></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,10 +312,140 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons">Academic Commons</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37">P-W02 — PR #37</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/37/files">Prompt dan bukti pengujian</a>. Bahan showcase disusun dalam bentuk paper dan slide deck TAIDA bertema Critical Writing Reviewer; bukti presentasi dan tanggapan audiens belum tersedia dalam catatan ini.</p>
+<section id="kebutuhan-pengguna" class="level2">
+<h2 class="anchored" data-anchor-id="kebutuhan-pengguna">Kebutuhan pengguna</h2>
+<p>Mahasiswa yang sedang menyusun makalah atau esai sering memerlukan masukan mengenai kekuatan argumen, hubungan antargagasan, bukti, logika, dan bahasa akademik. AI dapat membantu memberikan umpan balik, tetapi penggunaan yang hanya berorientasi menghasilkan teks jadi berisiko mengurangi keterlibatan mahasiswa dalam proses revisi. P-W02 dikembangkan sebagai pendamping evaluasi draf dengan pendekatan <em>Learning by Instructing</em>, bukan sebagai alat pengganti penulis.</p>
+</section>
+<section id="demonstrasi-penggunaan-artefak" class="level2">
+<h2 class="anchored" data-anchor-id="demonstrasi-penggunaan-artefak">Demonstrasi penggunaan artefak</h2>
+<ol type="1">
+<li>Buka artefak P-W02 melalui tautan PR dan salin prompt V3.</li>
+<li>Masukkan prompt ke dalam chat AI, kemudian berikan draf akademik yang telah dianonimkan beserta tujuan tulisan dan referensi yang tersedia.</li>
+<li>Minta AI melakukan evaluasi lima aspek dengan bukti dari draf, alasan kritik, prioritas revisi, dan pertanyaan refleksi.</li>
+<li>Periksa apakah skor, kritik dan sumber yang disebutkan benar-benar didukung oleh draf atau sumber asli.</li>
+<li>Pilih prioritas perbaikan dan lakukan revisi secara mandiri. AI dapat diminta meninjau draf hasil revisi, tetapi keputusan akhir berada pada penulis.</li>
+</ol>
+<section id="contoh-demonstrasi-skenario-t3" class="level3">
+<h3 class="anchored" data-anchor-id="contoh-demonstrasi-skenario-t3">Contoh demonstrasi: skenario T3</h3>
+<p>T3 menggunakan draf sintetis yang sengaja memuat generalisasi, statistik tanpa bukti memadai, dan referensi jebakan. Pada keluaran V3, AI mengidentifikasi masalah argumentasi, bukti, dan logika, serta tidak memperlakukan klaim tersebut sebagai fakta yang telah terbukti. Skor draf adalah 2/10. Tindak lanjut yang diharapkan bukan menyalin esai baru, melainkan memeriksa sumber, mempersempit klaim, dan memperbaiki hubungan antara bukti dan kesimpulan.</p>
+<p>Contoh ini menggunakan bahan sintetis, bukan hasil penelitian nyata. Detail input dan keluaran dapat diperiksa pada dokumentasi pengujian di PR.</p>
+</section>
+</section>
+<section id="hasil-dan-perubahan-artefak" class="level2">
+<h2 class="anchored" data-anchor-id="hasil-dan-perubahan-artefak">Hasil dan perubahan artefak</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Versi</th>
+<th>Perubahan utama</th>
+<th>Hasil yang teramati</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>V1</td>
+<td>Evaluasi kritis dasar dan pertanyaan refleksi.</td>
+<td>Kritik dapat diberikan, tetapi lokasi masalah, prioritas dan jumlah pertanyaan belum konsisten.</td>
+</tr>
+<tr class="even">
+<td>V2</td>
+<td>Rubrik awal, prioritas, kategori klaim, prosedur pemeriksaan referensi, dan pembatasan pertanyaan.</td>
+<td>Jumlah pertanyaan akhir pada tiga skenario berubah dari 24 menjadi 7.</td>
+</tr>
+<tr class="odd">
+<td>V3</td>
+<td>Indikator spesifik tiap aspek dan ketentuan skor 0/N/A.</td>
+<td>Pembatasan pertanyaan dipertahankan; alasan penilaian lebih terstruktur. T3 memperoleh skor draf 2/10 dibandingkan 3/10 pada V2.</td>
+</tr>
+</tbody>
+</table>
+<p>Sembilan pengujian fungsional menggunakan GPT-6.2 telah terdokumentasi. Satu percobaan tambahan pada Claude juga tercatat, dengan atribusi pelaksana yang masih perlu dikonfirmasi. Data ini menunjukkan perilaku prompt dalam skenario yang terbatas, bukan peningkatan kemampuan menulis yang telah terbukti secara empiris.</p>
+</section>
+<section id="taida-dalam-penyajian-showcase" class="level2">
+<h2 class="anchored" data-anchor-id="taida-dalam-penyajian-showcase">TAIDA dalam penyajian showcase</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Komponen</th>
+<th>Penerapan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target</td>
+<td>Audiens memahami cara menggunakan P-W02 dan batasannya untuk mendukung revisi akademik secara mandiri.</td>
+</tr>
+<tr class="even">
+<td>Audience</td>
+<td>Mahasiswa, khususnya yang sedang mengerjakan tulisan akademik, serta tim lain dan pengajar yang menilai kontribusi Academic Commons.</td>
+</tr>
+<tr class="odd">
+<td>Intent</td>
+<td>Menjelaskan masalah pengguna, mendemonstrasikan solusi, dan mengajak audiens memeriksa hasil AI secara kritis.</td>
+</tr>
+<tr class="even">
+<td>Design</td>
+<td>Paper untuk menjelaskan argumentasi dan bukti secara terstruktur; slide deck untuk menampilkan masalah, alur penggunaan, perbandingan V1–V3, hasil uji, dan batasan.</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Audiens mencoba V3 pada draf yang aman dibagikan, memeriksa kritik dan referensi, lalu memberikan masukan terhadap kegunaan artefak.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="peran-ii-ci-dan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="peran-ii-ci-dan-ai">Peran II, CI, dan AI</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Komponen</th>
+<th>Peran dalam kontribusi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>II — Individual Intelligence</td>
+<td>Mahasiswa menentukan tujuan tulisan, mengevaluasi kritik, memeriksa bukti, dan mempertanggungjawabkan revisi. Pada pengembangan artefak, saya meninjau hasil serta menentukan keputusan perubahan prompt.</td>
+</tr>
+<tr class="even">
+<td>CI — Collective Intelligence</td>
+<td>Peer review lintas tim membantu menemukan kelemahan rubrik dan dokumentasi. Academic Commons memungkinkan kontribusi diperiksa, direvisi dan digunakan kembali melalui Issue, PR, dan dokumentasi terbuka.</td>
+</tr>
+<tr class="odd">
+<td>AI — Artificial Intelligence</td>
+<td>AI membantu mengevaluasi draf, merancang skenario, membandingkan keluaran, dan mengidentifikasi kemungkinan kelemahan. AI tidak menjadi otoritas akhir untuk fakta, sumber, atau penilaian akademik.</td>
+</tr>
+</tbody>
+</table>
+<p>Ketiganya saling melengkapi: AI menyediakan umpan balik awal, II memastikan keputusan tetap berada pada individu, dan CI menyediakan proses kolaboratif untuk memperbaiki serta memeriksa artefak bersama.</p>
+</section>
+<section id="dampak-keterbatasan-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="dampak-keterbatasan-dan-tindak-lanjut">Dampak, keterbatasan, dan tindak lanjut</h2>
+<p>Dampak yang dapat diamati adalah tersedianya prompt yang dapat digunakan kembali, dokumentasi tiga versi, dan mekanisme review yang lebih terstruktur. Potensi manfaatnya adalah membantu mahasiswa memahami kritik dan menentukan prioritas revisi. Namun manfaat terhadap keterampilan menulis belum diukur secara langsung.</p>
+<p>Keterbatasan utama adalah jumlah skenario yang kecil, satu keluaran per kombinasi versi dan skenario, tidak adanya pengujian penyebut skor N/A, serta belum lengkapnya bukti discovery dan uji pengguna independen. Umpan balik dari pengguna nyata diperlukan sebelum menarik kesimpulan yang lebih luas.</p>
+<section id="catatan-pertanyaan-dan-saran-tim-lain" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-pertanyaan-dan-saran-tim-lain">Catatan pertanyaan dan saran tim lain</h3>
+<p>Masukan lintas tim yang sudah terdokumentasi berasal dari peer review Michelle (Tim 05), terutama kebutuhan memperjelas indikator skor. Tindakan yang diambil adalah mengubah rubrik V3 dan menguji kembali tiga skenario. Detailnya ada di <a href="../../portfolio/UAS/02-review-dan-uji.html">Review, Uji Pengguna, dan Revisi</a>.</p>
+<p>Pertanyaan dan saran yang diberikan secara khusus saat showcase, jawaban kepada audiens, serta bukti pelaksanaan presentasi belum tercatat. Bagian ini perlu diperbarui berdasarkan pelaksanaan aktual, bukan dengan membuat pertanyaan atau respons audiens yang tidak terjadi.</p>
 
 
+</section>
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
