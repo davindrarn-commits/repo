@@ -13,6 +13,11 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
+## Bukti Pendukung UAS
+
+- [Paper TAIDA](Paper_TAIDA_P-W02_Davindra.pdf)
+- [Slide Deck TAIDA](Slide_Deck_TAIDA_P-W02_Canva.pdf)s
+
 ## Pemeriksaan submisi
 
 - [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
