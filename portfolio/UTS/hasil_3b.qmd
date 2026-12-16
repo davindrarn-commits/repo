@@ -1,6 +1,6 @@
 ---
 title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3b — Kasus 3: Menawarkan Solusi TI/AI kepada Ali"
+subtitle: "Sesi 3b — Kasus 3: Menawarkan Solusi TI/AI kepada Ali (sesi ulang)"
 author: "Davindra Rasya Nugroho"
 lang: id
 format:
@@ -16,36 +16,655 @@ execute:
 |---|---|
 | Nama mahasiswa | Davindra Rasya Nugroho |
 | NIM | 18225075 |
-| Kelas dan tanggal | Kelas K1; 15 Oktober 2026 |
+| Kelas dan tanggal | Kelas K1; 16 Desember 2026 (sesi ulang) |
 | Nomor/judul kasus | Sesi 3b; Menawarkan Solusi TI dan AI — Target Kedua (Kasus 3) |
 | Nama dan ID target | Ali (K3-01) |
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Fiktif (Skenario Asesmen UTS KIPP 2026) |
-| Kelengkapan transkrip | Lengkap (mencakup seluruh giliran U001–U008 dan AI001–AI008) |
+| Kasus nyata/fiktif | Fiktif; Ali diperankan oleh simulator AI |
+| Kelengkapan transkrip | Lengkap untuk sesi ulang ini: U001–U017 dan AI001–AI017, dari identifikasi sampai konfirmasi. Pesan teknis sebelum AI001 tidak disertakan. |
+| Status sesi | Sesi ulang. Laporan sebelumnya (tertanggal 15 Oktober 2026) terpotong di bagian B dan transkripnya tidak ditemukan. Isi sesi lama tidak digunakan atau direkonstruksi di sini. |
+| Bantuan AI lain | Menurut laporan mahasiswa (U017), U013–U016 disusun dengan bantuan AI lain, yaitu tiga balasan terakhir uji ulang dan draf refleksi. |
+| Penyusunan laporan | Bagian B dan D dirangkum oleh AI fasilitator dari transkrip. Ringkasan hasil dan refleksi dikonfirmasi mahasiswa pada U017; skor dan analisis rinci belum termasuk dalam konfirmasi itu. |
+
+Nama dan NIM mengikuti penugasan serta konfirmasi percakapan, bukan verifikasi identitas.
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Ali (K3-01), seorang pengelola usaha, mengalami kendala operasional berupa pertanyaan pelanggan berulang serta pesanan yang tercecer. Ali berkeinginan mengembangkan usahanya, tetapi cemas terhadap risiko kegagalan, takut stafnya kesulitan beradaptasi dengan sistem baru, dan khawatir operasional terganggu. Tujuan komunikasi adalah memahami kendala operasional dan kecemasan Ali, membangun rasa aman, serta menyepakati alur uji coba teknologi sederhana secara bertahap. Sasaran konkret yang dicapai adalah kesepakatan uji coba 3 hari pencatatan Google Sheets dengan pendampingan demo 15–20 menit kepada satu staf kunci (Maya), sambil mempertahankan catatan manual sebagai cadangan (*fallback*). Selain itu, disepakati pula alur *fallback* 3 langkah ("tandai, catat, lalu perbarui") untuk menangani perubahan atau pembatalan pesanan saat jam sibuk. Indikator keberhasilan meliputi keterlibatan staf, berkurangnya pesanan tercecer, dan terjaganya konsistensi data.
+Ali adalah pengelola usaha yang menangani pertanyaan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas. Ia belum yakin membutuhkan AI. Tugas mahasiswa adalah menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai.
+
+Tujuan mahasiswa (U002) adalah memahami proses dan kendala usaha Ali, lalu menawarkan solusi yang cocok dengan kondisinya. Respons akhir yang diharapkan adalah keputusan konkret, misalnya kesediaan mencoba pencatatan pesanan digital atau chatbot sederhana dalam periode tertentu. Indikator keberhasilannya adalah kebutuhan utama Ali dipahami dan ada kesepakatan uji coba.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | Strengths: Berpikir sistematis & empatik. Weaknesses: Berpotensi berfokus pada teknologi jika kurang mendengarkan. Opportunities: Melatih pendampingan & komunikasi suportif. Threats: Rasa takut gagal pengguna & resistensi staf. | U002, U008 | Laporan diri / Evaluasi |
-| Attitude | Empatik, sabar, terbuka, dan transparan; tidak memaksakan AI, serta mengutamakan kenyamanan dan rasa aman pengguna. | U002, U008 | Laporan diri |
-| Knowledge | Memahami pencatatan Google Sheets bertahap, mekanisme *fallback* manual, prosedur penanganan kesalahan data, dan komunikasi suportif. | U002, U004, U007 | Laporan diri & Terdemonstrasi |
-| Skill | Mampu melakukan klarifikasi kebutuhan empatik, memvalidasi kecemasan pengguna, merancang demo singkat, dan menyusun petunjuk *fallback*. | U003–U005, U007 | Terdemonstrasi dalam percakapan |
-| Preferensi/MBTI jika dilaporkan | Belum ada diagnosis (Laporan diri cenderung sistematis, empatik, dan berorientasi pada pendampingan bertahap). | U002, U008 | Hipotesis / Laporan diri |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa STI ITB; berperan sebagai konsultan pendamping yang menghargai kebiasaan kerja manual dan menjaga rasa aman tim pengguna. | U002 | Laporan diri |
+| SWOT subjektif | Kekuatan: tertarik pada TI/AI, berpikir sistematis, dapat menyederhanakan bahasa teknis. Keterbatasan: minim pengalaman menerapkan AI pada usaha kecil dan berisiko terlalu berfokus pada teknologi. Peluang: menawarkan solusi sederhana dan hemat. Ancaman: Ali belum percaya, serta kendala biaya, waktu, dan kemampuan. | U002 | Laporan diri; sementara |
+| Attitude | Berusaha terbuka, sabar, dan tidak memaksakan AI. | U002 | Laporan diri; sebagian teramati pada U003–U006 |
+| Knowledge | Memahami dasar TI dan AI; belum memahami proses operasional usaha Ali. | U002 | Laporan diri |
+| Skill | Komunikasi, analisis masalah, dan pemecahan masalah. | U002 | Laporan diri; diamati dalam simulasi |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan. Mahasiswa hanya menyebut kecenderungan analitis pada refleksi. | U016 | Laporan diri; bukan diagnosis |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa sistem dan teknologi informasi; mengaku akrab dengan budaya sungkan dan menjaga muka orang lain. | U016 | Laporan diri pada akhir sesi |
 
 ## Dugaan awal profil target dan rencana
 
+Dugaan berikut ditulis sebelum profil Ali diungkap (U002).
+
+- **Fakta dari brief:** Ali belum yakin membutuhkan AI, tenaganya terbatas, dan ia menangani pertanyaan serta pesanan pelanggan.
+- **Dugaan:** Ali berhati-hati terhadap teknologi baru, mengenal teknologi digital secara umum, dan belum memahami penerapan AI untuk usahanya.
+- **Perlu divalidasi:** kemampuan Ali memakai perangkat atau aplikasi digital.
+
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Memperoleh rasa aman, kejelasan alur pencatatan, dan pendampingan bertahap tanpa risiko macet operasional. | A: Cemas takut gagal & staf bingung; K: Butuh gambaran bertahap; S: Butuh demo & *fallback*. | Pertanyaan terbuka empatik, penawaran pendampingan demo 15m, & alur *fallback* manual. | Ali menyepakati tes 3 hari & menyetujui alur *fallback* Maya. |
-| Attention | Cemas & ragu ("Saya belum yakin bisa melakukannya.") | A: Mengakui keraguan sebagai hal wajar tanpa memaksakan AI. | Menegaskan bahwa perubahan tidak harus mendadak & menanyakan sumber kecemasan utama. | Ali mengungkapkan kekhawatiran staf & risiko kesalahan saat ramai. |
-| Interest | Ingin usaha teratur tanpa menghilangkan catatan kertas sebagai pegangan. | K: Menjelaskan skema Google Sheets pendamping pencatatan manual. | Menawarkan pendampingan Google Sheets dengan catatan kertas tetap dipakai sebagai cadangan. | Ali merasa lebih tenang & menanyakan bentuk demo/pelatihan staf. |
-| Desire | Ingin pelatihan singkat yang tidak membuat staf stres atau minder. | S: Menyusun skema demo 15–20 menit & fokus ke 1 staf kunci (Maya). | Merancang 3 alur demo singkat & mengusulkan pengenalan lewat staf terpilih (Maya). | Ali menyetujui demo
+| Target | Memahami kebutuhan utama dan menyepakati uji coba konkret | A, K, dan S belum diketahui pasti | Menetapkan tujuan percakapan | Kesepakatan uji coba |
+| Attention | Ali belum yakin membutuhkan AI | A: keraguan terhadap teknologi | Membahas pertanyaan berulang dan pesanan yang terlewat | Ali menanggapi masalah yang dekat dengan usahanya |
+| Interest | Proses dan kendala belum tergali | K: penerapan TI/AI belum dipahami | Menggali proses pesanan; menjelaskan pencatatan digital dan chatbot dengan bahasa sederhana | Ali menjelaskan proses dan kendalanya |
+| Desire | Manfaat perlu dikaitkan dengan kebutuhan Ali | A: teknologi tidak menggantikan orang; S: kemudahan penggunaan | Menghubungkan manfaat dengan biaya, kemudahan, dan kemampuan Ali | Ali melihat manfaat yang relevan |
+| Action | Memilih satu solusi untuk diuji | S: pelaksanaan uji coba | Mengusulkan pencatatan digital selama dua minggu, lalu evaluasi | Ali menyetujui langkah dan evaluasi |
+
+Kolom bukti yang diharapkan dirangkum dari tujuan pada U002; mahasiswa tidak menuliskannya per tahap.
+
+# C) Skrip Percakapan
+
+**Transkrip aktual, bukan dialog karangan.** Seluruh pesan disalin dari rekaman sesi tanpa mengubah isi. AI011 dan AI016 memuat ucapan Ali sekaligus peralihan ke fasilitator dalam satu pesan.
+
+### AI001 — Fasilitator — Tahap A: Identifikasi
+
+> Selamat datang di sesi 3b, Kasus 3: Menawarkan Solusi TI dan AI. Komunikan yang ditugaskan untukmu adalah Ali (K3-01), seorang pengelola usaha.
+>
+> Data pada penugasan dan laporan sebelumnya:
+>
+> - Nama: Davindra Rasya Nugroho
+> - NIM: 18225075
+> - Kelas: K1
+> - Tanggal pelaksanaan: 16 Desember 2026 (sesi ulang)
+> - Modalitas: teks
+>
+> Apakah semua data tersebut benar, atau ada yang perlu dikoreksi?
+
+### U001 — Mahasiswa — Identifikasi
+
+> Benar, semua data tersebut sudah sesuai dan tidak ada yang perlu dikoreksi.
+
+### AI002 — Fasilitator — Tahap B: Kasus dan Tujuan
+
+> Terima kasih, data identitas sudah saya catat sesuai konfirmasimu. Ini konfirmasi data, bukan verifikasi identitas.
+>
+> **Brief kasus:** Ali adalah pengelola usaha yang menangani pertanyaan pelanggan berulang dan pesanan tercecer, dengan tenaga terbatas. Ia belum yakin membutuhkan AI. Tugasmu adalah menggali kebutuhannya dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba yang konkret.
+>
+> Sebelum bertemu Ali, tuliskan rencanamu dalam satu jawaban yang mencakup:
+>
+> 1. **Tujuan:** apa yang ingin kamu capai dari percakapan ini, dan apa tanda keberhasilannya?
+> 2. **Profil dirimu sebagai komunikator:** kekuatan, keterbatasan, peluang, dan ancaman yang kamu rasakan, serta sikap, pengetahuan, dan keterampilanmu yang relevan dengan kasus ini.
+> 3. **Dugaan awal tentang Ali:** apa yang kamu perkirakan tentang sikap, pengetahuan, dan kemampuannya? Tandai mana yang fakta dari brief dan mana yang masih dugaan.
+> 4. **Rencana TAIDA:** secara singkat, apa yang akan kamu lakukan pada tahap Target, Attention, Interest, Desire, dan Action?
+>
+> Tulis menurut pemikiranmu saat ini. Dugaan yang keliru tidak masalah, karena nanti ada tahap untuk mengevaluasi dan merevisinya.
+
+### U002 — Mahasiswa — Rencana
+
+> 1. Tujuan
+> Tujuan saya dalam percakapan dengan Ali adalah memahami permasalahan yang dihadapi dalam mengelola usahanya, khususnya terkait pertanyaan pelanggan yang berulang dan pesanan yang sering tercecer. Saya ingin mengetahui bagaimana proses bisnisnya berjalan, kendala yang paling sering muncul, serta apakah teknologi informasi atau AI dapat membantu menyelesaikan permasalahan tersebut.
+> Keberhasilan percakapan ini ditandai dengan saya berhasil memahami kebutuhan utama Ali dan dapat menawarkan solusi yang sesuai dengan kondisi usahanya. Saya berharap percakapan menghasilkan keputusan konkret, misalnya kesediaan Ali untuk mencoba sistem pencatatan pesanan digital atau chatbot sederhana dalam periode uji coba tertentu.
+> 2. Profil Diri sebagai Komunikator
+> Kekuatan (Strengths):
+>
+> * Saya memiliki ketertarikan terhadap teknologi informasi dan AI sehingga cukup terbuka terhadap berbagai kemungkinan solusi digital.
+> * Saya terbiasa berpikir secara sistematis dan menganalisis permasalahan sebelum menentukan solusi.
+> * Saya mampu menyesuaikan cara berkomunikasi agar informasi teknis dapat disampaikan dengan bahasa yang lebih sederhana.
+>
+> Keterbatasan (Weaknesses):
+>
+> * Saya belum memiliki banyak pengalaman secara langsung dalam menerapkan solusi AI pada usaha kecil.
+> * Saya mungkin belum sepenuhnya memahami proses operasional dan kebutuhan spesifik usaha Ali.
+> * Saya perlu berhati-hati agar tidak terlalu berfokus pada teknologi dibandingkan permasalahan yang sebenarnya ingin diselesaikan Ali.
+>
+> Peluang (Opportunities):
+>
+> * Saya dapat membantu Ali memahami manfaat teknologi informasi dan AI dalam meningkatkan efisiensi usahanya.
+> * Saya berkesempatan memberikan solusi yang sederhana dan dapat diterapkan tanpa membutuhkan banyak tenaga maupun biaya.
+>
+> Ancaman (Threats):
+>
+> * Ali mungkin belum percaya atau belum merasa membutuhkan teknologi AI.
+> * Keterbatasan biaya, waktu, dan kemampuan menggunakan teknologi dapat menjadi hambatan dalam penerapan solusi.
+> * Jika solusi yang ditawarkan terlalu rumit, Ali mungkin akan merasa bahwa teknologi justru menambah beban pekerjaannya.
+>
+> Dari segi sikap, saya akan berusaha terbuka, sabar, dan tidak memaksakan penggunaan AI. Dari segi pengetahuan, saya memahami dasar-dasar teknologi informasi dan AI serta potensinya untuk membantu otomatisasi pekerjaan. Dari segi keterampilan, saya akan menggunakan kemampuan komunikasi, analisis masalah, dan pemecahan masalah untuk menemukan solusi yang sesuai dengan kebutuhan Ali.
+> 3. Dugaan Awal tentang Ali
+> Berdasarkan brief, saya mengetahui bahwa Ali merupakan pengelola usaha yang menghadapi masalah pertanyaan pelanggan berulang dan pesanan yang sering tercecer. Ia juga memiliki tenaga kerja yang terbatas dan belum yakin apakah membutuhkan AI.
+> Sikap:
+>
+> * Fakta: Ali belum yakin membutuhkan AI.
+> * Dugaan: Ali mungkin masih berhati-hati terhadap penggunaan teknologi baru dan lebih mengutamakan solusi yang praktis serta tidak mengganggu kegiatan usahanya.
+>
+> Pengetahuan:
+>
+> * Fakta: Brief tidak memberikan informasi mengenai tingkat pemahaman Ali terhadap teknologi informasi dan AI.
+> * Dugaan: Ali mungkin sudah mengenal teknologi digital secara umum, tetapi belum memahami bagaimana AI dapat diterapkan untuk membantu operasional usahanya.
+>
+> Kemampuan:
+>
+> * Fakta: Ali mengelola usaha dengan tenaga yang terbatas dan menangani pertanyaan serta pesanan pelanggan.
+> * Dugaan: Ali memiliki kemampuan untuk mengelola kegiatan operasional usaha, tetapi keterbatasan tenaga membuat pencatatan pesanan dan pelayanan pelanggan menjadi kurang optimal. Kemampuannya dalam menggunakan perangkat atau aplikasi digital masih perlu saya cari tahu.
+>
+> 4. Rencana TAIDA
+> T (Target)
+> Saya akan menetapkan tujuan percakapan, yaitu memahami kebutuhan dan permasalahan utama Ali serta menentukan solusi teknologi yang paling sesuai. Target akhirnya adalah mendapatkan kesepakatan untuk melakukan uji coba solusi yang konkret.
+> A (Attention)
+> Saya akan menarik perhatian Ali dengan membahas permasalahan yang dekat dengan kegiatan usahanya, seperti pertanyaan pelanggan yang terus berulang dan pesanan yang terkadang terlewat. Saya akan menunjukkan bahwa permasalahan tersebut dapat memengaruhi efisiensi dan pelayanan usaha.
+> I (Interest)
+> Saya akan menggali lebih dalam mengenai proses penerimaan pesanan, cara Ali menjawab pertanyaan pelanggan, serta kendala yang paling sering dihadapi. Saya juga akan menjelaskan beberapa alternatif solusi TI atau AI menggunakan bahasa sederhana, misalnya pencatatan pesanan digital dan chatbot untuk menjawab pertanyaan umum.
+> D (Desire)
+> Saya akan menghubungkan manfaat solusi yang ditawarkan dengan kebutuhan Ali. Saya ingin menunjukkan bahwa penggunaan teknologi bukan bertujuan menggantikan tenaga manusia, melainkan membantu mengurangi pekerjaan berulang sehingga Ali dapat lebih fokus pada kegiatan usaha lainnya. Saya juga akan mempertimbangkan biaya, kemudahan penggunaan, dan kemampuan Ali dalam mengoperasikannya.
+> A (Action)
+> Saya akan mengajak Ali menentukan satu solusi yang paling sesuai untuk diuji coba terlebih dahulu. Misalnya, mencoba sistem pencatatan pesanan digital selama dua minggu untuk melihat apakah jumlah pesanan yang terlewat dapat berkurang. Setelah masa uji coba, saya akan mengevaluasi hasilnya bersama Ali dan menentukan apakah solusi tersebut layak diterapkan lebih lanjut.
+
+### AI003 — Fasilitator — Peralihan ke Tahap C: Simulasi Awal
+
+> Terima kasih, tujuan, profil diri, dugaan awal, dan rencanamu sudah saya catat utuh. Saya simpan sebagai dugaan sebelum profil Ali diungkap, jadi tidak akan diubah setelahnya.
+>
+> Sekarang simulasi dimulai. Dari sini saya berbicara sebagai Ali. Balaslah langsung kepadanya seperti dalam percakapan nyata, satu pesan tiap giliran.
+>
+> Situasinya: kamu sudah menghubungi Ali dan menyampaikan secara singkat bahwa kamu ingin membantu soal pesan pelanggan dan pesanan di usahanya. Ali menanggapi:
+>
+> **Ali (K3-01):**
+>
+> > "Terima kasih, tetapi saya belum yakin bisa melakukannya."
+
+### U003 — Mahasiswa — Simulasi Awal
+
+> Tidak apa-apa, Pak Ali. Saya memahami kalau Bapak masih belum yakin. Saya juga tidak ingin langsung menawarkan teknologi yang belum tentu sesuai dengan kebutuhan usaha Bapak. Kalau boleh tahu, apa yang membuat Bapak merasa belum yakin? Apakah karena belum memahami cara kerja teknologinya, khawatir akan biaya dan kesulitannya, atau ada hal lain yang menjadi pertimbangan Bapak?
+
+### AI004 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Terima kasih sudah bertanya dulu, tidak langsung menawarkan. Saya jadi lebih enak ceritanya.
+> >
+> > Sebenarnya saya ingin usaha ini berkembang. Pesan pelanggan yang isinya itu-itu saja memang melelahkan, dan kadang ada pesanan yang tercecer. Saya juga tidak enak sama pelanggannya.
+> >
+> > Tapi yang paling saya pikirkan itu staf saya. Saya takut mereka tidak sanggup. Mereka sudah berusaha, dan saya tidak mau ada yang merasa malu atau merasa dianggap tidak mampu gara-gara saya membawa sistem baru. Kalau nanti gagal, rasanya saya yang membuat mereka susah."
+
+### U004 — Mahasiswa — Simulasi Awal
+
+> Saya mengerti kekhawatiran Bapak. Menurut saya, justru bagus bahwa Bapak memikirkan kondisi dan perasaan staf sebelum menerapkan perubahan. Saya rasa teknologi seharusnya membantu pekerjaan mereka, bukan membuat mereka merasa digantikan atau dianggap tidak mampu. Bagaimana kalau kita tidak langsung menerapkan sistem baru ke seluruh usaha? Kita bisa mulai dengan mengajak staf berdiskusi, mendengarkan pendapat mereka, lalu mencoba satu solusi sederhana dalam skala kecil. Dengan begitu, mereka bisa ikut terlibat dan belajar secara bertahap tanpa tekanan. Menurut Bapak, apakah staf akan lebih nyaman jika mereka dilibatkan sejak awal dalam memilih dan mencoba sistem tersebut?
+
+### AI005 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Iya, saya rasa mereka akan lebih nyaman kalau diajak bicara dulu. Di tempat kami, kalau ada apa-apa memang biasanya dibicarakan bersama. Mendengar Bapak memikirkan perasaan mereka juga, saya jadi agak lega.
+> >
+> > Mulai dari yang kecil juga terdengar lebih masuk akal buat saya.
+> >
+> > Hanya saja... *(diam sebentar)* kalau nanti saya mengajak mereka diskusi, saya sendiri belum bisa menjelaskan apa yang mau dicoba. Saya sering dengar soal AI, tapi jujur saya belum paham itu sebenarnya mengerjakan apa, dan mana yang tidak bisa dikerjakannya. 'Satu solusi sederhana' yang Bapak maksud itu contohnya seperti apa untuk usaha saya?"
+
+### U005 — Mahasiswa — Simulasi Awal
+
+> Baik, Pak Ali. Saya coba jelaskan dengan contoh yang dekat dengan kegiatan usaha Bapak. Sebenarnya, AI itu teknologi yang dapat membantu mengerjakan tugas tertentu, misalnya memahami pertanyaan pelanggan dan menyusun jawaban berdasarkan informasi yang sudah diberikan. Namun, AI bukan berarti bisa mengerjakan semuanya. AI tetap bisa salah memahami pesan, sehingga untuk keputusan penting seperti konfirmasi pesanan, manusia tetap perlu memeriksa.
+>
+> Untuk usaha Bapak, saya melihat ada dua permasalahan yang bisa kita coba atasi. Pertama, pertanyaan pelanggan yang berulang. Kita bisa mencoba chatbot sederhana yang membantu menjawab pertanyaan umum, seperti harga, jam operasional, dan ketersediaan produk. Kedua, pesanan yang sering tercecer. Kita bisa menggunakan formulir atau pencatatan pesanan digital agar semua pesanan terkumpul di satu tempat. Untuk solusi kedua ini, sebenarnya tidak harus menggunakan AI.
+>
+> Menurut saya, kita tidak perlu langsung menerapkan keduanya. Kita bisa memilih satu yang paling dibutuhkan, mencobanya dalam skala kecil, dan meminta masukan dari staf Bapak. Saya ingin tahu, dari dua permasalahan tersebut, mana yang paling sering mengganggu kegiatan usaha Bapak saat ini: menjawab pertanyaan pelanggan atau mencatat pesanan?
+
+### AI006 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Oh, begitu. Jadi AI bisa membantu menjawab, tetapi bisa salah paham juga, dan yang penting tetap diperiksa orang. Terima kasih sudah jujur soal itu. Saya juga baru tahu kalau untuk pesanan ternyata tidak harus pakai AI.
+> >
+> > Kalau disuruh memilih... pesanan yang tercecer. Pertanyaan berulang itu melelahkan, tapi masih bisa kami jawab pelan-pelan. Kalau pesanan terlewat, pelanggannya kecewa, dan staf yang menerima pesan jadi merasa bersalah. Suasananya jadi tidak enak untuk semua.
+> >
+> > Sekarang pesanan masuk lewat pesan, lalu dicatat tangan oleh siapa saja yang sedang sempat. Jadi saya bisa membayangkan gunanya kalau terkumpul di satu tempat. Yang belum terbayang, sehari-harinya nanti staf saya harus melakukan apa saja?"
+
+### U006 — Mahasiswa — Simulasi Awal
+
+> Nah, dari cerita Bapak, sepertinya solusi yang paling sesuai untuk dicoba terlebih dahulu adalah sistem pencatatan pesanan digital sederhana, bukan AI. Saya ingin memastikan teknologi yang digunakan benar-benar membantu staf, bukan menambah pekerjaan mereka.
+> Gambaran penggunaannya seperti ini, Pak. Ketika pesanan masuk melalui WhatsApp atau pesan lainnya, staf cukup membuka satu formulir digital, misalnya Google Forms, lalu mengisi nama pelanggan, detail pesanan, jumlah, dan status pesanan. Semua data tersebut akan otomatis terkumpul dalam satu Google Sheets yang bisa diakses oleh staf yang berkepentingan.
+> Dalam kegiatan sehari-hari, staf hanya perlu melakukan tiga hal:
+>
+> 1. Memasukkan pesanan ke formulir setelah menerima pesan pelanggan.
+> 2. Memeriksa daftar pesanan untuk memastikan tidak ada pesanan yang terlewat.
+> 3. Memperbarui status pesanan, misalnya sedang diproses, selesai, atau sudah dikirim.
+>
+> Saya juga tidak ingin langsung mengubah seluruh cara kerja staf. Kita bisa mencoba sistem ini selama satu minggu dengan beberapa pesanan terlebih dahulu. Setelah itu, kita evaluasi bersama apakah pesanan lebih mudah dilacak dan apakah sistemnya justru menambah beban staf.
+> Bagaimana menurut Bapak? Apakah cara kerja seperti ini cukup sederhana untuk dicoba bersama staf Bapak?
+
+### AI007 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Tiga hal itu bisa saya pahami. Dicoba dulu dengan beberapa pesanan juga membuat saya lebih tenang, jadi tidak semuanya berubah sekaligus.
+> >
+> > Kalau untuk pemakaian dasar, seperti membuka tautan dan mengisi sesuatu di ponsel, saya rasa kami bisa. Tapi memahami dari cerita begini dengan benar-benar melakukannya itu beda, ya. Saya sendiri belum pernah melihat bentuknya, dan staf saya juga belum pernah berlatih memakai yang seperti itu.
+> >
+> > Yang saya khawatirkan, kalau ada yang bingung, biasanya mereka diam saja karena sungkan bertanya. Lama-lama balik lagi ke catatan tangan. Jadi sebelum seminggu itu dimulai, bagaimana caranya supaya mereka benar-benar bisa?"
+
+### U007 — Mahasiswa — Simulasi Awal
+
+> Saya paham, Pak Ali. Berarti tantangannya bukan hanya menyediakan sistem, tetapi memastikan Bapak dan staf benar-benar nyaman menggunakannya. Menurut saya, sebelum masa uji coba dimulai, kita perlu mengadakan sesi latihan singkat secara langsung.
+>
+> Saya mengusulkan beberapa langkah. Pertama, saya akan mendemonstrasikan cara mengisi formulir menggunakan contoh pesanan fiktif. Kedua, setiap staf diberi kesempatan mencoba sendiri menggunakan ponsel masing-masing dengan pendampingan. Ketiga, kita menyediakan panduan singkat berupa gambar dan langkah-langkah penggunaan yang bisa mereka lihat kembali ketika mengalami kesulitan.
+>
+> Saya juga ingin menciptakan suasana latihan yang santai, sehingga staf tidak perlu malu jika melakukan kesalahan atau bertanya berulang kali. Kita bisa menunjuk satu orang yang bersedia menjadi penghubung jika ada kendala selama uji coba.
+>
+> Menurut saya, uji coba baru dimulai ketika semua staf sudah mencoba langsung dan merasa cukup nyaman menggunakannya. Apakah Bapak bersedia jika kita mengadakan sesi latihan bersama sebelum sistem ini diterapkan?
+
+### AI008 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Kalau latihannya seperti itu, saya bersedia. Saya suka bagian memakai pesanan contoh, jadi kalau salah tidak ada pelanggan yang dirugikan. Mencoba di ponsel masing-masing juga membuat mereka tidak merasa sedang diuji di depan orang.
+> >
+> > Soal penghubung, ada satu staf yang biasanya dimintai tolong oleh teman-temannya. Tapi saya mau tanya dulu ke orangnya, saya tidak mau asal menunjuk.
+> >
+> > Saya belum berani bilang usaha kami akan pakai ini seterusnya, ya. Tapi untuk latihan dan mencoba, saya mau. Supaya saya bisa menyampaikannya ke staf dengan jelas, jadinya rencana kita persisnya bagaimana?"
+
+### U008 — Mahasiswa — Simulasi Awal
+
+> Baik, Pak Ali. Jadi untuk saat ini kita sepakati bahwa kegiatan ini masih berupa latihan dan uji coba, belum menjadi keputusan untuk menggunakan sistem secara permanen.
+> Rencana kita kurang lebih seperti ini:
+>
+> 1. Diskusi bersama staf: Bapak menjelaskan tujuan uji coba dan mengajak staf memberikan pendapat serta menyampaikan kekhawatiran mereka.
+> 2. Persiapan sistem: Saya membantu menyiapkan Google Forms untuk memasukkan pesanan dan Google Sheets sebagai tempat penyimpanan seluruh pesanan.
+> 3. Latihan bersama: Saya akan mendemonstrasikan penggunaan sistem dengan pesanan fiktif. Setelah itu, setiap staf mencoba sendiri melalui ponsel masing-masing. Tidak masalah jika melakukan kesalahan karena ini masih tahap belajar.
+> 4. Pendampingan: Kita menyediakan panduan sederhana dan mengajak staf yang bersedia menjadi penghubung untuk membantu teman-temannya jika mengalami kesulitan.
+> 5. Uji coba satu minggu: Kita mencoba sistem pada sebagian pesanan terlebih dahulu, tanpa langsung meninggalkan pencatatan lama sebagai cadangan.
+> 6. Evaluasi: Setelah satu minggu, kita berdiskusi mengenai apakah pesanan lebih mudah dilacak, apakah ada pesanan yang masih terlewat, dan apakah staf merasa terbantu atau justru terbebani.
+>
+> Saya juga ingin menegaskan bahwa keberhasilan uji coba bukan diukur dari seberapa canggih teknologinya, tetapi dari apakah pekerjaan Bapak dan staf menjadi lebih mudah.
+> Apakah Bapak setuju dengan rencana ini? Jika setuju, kita bisa mulai dengan menentukan waktu diskusi bersama staf terlebih dahulu.
+
+### AI009 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Saya setuju dengan rencana itu. Yang paling membuat saya tenang, catatan lama tetap jalan sebagai cadangan, dan staf ikut ditanya apakah mereka terbantu atau malah terbebani.
+> >
+> > Untuk diskusi dengan staf, hari Senin sore bisa, setelah pesanan agak sepi. Saya yang akan membuka pembicaraannya, dan sebelum itu saya tanya dulu staf yang mungkin jadi penghubung, dia bersedia atau tidak.
+> >
+> > Setelah diskusi itu kan ada latihan, lalu uji coba. Staf pasti bertanya ke saya soal waktunya, dan siapa yang bisa dihubungi kalau mereka macet di tengah hari kerja. Untuk bagian itu, Bapak sendiri bisa mendampingi sejauh apa?"
+>
+> *(Catatan fasilitator: hari dan jam yang disebut adalah asumsi simulasi.)*
+
+### U009 — Mahasiswa — Simulasi Awal
+
+> Tentu, Pak Ali. Saya bersedia mendampingi selama proses persiapan hingga evaluasi uji coba. Saya usulkan pembagian waktunya seperti ini:
+>
+> * Senin sore: Kita mulai dengan diskusi bersama staf. Bapak membuka pembicaraan, kemudian saya membantu menjelaskan tujuan sistem, cara kerjanya, serta mendengarkan masukan dan kekhawatiran staf.
+> * Setelah diskusi: Kita menentukan waktu latihan bersama. Saya akan mendemonstrasikan penggunaan Google Forms dan Google Sheets, kemudian mendampingi setiap staf saat mencoba menggunakan ponselnya masing-masing.
+> * Selama satu minggu uji coba: Saya bisa membantu jika ada kendala penggunaan sistem, baik melalui pesan maupun pendampingan yang disepakati. Jika staf mengalami kesulitan, mereka bisa menghubungi Bapak atau staf penghubung yang nantinya bersedia membantu.
+> * Akhir masa uji coba: Saya akan membantu mengevaluasi hasilnya bersama Bapak dan staf, termasuk kemudahan penggunaan, pesanan yang terlewat, serta beban kerja yang dirasakan.
+>
+> Saya juga ingin memastikan bahwa staf tidak merasa harus selalu bisa menggunakan sistem sejak hari pertama. Kalau ada kendala, kita cari solusinya bersama, bukan menyalahkan orang yang mengalami kesulitan.
+> Untuk koordinasi, bagaimana kalau setelah diskusi hari Senin kita sepakati jadwal latihan dan jalur komunikasi yang paling nyaman bagi staf Bapak?
+
+### AI010 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Boleh, saya setuju. Jadwal latihan dan jalur komunikasinya kita putuskan hari Senin bersama mereka, supaya mereka juga ikut memilih yang paling nyaman. Dan terima kasih sudah bilang tidak akan menyalahkan orang. Itu yang nanti akan saya ulang di depan staf.
+> >
+> > Saya tinggal satu hal yang masih mengganjal. Orang-orang di tempat saya cenderung bilang 'baik-baik saja' supaya tidak mengecewakan. Pesanan yang tercecer selama ini pun tidak pernah kami hitung, hanya terasa sering.
+> >
+> > Jadi nanti di akhir minggu, bagaimana kita tahu dengan jujur bahwa cara ini memang membantu, atau sebaiknya dihentikan saja?"
+
+### U010 — Mahasiswa — Simulasi Awal
+
+> Menurut saya, pertanyaan Bapak sangat penting. Kita sebaiknya tidak hanya mengandalkan pendapat staf seperti merasa terbantu atau merasa sistemnya mudah, karena bisa saja mereka sungkan menyampaikan kesulitan.
+> Karena itu, saya ingin mengusulkan evaluasi berdasarkan data dan pengalaman staf sekaligus.
+> Pertama, sebelum uji coba dimulai, kita mencatat kondisi awal, misalnya jumlah pesanan yang masuk dan jumlah pesanan yang terlewat selama beberapa hari. Selama satu minggu uji coba, kita mencatat hal yang sama untuk dibandingkan.
+> Kedua, kita melihat beberapa indikator:
+>
+> * Apakah jumlah pesanan yang terlewat berkurang?
+> * Apakah semua pesanan lebih mudah ditemukan dan diperiksa?
+> * Berapa lama waktu yang dibutuhkan staf untuk mencatat pesanan?
+> * Apakah sistem menambah atau justru mengurangi beban pekerjaan?
+>
+> Ketiga, saya ingin menyediakan evaluasi singkat secara pribadi atau anonim agar staf bisa menyampaikan pendapat dengan jujur tanpa takut mengecewakan Bapak.
+> Dari hasil tersebut, kita bisa menentukan tiga kemungkinan:
+>
+> 1. Dilanjutkan jika sistem terbukti membantu dan staf merasa nyaman menggunakannya.
+> 2. Diperbaiki jika sistem memiliki manfaat, tetapi masih ada kendala yang perlu diselesaikan.
+> 3. Dihentikan jika sistem justru menambah beban dan tidak memberikan manfaat yang berarti.
+>
+> Saya tidak ingin kita mempertahankan teknologi hanya karena sudah terlanjur menggunakannya. Keputusan akhirnya harus berdasarkan kebutuhan usaha dan kenyamanan staf Bapak.
+> Apakah menurut Bapak pendekatan evaluasi seperti ini cukup adil bagi usaha dan seluruh staf?
+
+### AI011 — Ali (K3-01) — Tahap C: Simulasi Awal
+
+> > "Menurut saya itu adil. Kalau pendapatnya disampaikan tanpa nama, saya rasa mereka lebih berani jujur. Dan karena dari awal sudah jelas boleh dihentikan, saya tidak merasa terjebak kalau ternyata tidak cocok.
+> >
+> > Beberapa hari sebelum mulai, saya akan minta pesanan yang masuk dan yang terlewat dicatat dulu dengan cara lama. Nanti saya bilang ke staf ini untuk menilai caranya, bukan menilai orangnya.
+> >
+> > Jadi kita mulai dari diskusi hari Senin sore. Saya masih agak deg-degan, tapi sekarang saya tahu langkah pertamanya."
+>
+> **AI011 — Fasilitator — Peralihan ke Tahap D: Evaluasi Sementara**
+>
+> Simulasi awal dihentikan di sini. Saya kembali sebagai fasilitator, dan profil Ali belum saya ungkap. Berdasarkan percakapan yang benar-benar terjadi, tuliskan evaluasimu:
+>
+> 1. **Pembacaan terhadap Ali:** bagaimana sikap, pengetahuan, dan kemampuan/kesiapannya di awal dibandingkan sekarang? Kutip ucapan Ali sebagai bukti.
+> 2. **Koreksi dugaan:** dugaan mana dari rencanamu yang terbukti, keliru, atau belum bisa dipastikan?
+> 3. **Pesanmu:** pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?
+> 4. **Revisi:** bila percakapan ini berlanjut, apa yang akan kamu pertahankan atau ubah?
+>
+> Sebutkan juga bagian yang menurutmu kurang berhasil, kalau ada.
+
+### U011 — Mahasiswa — Evaluasi Sementara
+
+> Evaluasi Simulasi Awal – Tahap D
+> 1. Pembacaan terhadap Ali
+> Berdasarkan percakapan yang terjadi, saya melihat adanya perubahan pada sikap, pengetahuan, dan kesiapan Ali dari awal hingga akhir percakapan.
+> a. Sikap
+> Pada awal percakapan, Ali terlihat ragu dan kurang percaya diri untuk menerapkan teknologi baru. Hal ini terlihat dari ucapannya, "Terima kasih, tetapi saya belum yakin bisa melakukannya."
+> Setelah saya mencoba memahami kekhawatirannya dan menjelaskan bahwa teknologi tidak harus langsung diterapkan secara menyeluruh, sikap Ali mulai lebih terbuka. Ia bahkan mengatakan, "Saya jadi agak lega" setelah mengetahui bahwa staf akan dilibatkan dan tidak dipaksa menggunakan sistem baru.
+> Di akhir percakapan, Ali sudah bersedia memulai diskusi dengan staf pada hari Senin sore. Meskipun masih merasa deg-degan, ia mengatakan, "Sekarang saya tahu langkah pertamanya." Hal ini menunjukkan bahwa keraguannya mulai berkurang dan ia memiliki gambaran yang lebih jelas mengenai langkah selanjutnya.
+> b. Pengetahuan
+> Pada awalnya, Ali belum memahami fungsi AI dan batasan kemampuannya. Ia mengatakan, "Saya sering dengar soal AI, tapi jujur saya belum paham itu sebenarnya mengerjakan apa, dan mana yang tidak bisa dikerjakannya."
+> Setelah diberikan penjelasan, Ali mulai memahami bahwa AI dapat membantu menjawab pertanyaan pelanggan, tetapi masih bisa melakukan kesalahan dan membutuhkan pemeriksaan manusia. Ia juga memahami bahwa pencatatan pesanan tidak harus menggunakan AI dan dapat dilakukan melalui sistem sederhana seperti Google Forms dan Google Sheets.
+> c. Kemampuan dan kesiapan
+> Pada awalnya, Ali belum yakin apakah dirinya dan staf mampu menggunakan sistem baru. Ia menyampaikan bahwa stafnya hanya terbiasa membuka tautan dan mengisi sesuatu melalui ponsel, tetapi belum pernah berlatih menggunakan sistem seperti yang ditawarkan.
+> Sekarang, Ali sudah bersedia mengadakan latihan menggunakan pesanan contoh, melibatkan staf, dan menyediakan pendampingan. Ia juga memiliki inisiatif untuk meminta staf mencatat jumlah pesanan masuk dan pesanan yang terlewat sebelum uji coba dimulai. Hal ini menunjukkan bahwa kesiapannya mulai berkembang, meskipun kemampuan aktual staf dalam menggunakan sistem belum dapat dipastikan karena belum ada praktik langsung.
+> 2. Koreksi Dugaan Awal
+> Setelah melakukan percakapan, terdapat beberapa dugaan awal yang perlu saya evaluasi.
+> Dugaan yang terbukti:
+>
+> * Saya menduga Ali akan berhati-hati terhadap teknologi baru. Hal ini terbukti karena sejak awal ia menyampaikan keraguan dalam menerapkan AI.
+> * Saya menduga keterbatasan tenaga menjadi salah satu kendala utama. Hal ini terlihat dari masalah pertanyaan pelanggan berulang dan pesanan yang ditangani oleh staf yang sedang sempat.
+>
+> Dugaan yang keliru atau perlu diperbaiki:
+>
+> * Awalnya saya menduga Ali mungkin belum terbiasa berdiskusi dengan staf mengenai perubahan pekerjaan. Ternyata Ali justru memiliki kebiasaan membicarakan berbagai hal bersama staf. Ia mengatakan, "Di tempat kami, kalau ada apa-apa memang biasanya dibicarakan bersama."
+> * Saya juga awalnya lebih berfokus pada keraguan Ali terhadap teknologi. Setelah percakapan berlangsung, saya menyadari bahwa kekhawatiran terbesarnya bukan sekadar teknologi atau biaya, melainkan perasaan dan kondisi stafnya.
+>
+> Dugaan yang belum dapat dipastikan:
+>
+> * Kemampuan teknis Ali dan staf dalam menggunakan Google Forms dan Google Sheets belum dapat dipastikan karena belum ada praktik langsung.
+> * Kemampuan staf untuk beradaptasi dengan sistem baru juga belum diketahui.
+> * Efektivitas sistem dalam mengurangi pesanan yang tercecer belum dapat dinilai sebelum uji coba dilakukan.
+>
+> 3. Evaluasi Pesan yang Saya Sampaikan
+> Menurut saya, beberapa pesan yang saya sampaikan cukup membantu membangun rasa percaya Ali.
+> Pertama, saya tidak langsung memaksakan penggunaan AI, tetapi mencoba memahami permasalahan dan kekhawatirannya terlebih dahulu. Respons Ali menunjukkan bahwa pendekatan tersebut membuatnya lebih nyaman. Ia mengatakan, "Terima kasih sudah bertanya dulu, tidak langsung menawarkan. Saya jadi lebih enak ceritanya."
+> Kedua, saya menekankan bahwa teknologi seharusnya membantu pekerjaan staf, bukan menggantikan atau membuat mereka merasa tidak mampu. Pesan ini membantu mengurangi kekhawatiran Ali karena ia merasa kondisi stafnya diperhatikan.
+> Ketiga, saya menawarkan uji coba dalam skala kecil dan tetap mempertahankan pencatatan lama sebagai cadangan. Ali merespons positif dengan mengatakan bahwa hal tersebut membuatnya lebih tenang karena tidak semua pekerjaan harus berubah sekaligus.
+> Keempat, saya menjelaskan bahwa keberhasilan tidak hanya dilihat dari penggunaan teknologi, tetapi juga dari manfaat yang dirasakan staf. Saya mengusulkan evaluasi anonim agar staf dapat menyampaikan pendapat dengan jujur.
+> Namun, ada bagian yang menurut saya masih kurang berhasil. Saya terlalu cepat memberikan contoh solusi berupa Google Forms dan Google Sheets sebelum mengetahui secara lebih rinci kondisi operasional usaha Ali. Selain itu, saya belum membahas secara mendalam bagaimana keamanan dan akses terhadap data pesanan pelanggan akan dikelola. Saya juga perlu lebih berhati-hati dalam menjanjikan pendampingan agar sesuai dengan kemampuan dan waktu yang tersedia.
+> 4. Revisi Jika Percakapan Berlanjut
+> Jika percakapan ini dilanjutkan, ada beberapa hal yang akan saya pertahankan dan perbaiki.
+> Hal yang akan saya pertahankan:
+>
+> * Memulai percakapan dengan mendengarkan kebutuhan dan kekhawatiran Ali.
+> * Tidak memaksakan penggunaan AI jika solusi TI sederhana sudah cukup untuk menyelesaikan masalah.
+> * Melibatkan staf sejak awal agar mereka merasa menjadi bagian dari perubahan.
+> * Memulai dari uji coba kecil dengan tetap menyediakan sistem pencatatan lama sebagai cadangan.
+> * Melakukan evaluasi berdasarkan data dan masukan staf, bukan hanya asumsi saya sendiri.
+>
+> Hal yang akan saya perbaiki:
+>
+> * Menggali lebih dalam proses penerimaan dan pencatatan pesanan sebelum menentukan bentuk solusi.
+> * Memastikan sistem yang dipilih benar-benar mudah digunakan oleh seluruh staf melalui praktik langsung.
+> * Menentukan indikator keberhasilan yang lebih terukur, seperti jumlah pesanan yang terlewat, waktu pencatatan, dan tingkat penggunaan sistem.
+> * Menyiapkan panduan penggunaan serta mekanisme bantuan jika terjadi kendala.
+> * Memperhatikan keamanan data pelanggan dan membatasi akses hanya kepada pihak yang berkepentingan.
+>
+> Secara keseluruhan, saya belajar bahwa menawarkan solusi teknologi bukan hanya tentang menjelaskan kecanggihan suatu sistem. Hal yang lebih penting adalah memahami kebutuhan orang yang akan menggunakannya, menghargai kekhawatiran mereka, dan memastikan bahwa solusi yang ditawarkan benar-benar memberikan manfaat. Saya juga menyadari bahwa keberhasilan penerapan teknologi tidak hanya bergantung pada sistemnya, tetapi juga pada kesiapan dan keterlibatan orang-orang yang menggunakannya.
+
+### AI012 — Fasilitator — Tahap E: Uji Ulang
+
+> Evaluasimu sudah saya catat utuh. Profil Ali baru akan saya ungkap setelah uji ulang, supaya responsmu tetap berdasarkan pembacaanmu sendiri.
+>
+> Situasi baru, dan masih simulasi: diskusi Senin, pencatatan kondisi awal, dan latihan diceritakan sudah berjalan sesuai rencana. Staf penghubung bersedia membantu. Sekarang hari ketiga uji coba, dan Ali menghubungimu. Tanggapi langsung kepadanya, satu pesan tiap giliran, sekitar 3–5 giliran.
+>
+> **Ali (K3-01):**
+>
+> > "Maaf mengganggu. Saya mau cerita dulu sebelum ini jadi panjang.
+> >
+> > Dua hari pertama berjalan lumayan. Tapi tadi saya lihat ada satu staf yang diam-diam kembali ke catatan tangan. Waktu latihan kemarin dia bilang sudah bisa. Ternyata waktu saya ajak bicara pelan-pelan, dia bingung cara mengubah status pesanan, dan malu bertanya karena teman-temannya sudah lancar. Penghubungnya juga sedang sibuk melayani pelanggan, jadi dia tidak enak mengganggu.
+> >
+> > Beberapa pesanannya jadi hanya ada di catatan tangan, tidak masuk ke daftar. Saya tidak marah, saya malah kasihan. Saya masih percaya cara ini ada gunanya, tapi saya bingung harus bagaimana sekarang supaya dia tidak makin minder."
+
+### U012 — Mahasiswa — Uji Ulang
+
+> "Terima kasih sudah cerita, Ali. Menurut saya, justru bagus kamu menyadari hal ini sejak awal dan memilih mengajak staf tersebut bicara baik-baik, bukan langsung menyalahkannya. Saya rasa masalahnya bukan karena dia tidak mau mengikuti sistem, tetapi ada bagian yang belum benar-benar dia pahami dan dia merasa tidak nyaman untuk bertanya.
+>
+> Untuk sementara, bagaimana kalau kita ajak dia latihan ulang secara pribadi atau dalam kelompok kecil, khusus untuk mengubah status pesanan? Tidak perlu mengulang semua materi dari awal. Kita bisa menggunakan contoh pesanan fiktif dan membiarkan dia mencoba sendiri sampai merasa lebih yakin. Menurut kamu, apakah pendekatan seperti itu akan membuatnya lebih nyaman?"
+
+### AI013 — Ali (K3-01) — Tahap E: Uji Ulang
+
+> > "Iya, saya rasa dia akan jauh lebih nyaman kalau berdua atau bertiga saja. Apalagi yang diulang hanya bagian yang membuatnya bingung, jadi dia tidak merasa dianggap gagal semuanya. Pakai pesanan contoh lagi juga bagus.
+> >
+> > Besok pagi sebelum ramai sepertinya bisa, nanti saya tanyakan dulu ke dia maunya bagaimana.
+> >
+> > Tapi hari ini kami masih buka sampai sore, dan pesanan terus masuk. Yang tadi hanya ada di catatan tangannya juga belum masuk daftar, saya takut malah ada yang terlewat. Untuk hari ini sampai dia sempat latihan, sebaiknya kami bagaimana?"
+
+### U013 — Mahasiswa — Uji Ulang
+
+> Untuk hari ini sampai besok pagi dia sempat latihan, sebaiknya kita tidak perlu memaksanya langsung memakai bagian yang masih membingungkan itu dulu, Pak Ali. Tujuannya supaya dia tetap tenang melayani pelanggan tanpa tertekan.
+>
+> Untuk sementara sampai sore nanti, ada dua langkah ringan yang bisa kita lakukan bersama:
+>
+> 1. Biarkan dia memakai cara yang paling nyaman hari ini: Kalau dia sudah lancar di bagian memasukkan pesanan baru lewat formulir, dia bisa tetap melakukan itu. Namun, khusus untuk mengubah status pesanan, biarkan dia mencatatnya di kertas dulu tidak apa-apa, karena memang sejak awal kita sepakat catatan lama tetap jadi cadangan.
+> 2. Bantu pindahkan saat jam agak lengang: Untuk catatan tangan yang sudah terlanjur masuk tadi maupun yang bertambah sampai sore, Bapak atau staf penghubung bisa membantu memindahkannya ke daftar digital saat toko sedang agak sepi atau menjelang tutup. Sampaikan saja ke dia bahwa ini bagian dari saling bantu di masa uji coba, bukan karena dia salah.
+>
+> Dengan begitu, pesanan hari ini tetap aman terkumpul semua di satu tempat tanpa membuat staf tersebut merasa diawasi atau minder.
+>
+> Menurut Bapak, apakah pembagian seperti ini memungkinkan dilakukan sampai jam tutup sore nanti?
+
+### AI014 — Ali (K3-01) — Tahap E: Uji Ulang
+
+> > "Bisa. Dia memang sudah lancar memasukkan pesanan baru, yang macet hanya bagian status. Jadi dia tetap ikut memakai, tidak merasa dikeluarkan. Nanti menjelang tutup saya sendiri yang memindahkan catatannya bersama dia, supaya penghubungnya tidak terbebani terus.
+> >
+> > Yang masih saya pikirkan, waktu latihan pertama dia juga bilang 'sudah bisa', padahal belum. Besok pun mungkin dia akan bilang begitu lagi karena tidak enak sama kita. Dan jangan-jangan ada staf lain yang sama, hanya belum ketahuan.
+> >
+> > Bagaimana kita bisa tahu mereka sudah benar-benar bisa, tanpa membuat mereka merasa sedang diuji?"
+
+### U014 — Mahasiswa — Uji Ulang
+
+> Itu kekhawatiran yang sangat wajar, Pak Ali, apalagi kalau staf memang cenderung sungkan menyampaikan kesulitan. Kuncinya, kita perlu mengubah cara mengeceknya supaya terasa seperti sedang "menguji sistemnya", bukan "menguji orangnya".
+>
+> Ada tiga cara santai yang bisa Bapak coba besok:
+>
+> 1. Ganti pertanyaannya saat latihan ulang: Hindari bertanya "Sudah bisa?", karena jawabannya hampir pasti "Sudah" demi menjaga perasaan. Sebagai gantinya, minta dia langsung mempraktikkan mengubah status pada 2–3 pesanan contoh, lalu tanyakan, "Menurut kamu, tombol dan langkah ini sudah gampang atau masih membingungkan?" Dengan begitu, kalau dia macet, yang dinilai kurang pas adalah sistemnya, bukan kemampuannya.
+> 2. Ajak simulasi peran secara ringan: Setelah mencoba sekali, Bapak bisa bilang, "Coba sekali lagi pakai contoh ini ya, anggap saja saya pelanggan yang lagi tanya status pesanan." Dari situ Bapak bisa melihat langsung apakah dia sudah lancar melakukannya sendiri tanpa harus terasa seperti sedang diuji.
+> 3. Buka ruang aman untuk staf lain tanpa menunjuk: Untuk memastikan tidak ada staf lain yang diam-diam bingung, Bapak bisa sampaikan secara umum ke semua staf bahwa minggu ini adalah masa mengecek apakah cara baru ini cukup mudah dipakai. Sampaikan bahwa kalau ada bagian yang terasa ribet, mereka justru diminta melapor supaya panduannya diperbaiki.
+>
+> Selain itu, kita juga bisa menempelkan panduan singkat bergambar satu lembar khusus langkah mengubah status di dekat meja kerja, jadi siapa pun yang lupa bisa langsung melirik tanpa perlu merasa malu bertanya.
+>
+> Menurut Bapak, apakah cara seperti ini cocok dengan kebiasaan komunikasi staf di tempat Bapak?
+
+### AI015 — Ali (K3-01) — Tahap E: Uji Ulang
+
+> > "Cocok. Kalau yang dicari adalah bagian mana dari caranya yang ribet, saya rasa mereka lebih mau bicara. Saya juga baru sadar, saya sendiri selalu bertanya 'sudah bisa?', pantas jawabannya selalu 'sudah'. Panduan satu lembar itu juga saya mau, kalau Bapak bisa bantu buatkan.
+> >
+> > Satu lagi, ya. Uji coba kita kan hanya satu minggu, dan sekarang sudah hari ketiga. Ada pesanan yang sempat tidak tercatat di daftar, lalu besok ada latihan ulang. Saya khawatir angka kita di akhir minggu jadi tidak adil untuk dibandingkan dengan catatan sebelum uji coba.
+> >
+> > Menurut Bapak, rencana uji coba kita tetap seperti semula, atau ada yang perlu disesuaikan?"
+
+### U015 — Mahasiswa — Uji Ulang
+
+> Baik, Pak Ali, panduan satu lembar bergambar itu pasti saya buatkan dan kirimkan sebelum latihan ulang besok pagi.
+>
+> Untuk rencana uji cobanya, kekhawatiran Bapak sangat masuk akal. Kalau tiga hari pertama ini langsung digabungkan ke dalam penilaian akhir, angkanya memang jadi kurang adil karena staf masih dalam masa penyesuaian dan ada kendala teknis kecil tadi.
+>
+> Supaya penilaiannya tetap adil bagi Bapak maupun staf, saya mengusulkan dua pilihan penyesuaian yang bisa kita pilih:
+>
+> 1. Memisahkan catatan data sebelum dan sesudah latihan ulang: Waktu uji coba tetap satu minggu sesuai jadwal awal agar tidak terasa berlarut-larut, tetapi saat evaluasi nanti kita bedakan antara hari ke-1 sampai ke-3 (masa penyesuaian) dengan hari ke-4 sampai ke-7 (setelah semua staf paham dan panduan terpasang). Jadi kita melihat perkembangannya setelah cara pakainya benar-benar siap.
+> 2. Menambah waktu uji coba 2–3 hari: Jika Bapak merasa empat hari setelah latihan ulang masih terlalu singkat untuk melihat hasil yang stabil, kita bisa memperpanjang masa uji coba beberapa hari lagi agar jumlah hari pemakaian normalnya sebanding dengan catatan awal.
+>
+> Menurut Bapak, dari kedua penyesuaian tersebut, mana yang terasa paling pas dan tidak memberatkan staf?
+
+### AI016 — Ali (K3-01) — Tahap E: Uji Ulang
+
+> > "Saya pilih dua-duanya sedikit, kalau boleh. Catatannya dipisah, hari pertama sampai ketiga dan sesudah latihan ulang. Lalu kita tambah dua hari saja, jangan lebih, supaya staf tidak merasa ini tidak selesai-selesai. Tapi saya mau tanyakan ke mereka dulu sebelum diputuskan.
+> >
+> > Besok pagi latihan ulang, panduan satu lembar dari Bapak, dan nanti sore saya pindahkan catatan tangan bersama dia. Sudah jelas buat saya. Terima kasih, saya tidak merasa sendirian mengurus ini."
+>
+> **AI016 — Fasilitator — Tahap F: Hasil dan Refleksi**
+>
+> Uji ulang selesai. Berikut ringkasan profil simulasi Ali, yang baru diungkap sekarang. Dugaanmu di U002 dan U011 tidak akan diubah.
+>
+> | Aspek | Profil Ali |
+> |---|---|
+> | Sikap (A) | Ingin berkembang, tetapi takut gagal dan takut staf tidak sanggup |
+> | Pengetahuan (K) | Punya gambaran manfaat; belum paham TI/AI, batasnya, dan prosedurnya |
+> | Kemampuan (S) | Mampu langkah dasar; perlu demo dan pelatihan kecil |
+> | Karakter/kultur | Menjaga harmoni; komunitasnya enggan mempermalukan orang |
+> | Preferensi (fiktif) | INFP, hanya parameter tokoh dan bukan diagnosis |
+>
+> Tuliskan refleksimu dengan kata-katamu sendiri. Singkat tidak masalah, asalkan spesifik:
+>
+> 1. **Tujuan:** tercapai, sebagian, atau belum? Apa buktinya, dan apa yang baru berupa kesepakatan?
+> 2. **Dugaan dibanding profil:** apa yang tepat dan apa yang terlewat?
+> 3. **Awal dibanding uji ulang:** apa yang kamu lakukan berbeda, dan pesan mana yang efektif atau tidak efektif?
+> 4. **Perubahan dirimu:** bagaimana SWOT, sikap, pengetahuan, dan keterampilanmu berubah dibandingkan U002? Apakah preferensi, peran, atau budayamu ikut berpengaruh?
+> 5. **Pelajaran dan tindak lanjut:** apa yang akan kamu terapkan di kehidupan nyata, kapan, dengan dukungan apa, dan bagaimana mengukurnya?
+>
+> **Satu klarifikasi:** di U011 kamu menulis bahwa awalnya kamu menduga Ali belum terbiasa berdiskusi dengan staf. Dugaan itu tidak ada di rencanamu (U002). Apakah itu baru terpikir saat percakapan, atau perlu dikoreksi?
+
+### U016 — Mahasiswa — Refleksi
+
+> 1. Tujuan Tujuan percakapan ini tercapai pada tahap membangun kepercayaan dan menyepakati langkah uji coba yang konkret, meskipun hasilnya secara keseluruhan masih bersifat sementara karena uji coba belum selesai. Buktinya, Ali yang di awal menolak karena ragu akhirnya bersedia berdiskusi dengan staf, mencatat data kondisi awal, menjalankan latihan, hingga melanjutkan uji coba sampai hari ketiga. Pada tahap uji ulang, kami juga berhasil menyepakati solusi untuk mengatasi staf yang kesulitan tanpa membuatnya malu. Adapun hal-hal yang baru berupa kesepakatan (belum terlaksana) meliputi: pelaksanaan latihan ulang privat besok pagi, pembuatan dan pemasangan panduan satu lembar bergambar, pemindahan catatan tangan sore hari bersama staf tersebut, diskusi Ali dengan staf mengenai perpanjangan masa uji coba selama dua hari, serta evaluasi akhir dengan pemisahan data hari ke-1 sampai ke-3 dan hari setelah latihan ulang.
+> 2. Dugaan Dibanding Profil
+>
+> * Yang tepat: Dugaan saya di U002 bahwa Ali berhati-hati terhadap teknologi baru, belum memahami cara kerja maupun batasan AI, serta membutuhkan solusi sederhana yang tidak menambah beban kerja terbukti sesuai dengan profilnya. Saya juga tepat memperkirakan bahwa Ali dan staf memiliki kemampuan dasar menggunakan ponsel, tetapi memerlukan latihan langsung sebelum menggunakannya.
+> * Yang terlewat: Di rencana awal, saya terlalu berfokus pada dugaan hambatan teknis, biaya, dan keraguan pribadi Ali. Saya melewatkan motivasi kuat Ali yang sebenarnya ingin usahanya berkembang, serta aspek karakter dan budayanya dalam menjaga harmoni kelompok. Saya tidak menduga bahwa ketakutan terbesar Ali adalah membuat stafnya merasa gagal atau dipermalukan, dan bahwa budaya sungkan di tempat kerjanya membuat staf memilih berkata "sudah bisa" atau diam-diam kembali ke catatan tangan daripada bertanya di depan teman-temannya.
+>
+> 3. Awal Dibanding Uji Ulang
+>
+> * Perbedaan pendekatan: Pada simulasi awal, saya sempat terlalu cepat menawarkan contoh solusi spesifik (Google Forms dan Google Sheets) sebelum menggali alur pencatatan secara menyeluruh, dan baru menyesuaikan pendekatan setelah Ali mengungkapkan kekhawatiran soal stafnya. Pada tahap uji ulang, saya langsung memprioritaskan aspek psikologis dan keamanan rasa percaya diri staf sebelum membahas teknisnya, serta lebih fleksibel menyesuaikan rencana uji coba berdasarkan kondisi nyata di lapangan.
+> * Pesan yang efektif: Pesan yang paling efektif adalah menyarankan agar hari itu staf tetap dibiarkan mencatat status di kertas sementara waktu dan dibantu memindahkannya tanpa menyalahkan, mengubah pertanyaan "Sudah bisa?" menjadi evaluasi terhadap kerumitan sistem/tombol, menyediakan panduan satu lembar di meja kerja, serta memisahkan data evaluasi hari ke-1 sampai ke-3 agar penilaian tetap adil. Pendekatan ini membuat Ali merasa didukung dan tidak sendirian.
+> * Pesan yang kurang efektif: Pada giliran pertama di tahap uji ulang, saya sempat tidak konsisten mengubah sapaan dari "Pak Ali/Bapak" menjadi "Ali/kamu", yang berisiko mengurangi rasa hormat yang sudah terbangun. Untungnya, hal ini langsung saya perbaiki di giliran berikutnya.
+>
+> 4. Perubahan Diri
+>
+> * Perubahan SWOT, sikap, pengetahuan, dan keterampilan: Pada U002, saya menyadari keterbatasan diri yang cenderung terlalu berfokus pada teknologi dibanding masalah pengguna. Melalui simulasi ini, kelemahan tersebut berhasil saya kendalikan dengan memilih solusi TI non-AI yang lebih sederhana. Dari segi sikap, saya menjadi lebih sabar dan berempati terhadap dinamika emosional pengguna. Dari segi pengetahuan dan keterampilan, pemahaman saya berkembang dari sekadar menjelaskan fungsi teknologi menjadi merancang strategi adopsi perubahan yang aman secara psikologis—termasuk cara memverifikasi pemahaman pengguna tanpa membuat mereka merasa sedang diuji.
+> * Pengaruh preferensi, peran, dan budaya: Sebagai mahasiswa di bidang sistem dan teknologi informasi, kecenderungan analitis membuat saya terbiasa langsung mencari solusi terstruktur dan terukur (seperti pemisahan data evaluasi). Namun, latar belakang budaya yang sama-sama memahami rasa sungkan dan pentingnya menjaga muka orang lain di lingkungan kerja membantu saya membaca mengapa staf Ali enggan bertanya saat penghubung sedang sibuk, sehingga solusi yang saya tawarkan tetap menjaga harmoni tim.
+>
+> 5. Pelajaran dan Tindak Lanjut
+>
+> * Penerapan di kehidupan nyata: Saya akan menerapkan pendekatan user-centered dan empatik ini saat merancang atau memperkenalkan sistem informasi maupun prosedur teknis baru kepada pengguna non-teknis, baik dalam proyek pengembangan sistem maupun saat kelak bekerja di bidang konsultasi TI dan keamanan informasi.
+> * Waktu pelaksanaan: Saya akan mulai menerapkannya pada proyek tugas besar pengembangan sistem informasi dan kegiatan organisasi kampus pada semester berikutnya.
+> * Dukungan yang dibutuhkan: Dukungan rekan satu tim untuk melakukan sesi uji coba (usability testing) secara santai bersama calon pengguna, panduan visual ringkas satu halaman sebagai pendamping sistem, serta masukan dari dosen atau mentor proyek.
+> * Cara mengukur keberhasilan: Keberhasilan akan saya ukur melalui dua hal, yaitu tingkat adopsi nyata (seberapa konsisten pengguna memakai sistem baru tanpa diam-diam kembali ke cara manual) dan keterbukaan umpan balik (apakah pengguna berani melaporkan bagian sistem yang membingungkan saat sesi evaluasi berlangsung).
+>
+> Klarifikasi Terkait Evaluasi U011
+> Benar, dugaan bahwa "Ali belum terbiasa berdiskusi dengan staf" memang tidak tertulis dalam rencana awal saya di U002. Hal itu merupakan asumsi implisit yang baru saya sadari saat percakapan berlangsung ketika Ali menceritakan kebiasaan mereka berdiskusi bersama. Oleh karena itu, pernyataan di U011 tersebut perlu saya koreksi karena bukan bagian dari dugaan awal tertulis saya sebelum simulasi dimulai.
+
+### AI017 — Fasilitator — Tahap G: Konfirmasi
+
+> Terima kasih. Klarifikasi U011 saya catat sebagai koreksi, sedangkan teks aslinya tetap dipertahankan di transkrip. Mohon periksa ringkasan ini:
+>
+> | Bagian | Ringkasan |
+> |---|---|
+> | **Identitas** | Davindra Rasya Nugroho, 18225075, K1, 16 Desember 2026, teks. Sesi ulang 3b dengan target Ali (K3-01); laporan sebelumnya terpotong dan transkripnya tidak ditemukan. |
+> | **Tujuan** | Memahami masalah Ali dan mencapai keputusan atau uji coba yang konkret. |
+> | **Hasil** | Tercapai pada tingkat kesepakatan: diskusi staf, latihan, lalu uji coba satu minggu Google Forms dan Sheets tanpa AI, dengan catatan lama sebagai cadangan. Efektivitasnya belum terbukti. |
+> | **Uji ulang** | Latihan ulang kelompok kecil, pemindahan catatan tangan, pengecekan lewat praktik, panduan satu lembar, dan pemisahan data hari 1–3. Tambahan dua hari masih menunggu pendapat staf. |
+> | **Refleksi** | Terlalu cepat menawarkan solusi spesifik, melewatkan budaya sungkan staf, dan sapaan sempat tidak konsisten di U012. |
+> | **Tindak lanjut** | Menerapkan pendekatan ini pada proyek sistem informasi dan organisasi semester depan. |
+>
+> **Satu penyesuaian:** kamu menulis Ali "di awal menolak". Ucapannya adalah "saya belum yakin bisa melakukannya", jadi di bagian analisis akan saya tulis sebagai **ragu**, bukan menolak.
+>
+> **Satu hal untuk dicatat di laporan:** apakah ada jawabanmu yang disusun atau dirapikan dengan bantuan AI lain? Kalau ada, sebutkan giliran mana saja dan sejauh apa, supaya keterangan di bagian Identitas akurat. Kalau tidak ada, cukup tulis "tidak ada".
+>
+> Apakah ringkasan dan penyesuaian di atas sudah benar, atau ada yang perlu dikoreksi? Setelah kamu konfirmasi, saya susun `hasil_3b.qmd` lengkap dari bagian A sampai D.
+
+### U017 — Mahasiswa — Konfirmasi
+
+> Ringkasan pada tabel dan penyesuaian kata dari "menolak" menjadi **ragu** sudah benar dan sesuai dengan jalannya percakapan. Tidak ada yang perlu dikoreksi.
+>
+> Untuk keterangan penggunaan AI lain, saya menggunakan bantuan AI pada giliran **U013 hingga U016** (tiga balasan terakhir pada Tahap E: Uji Ulang dan penyusunan draf jawaban refleksi pada Tahap F berdasarkan konteks percakapan saya sebelumnya).
+>
+> Silakan dilanjutkan untuk menyusun `hasil_3b.qmd`. Terima kasih.
+
+# D) Hasil, Evaluasi, dan Refleksi
+
+## Hasil tujuan dan perubahan SWOT/ASK
+
+**Tujuan tercapai pada tingkat kesepakatan.** Ali memilih masalah prioritas, yaitu pesanan tercecer (AI006). Ia menyetujui latihan dan uji coba satu minggu dengan catatan lama sebagai cadangan (AI008–AI009), serta cara evaluasinya (AI011). Solusi yang dipilih tidak memakai AI karena pencatatan sederhana sudah memadai.
+
+Pelaksanaan diskusi, latihan, dan dua hari pertama uji coba hanya diceritakan sebagai latar uji ulang (AI012). Efektivitas sistem belum terbukti, dan Ali menegaskan belum memutuskan pemakaian permanen (AI008).
+
+| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+|---|---|---|---|---|
+| Kesimpulan SWOT Ali | Ada peluang berkembang, tetapi ancaman staf tidak sanggup terasa dominan | Risiko masih ada, tetapi langkah dan dukungannya lebih jelas | AI004: “Saya takut mereka tidak sanggup”; AI016: “saya tidak merasa sendirian mengurus ini” | Interpretasi atas respons simulasi |
+| Attitude Ali | Ragu dan takut membuat staf susah | Bersedia mencoba, masih sedikit cemas | AI003: “saya belum yakin bisa melakukannya”; AI011: “Saya masih agak deg-degan, tapi sekarang saya tahu langkah pertamanya” | Respons simulasi |
+| Knowledge Ali | Belum paham fungsi dan batas AI | Dapat menyebutkan ulang manfaat dan batas AI, serta tahu pesanan tidak harus memakai AI | AI005: “saya belum paham itu sebenarnya mengerjakan apa”; AI006: “AI bisa membantu menjawab, tetapi bisa salah paham juga” | Respons simulasi; bukan bukti pemahaman teknis mendalam |
+| Skill/kesiapan Ali dan staf | Mampu langkah dasar, belum pernah berlatih | Latihan, pendampingan, dan latihan ulang disepakati; satu staf masih bingung mengubah status | AI007, AI012, AI013 | Kesiapan dalam simulasi; keterampilan nyata tidak terukur |
+
+Perubahan diri mahasiswa dibahas pada bagian refleksi.
+
+## Evaluasi stimulus–respons dan diagnosis profil
+
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+|---|---|---|---|---|---|
+| U003 → AI004 | A: ragu, sebab belum diketahui | “apa yang membuat Bapak merasa belum yakin?” | “Terima kasih sudah bertanya dulu, tidak langsung menawarkan.” | Hambatan A terungkap: takut staf tidak sanggup | U004 beralih ke perasaan dan pelibatan staf |
+| U004 → AI005 | A: takut staf merasa tidak mampu | “mencoba satu solusi sederhana dalam skala kecil” | “saya jadi agak lega” | A membaik; hambatan K muncul | U005 menjelaskan AI dengan contoh |
+| U005 → AI006 | K: belum tahu fungsi dan batas AI | “AI tetap bisa salah memahami pesan” | “Terima kasih sudah jujur soal itu.” | K membaik; prioritas masalah dipilih | U006 memilih solusi tanpa AI |
+| U006 → AI007 | K: alur harian belum terbayang | Tiga langkah dengan Google Forms dan Sheets | “Tiga hal itu bisa saya pahami.” | K membaik; hambatan S terungkap | U007 mengusulkan demo, praktik, dan panduan |
+| U007–U009 → AI008–AI010 | S: belum pernah berlatih; staf sungkan bertanya | Latihan dengan pesanan fiktif, rencana enam langkah, dan pendampingan | “untuk latihan dan mencoba, saya mau” | Kesiapan membaik; Ali mengambil peran | U010 menyusun evaluasi setelah Ali meragukan kejujuran jawaban staf |
+| U010 → AI011 | Ali perlu cara menilai yang jujur | Data awal, indikator, masukan anonim, dan tiga pilihan keputusan | “Menurut saya itu adil.” | Kesepakatan evaluasi terbentuk | Diuji pada tahap uji ulang |
+
+**Dugaan dibandingkan profil.** Profil yang diungkap pada AI016: Ali ingin berkembang tetapi takut gagal dan takut stafnya tidak sanggup; belum memahami TI/AI; mampu langkah dasar namun memerlukan demo dan pelatihan kecil; serta menjaga harmoni. Label INFP hanyalah parameter tokoh fiktif.
+
+- **Sesuai:** kehati-hatian terhadap teknologi, pemahaman AI yang terbatas, dan kebutuhan akan solusi sederhana (U002).
+- **Terlewat:** ketakutan bahwa staf dipermalukan dan budaya sungkan. Keduanya baru terbaca setelah Ali bercerita (U011, U016).
+- **Catatan ketepatan:** pada U016 mahasiswa menyebut telah tepat memperkirakan kemampuan dasar ponsel dan kebutuhan latihan. Pada U002, kemampuan digital sebenarnya ditulis sebagai hal yang masih perlu dicari tahu.
+- **Koreksi U011:** dugaan bahwa Ali belum terbiasa berdiskusi dengan staf bukan bagian dari rencana awal. Mahasiswa mengoreksinya pada U016.
+
+## Pengaruh pesan personal dan kualitas relasi
+
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+|---|---|---|---|---|
+| U003 → AI004 | “Tidak apa-apa, Pak Ali. Saya memahami kalau Bapak masih belum yakin.” | “Saya jadi lebih enak ceritanya.” | Keterbukaan: rendah–sedang → sedang | Hambatan A terungkap; belum berarti setuju |
+| U004 → AI005 | Menghargai perhatian Ali kepada stafnya | “Mendengar Bapak memikirkan perasaan mereka juga, saya jadi agak lega.” | Rasa aman: sedang | A membaik; hambatan K tetap ada |
+| U008–U009 → AI009–AI010 | “bukan menyalahkan orang yang mengalami kesulitan” | “terima kasih sudah bilang tidak akan menyalahkan orang” | Kepercayaan: sedang → tinggi | Ali bersedia menyampaikan pesan itu kepada staf |
+| U012 → AI013 | Menghargai cara Ali mengajak staf bicara | “dia tidak merasa dianggap gagal semuanya” | Kepercayaan bertahan | Sapaan berubah menjadi “kamu”, tetapi dampak negatifnya tidak terlihat dalam respons |
+| U013–U015 → AI014–AI016 | Bantuan tanpa menyalahkan dan penyesuaian rencana (dengan bantuan AI) | “saya tidak merasa sendirian mengurus ini” | Kepercayaan: tinggi | Respons terhadap pesan yang dibantu AI; bukan bukti penuh keterampilan mandiri |
+
+Kategori rendah, sedang, dan tinggi adalah catatan simulator, bukan skala psikometri. Kepedulian dinilai dari perilaku dalam teks, bukan dari motif batin. Bentuknya meliputi bantuan konkret (demo, panduan, pendampingan) dan penghormatan pilihan, yaitu uji coba yang boleh dihentikan (U010). Mahasiswa menjaga kepedulian sekaligus tujuan dengan tidak menyalahkan staf, tetapi tetap menetapkan evaluasi berbasis data.
+
+## Uji ulang dan pembelajaran
+
+| Unsur | Bukti/uraian |
+|---|---|
+| Kendala baru | Satu staf diam-diam kembali ke catatan tangan karena bingung mengubah status pesanan dan malu bertanya; sebagian pesanan tidak masuk daftar (AI012). |
+| Respons awal dibanding uji ulang | Awal: latihan bersama untuk semua staf (U007). Uji ulang: latihan pribadi atau kelompok kecil, khusus bagian yang membingungkan (U012). |
+| Revisi dukungan | Status boleh dicatat di kertas sementara lalu dipindahkan (U013); pengecekan lewat praktik, bukan pertanyaan “Sudah bisa?” (U014); data hari 1–3 dipisahkan dan pilihan perpanjangan ditawarkan (U015). |
+| Indikator perbaikan | Ali menerima latihan ulang dan menyadari kebiasaannya sendiri: “saya sendiri selalu bertanya 'sudah bisa?', pantas jawabannya selalu 'sudah'” (AI013, AI015). |
+| Yang belum tuntas | U012 belum menangani pesanan hari itu; hal ini baru dijawab setelah Ali menanyakannya (AI013 → U013). Tambahan dua hari masih menunggu pendapat staf (AI016). |
+| Transfer dan keterbatasan | U012 ditulis tanpa laporan bantuan AI, sedangkan U013–U015 dibantu AI. Adaptasi mandiri pada uji ulang karena itu hanya terbukti sebagian. |
+
+## Penilaian enam dimensi
+
+Skor berikut adalah **usulan AI untuk moderasi dosen**. Paket tidak memuat deskriptor rinci untuk tiap angka, sehingga skor didasarkan pada pertimbangan atas bukti. Skor terutama bertumpu pada U002–U012; U013–U016 hanya menjadi bukti pendukung karena dibantu AI.
+
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
+|---|---|---|---|
+| Tujuan dan konteks | 4 | U002; U008: “belum menjadi keputusan untuk menggunakan sistem secara permanen”; AI011 | Tujuan jelas dan berakhir pada kesepakatan dengan langkah, dukungan, cadangan, serta cara evaluasi. AI tidak dipaksakan. |
+| Persepsi dan validasi profil/status | 3 | U003: “apa yang membuat Bapak merasa belum yakin?”; U011 | Hambatan digali dengan pertanyaan terbuka dan dugaan direvisi. Budaya sungkan tidak diantisipasi, dan proses pencatatan kurang digali sebelum solusi ditawarkan. |
+| Pemilihan dan urutan repertoar | 3 | U004 → U005 → U006 → U007 | Urutan empati, penjelasan, alur kerja, lalu latihan mengikuti hambatan Ali. Contoh alat spesifik muncul terlalu cepat menurut penilaian mahasiswa sendiri (U011). |
+| Eksekusi jelas, peduli dan konsisten | 3 | U009: “bukan menyalahkan orang yang mengalami kesulitan”; U012 | Pesan jelas, jujur tentang batas AI, dan menawarkan bantuan konkret. Beberapa pesan panjang, dan sapaan berubah pada U012. |
+| Evaluasi dan adaptasi | 3 | U010: “evaluasi singkat secara pribadi atau anonim”; U012 | Evaluasi disesuaikan dengan budaya sungkan dan latihan ulang tepat sasaran. U012 melewatkan pesanan yang belum tercatat, dan adaptasi berikutnya dibantu AI. |
+| Refleksi dan lesson learned | 3 | U011: “Saya terlalu cepat memberikan contoh solusi”; U016 | Refleksi spesifik dan mengakui kekurangan. Refleksi akhir disusun dengan bantuan AI, dan satu dugaan pada U011 perlu dikoreksi. |
+
+**Nilai sesi usulan AI: 19 / 24 × 100 = 79,2.** Nilai ini terpisah dari hasil tujuan. AI yang sama memerankan Ali, memfasilitasi sesi, dan mengusulkan skor, sehingga moderasi dosen diperlukan. Dosen juga berwenang menentukan apakah sesi ulang dan bagian yang dibantu AI dapat diterima.
+
+## Refleksi dan lesson learned mahasiswa
+
+Bagian ini merangkum U011 (evaluasi mahasiswa) dan U016 (disusun dengan bantuan AI). Teks utuhnya ada di bagian C.
+
+- **Dugaan yang dikoreksi:** saya semula berfokus pada hambatan teknis, biaya, dan keraguan Ali. Kekhawatiran terbesarnya ternyata perasaan dan kondisi stafnya.
+- **Stimulus efektif:** bertanya sebelum menawarkan, tidak memaksakan AI, memulai dari uji coba kecil dengan cadangan, dan mengevaluasi kerumitan sistem alih-alih kemampuan orang.
+- **Stimulus kurang efektif:** saya terlalu cepat mencontohkan Google Forms dan Sheets, belum membahas keamanan data pelanggan, dan sempat mengubah sapaan dari “Bapak” menjadi “kamu”.
+- **Perubahan ASK diri:** saya merasa lebih sabar dan berempati, serta lebih memahami cara memeriksa pemahaman pengguna tanpa membuat mereka merasa diuji. Ini laporan diri, belum dibuktikan di luar simulasi.
+- **Pengaruh preferensi, peran, dan budaya:** kecenderungan analitis mendorong saya mencari solusi terstruktur. Pemahaman tentang rasa sungkan membantu saya membaca perilaku staf Ali.
+- **Pelajaran berikutnya:** memahami kebutuhan dan kekhawatiran pengguna lebih dahulu, baru memilih teknologi yang sesuai.
+
+## Tindak lanjut dan batas bukti
+
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status |
+|---|---|---|---|---|---|
+| Memindahkan catatan tangan ke daftar | Ali bersama staf | Sore hari ketiga | Catatan lama | Semua pesanan hari itu ada di daftar | Disepakati dalam simulasi |
+| Latihan ulang mengubah status | Ali dan staf, dengan dukungan mahasiswa | Pagi hari keempat | Pesanan contoh dan panduan satu lembar | Staf mempraktikkan 2–3 pesanan contoh | Disepakati dalam simulasi; waktunya masih ditanyakan kepada staf |
+| Evaluasi dengan data terpisah | Ali, staf, dan mahasiswa | Akhir uji coba; tambahan dua hari belum diputuskan | Data awal dan masukan anonim | Pesanan terlewat, waktu pencatatan, dan beban staf | Rencana dalam simulasi |
+| Menerapkan pendekatan ini pada proyek sistem informasi dan organisasi kampus | Mahasiswa | Semester berikutnya | Rekan tim, uji kegunaan, panduan satu halaman, masukan dosen/mentor | Konsistensi pemakaian dan keberanian pengguna melaporkan kesulitan | Rencana nyata; belum dilaksanakan |
+
+**Batas bukti:**
+
+1. Ali dan stafnya fiktif. Waktu dan kejadian dalam simulasi bukan peristiwa nyata, dan tidak ada sistem yang benar-benar dibangun.
+2. Transkrip teks tidak menilai intonasi atau bahasa tubuh, dan perubahan jangka panjang belum dibuktikan.
+3. Berkas penugasan dan profil Ali tersedia di repositori mahasiswa. Profil tidak ditampilkan selama simulasi sampai AI016, tetapi kerahasiaannya tidak dapat dijamin.
+4. Laporan ini belum menyatakan adanya pengumpulan; pengumpulan dilakukan oleh mahasiswa.
+
+{{< include "../../includes/uts-penilaian.md" >}}
