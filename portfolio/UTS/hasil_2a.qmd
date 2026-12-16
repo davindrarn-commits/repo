@@ -22,7 +22,9 @@ execute:
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Fiktif (Skenario Asesmen UTS KIPP 2026) |
-| Kelengkapan transkrip | Lengkap (mencakup seluruh giliran U001–U010 dan AI001–AI010) |
+| Kelengkapan transkrip | Sebagian. Percakapan dengan Budi tersedia (U003–U006, U008–U009, dan balasannya). U001–U010 dan AI001–AI009 tercantum, tetapi AI001, U002, U007, U010, serta bagian fasilitator pada AI007 hanya berupa ringkasan karena teks aslinya tidak tersedia. |
+| Tambahan setelah sesi | Refleksi susulan mahasiswa tanggal 16 Desember 2026, ditulis setelah menerima catatan penilai. Letaknya di bagian D dan bukan pengganti teks asli U010. |
+| Bantuan AI lain | Untuk refleksi susulan: tidak ada, menurut pernyataan mahasiswa; tidak diverifikasi. |
 
 # B) Kasus dan Tujuan
 
@@ -168,7 +170,7 @@ Menyampaikan refleksi lengkap (pencapaian tujuan, perubahan ASK/SWOT, evaluasi r
 | Refleksi dan lesson learned | 4 | U010 | Refleksi sangat mendalam, jujur mengoreksi dugaan awal, menyusun tindak lanjut terukur, dan mengidentifikasi batas bukti dengan tepat. |
 
 **Nilai sesi:** **100** (Jumlah skor = 24 / 24 × 100).  
-*Catatan:* Skor di atas merupakan usulan AI berbasis indikator kinerja dan memerlukan moderasi resmi dosen.
+*Catatan:* Skor di atas merupakan usulan AI pada saat sesi dan memerlukan moderasi resmi dosen. Penilai kemudian memberi 87,50, dengan D4 = 3 dan D6 = 2, karena U010 hanya berupa ringkasan. Refleksi susulan di bawah ditambahkan untuk menanggapi catatan itu dan belum dinilai.
 
 ## Refleksi dan lesson learned mahasiswa
 
@@ -178,6 +180,18 @@ Menyampaikan refleksi lengkap (pencapaian tujuan, perubahan ASK/SWOT, evaluasi r
 - **Relasi:** Validasi atas beban kerja dan kesediaan berbagi tugas konkret adalah kunci membangun rasa percaya pada kawan tipe ISTJ/prosedural.
 - **Preferensi, peran, budaya:** Menghargai norma keteraturan kelompok dan kepastian prosedur mempercepat tercapainya konsensus.
 - **Pelajaran untuk situasi berikutnya:** Selalu komunikasikan skop dan bobot kerja di awal, tetapkan tenggat tertulis per modul, dan siapkan mekanisme *check-in* berkala.
+
+### Refleksi susulan mahasiswa (16 Desember 2026)
+
+Jawaban berikut disalin apa adanya dari mahasiswa. Pertanyaannya disusun AI: hasil dan kesepakatan, dugaan yang keliru, pesan yang membantu atau kurang, perubahan diri, dan tindak lanjut.
+
+> 1. Pencapaian dan kesepakatan: Yang sudah benar-benar tercapai adalah meredanya sikap defensif Budi, terbukanya akar masalah ketimpangan beban kerja, serta terunggahnya grafik dasar dan catatan indikator teori ke folder Drive `Olah_Data_Temp`. Sementara itu, hal yang baru sebatas kesepakatan adalah pembersihan dua variabel data mentah oleh saya sebelum pukul 16.30, pembagian ulang modul (Budi fokus analisis modul 1–2, saya menulis narasi modul 3–4), tenggat pengumpulan pukul 20.00, serta sesi cross-check pukul 21.00.
+> 2. Dugaan yang salah atau terlewat: Dugaan bahwa keterlambatan Budi dipicu oleh kurangnya komitmen terbukti keliru, dan saya terlewat memperhitungkan kebutuhan Budi akan batasan skop serta aturan kerja yang terukur. Saya tersadar saat Budi di AI003 menegaskan bahwa bagian analisis datanya tidak memiliki template maupun ukuran bobot yang jelas dibandingkan bagian pendahuluan.
+> 3. Pesan paling membantu dan kurang: Pesan yang paling membantu adalah validasi bahwa keadilan tidak selalu berarti jumlah bagian yang sama rata (U004) serta tawaran konkret membersihkan dua variabel data yang berantakan (U008), yang terbukti membuat Budi lega, mengunggah grafik ke Drive (AI006), dan memuji metode penandaan data kosong agar tidak bias (AI009). Sementara itu, di U005 pertanyaan saya soal bagian tersulit masih terlalu umum sehingga baru terjawab spesifik setelah Budi merincinya sendiri di AI005.
+> 4. Perubahan dalam menghadapi teman dekat: Saya berhasil mengatasi rasa ewuh atau khawatir menyinggung teman dekat dengan mengalihkan fokus pembicaraan dari menyalahkan orang ke pemetaan bobot kerja dan bantuan teknis yang objektif. Namun, yang belum terbukti adalah kemampuan saya mempertahankan ketegasan tenggat di situasi nyata apabila jadwal check-in tetap meleset saat pengerjaan berlangsung.
+> 5. Tindak lanjut di kelompok nyata: Pada kerja kelompok tugas besar semester depan, saya akan langsung menetapkan rincian bobot kerja, batasan skop tiap modul, dan jadwal check-in tertulis sejak rapat pembagian tugas pertama. Keberhasilannya akan saya ukur dari tidak adanya komplain ketimpangan beban maupun keterlambatan draf antaranggota hingga pengumpulan akhir.
+
+Grafik, data, dan folder yang disebut adalah bagian dari simulasi, bukan berkas nyata.
 
 ## Tindak lanjut dan batas bukti
 

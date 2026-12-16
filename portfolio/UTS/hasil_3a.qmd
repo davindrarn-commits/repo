@@ -22,7 +22,9 @@ execute:
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Fiktif (Skenario Asesmen UTS KIPP 2026) |
-| Kelengkapan transkrip | Lengkap (mencakup seluruh giliran U001–U008 dan AI001–AI008) |
+| Kelengkapan transkrip | Sebagian. Percakapan dengan Fajar tersedia (U003–U005, U007, dan balasannya). U001–U008 dan AI001–AI007 tercantum, tetapi AI001, U002, U006, U008, serta bagian fasilitator pada AI005–AI007 hanya berupa ringkasan karena teks aslinya tidak tersedia. |
+| Tambahan setelah sesi | Refleksi susulan mahasiswa tanggal 16 Desember 2026, ditulis setelah menerima catatan penilai. Letaknya di bagian D dan bukan pengganti teks asli U008. |
+| Bantuan AI lain | Untuk refleksi susulan: tidak ada, menurut pernyataan mahasiswa; tidak diverifikasi. |
 
 # B) Kasus dan Tujuan
 
@@ -156,7 +158,7 @@ Menyampaikan refleksi akhir (pencapaian tujuan, perkembangan ASK/SWOT akhir, eva
 | Refleksi dan lesson learned | 4 | U008 | Refleksi sangat mendalam, membedakan secara jujur antara kesepakatan teks dan bukti lapangan, serta menyusun jadwal evaluasi 3 hari. |
 
 **Nilai sesi:** **100** (Jumlah skor = 24 / 24 × 100).  
-*Catatan:* Skor di atas merupakan usulan AI berbasis indikator kinerja dan memerlukan moderasi resmi dosen.
+*Catatan:* Skor di atas merupakan usulan AI pada saat sesi dan memerlukan moderasi resmi dosen. Penilai kemudian memberi 79,17, dengan D1 = 3, D2 = 3, D4 = 3, dan D6 = 2, serta mencatat bahwa isi refleksi U008 tidak tersedia. Refleksi susulan di bawah ditambahkan untuk menanggapi catatan itu dan belum dinilai.
 
 ## Refleksi dan lesson learned mahasiswa
 
@@ -165,6 +167,16 @@ Menyampaikan refleksi akhir (pencapaian tujuan, perkembangan ASK/SWOT akhir, eva
 - **Pertumbuhan PASK/ASK diri:** Mengasah empati bisnis dalam memahami beban kerja pengguna, melatih keterampilan merancang alur operasional yang realistis, serta memahami pentingnya prosedur *fallback* saat sistem utama menghadapi kendala lapangan.
 - **Pengaruh preferensi/peran/budaya:** Pengelola usaha yang pragmatis/ESTP sangat mengutamakan solusi yang cepat mendatangkan hasil, tidak membuang waktu, dan tidak menambah beban kerja administrasi baru bagi stafnya.
 - **Pelajaran untuk situasi berikutnya:** Selalu mulai penawaran teknologi dari permasalahan riil pengguna, dahulukan solusi yang paling sederhana dan berisiko rendah, serta selalu siapkan alur penanganan darurat (*fallback*) jika terjadi penyimpangan di lapangan.
+
+### Refleksi susulan mahasiswa (16 Desember 2026)
+
+Jawaban berikut disalin apa adanya dari mahasiswa. Pertanyaannya disusun AI: hasil dan rencana, dugaan yang berubah, pesan yang membantu atau kurang, perubahan diri, dan tindak lanjut.
+
+> 1. Yang sudah tercapai adalah pemetaan sumber masalah di HP admin serta kesepakatan memakai alur sederhana non-AI lengkap dengan langkah fallback darurat. Sementara itu, yang masih sebatas rencana adalah uji coba langsung selama 3 hari, rekap Google Sheets tiap 30 menit, dan evaluasi hasilnya di hari ketiga.
+> 2. Awalnya saya mengira Fajar butuh otomatisasi AI untuk membalas chat berulang, tetapi fokusnya berubah ke pemilahan prioritas chat dan fallback manual. Saya sadar setelah Fajar di AI003–AI006 menjelaskan bahwa chat pelanggan siap bayar sering tertimbun pertanyaan "stok ready" dan adminnya tidak sempat buka aplikasi lain saat jam ramai.
+> 3. Pesan paling membantu adalah tawaran solusi simpel lewat WhatsApp Business tanpa AI (U004) dan alur fallback 3 langkah (U007) yang langsung disetujui Fajar (AI005, AI007). Sebaliknya, penjelasan saya di U004–U007 masih terlalu panjang untuk Fajar yang waktunya mepet, serta saran langsung catat ke Sheets di tengah jam sibuk ternyata tidak realistis (AI005).
+> 4. Cara saya menawarkan teknologi berubah dari langsung menyodorkan sistem canggih menjadi menggali alur lapangan dulu, memilih alat yang familier, dan menyiapkan rencana cadangan. Kemampuan yang masih perlu saya latih adalah menyampaikan solusi dengan jauh lebih ringkas dan mengawal pelaksanaannya langsung di lapangan.
+> 5. Saya akan menerapkan pendekatan ini saat mendampingi UMKM atau mengatur alur pemesanan kepanitiaan kampus semester depan bersama pengelola atau koordinator operasional. Keberhasilannya akan diukur dari berkurangnya pesanan yang tercecer, minimnya selisih rekap harian, dan membaiknya kecepatan balas chat setelah 3 hari uji coba.
 
 ## Tindak lanjut dan batas bukti
 
@@ -185,11 +197,11 @@ Menyampaikan refleksi akhir (pencapaian tujuan, perkembangan ASK/SWOT akhir, eva
 | Komponen | Bobot | Nilai komponen |
 |---|---:|---|
 | Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen pada skala 0–100 |
-| Sesi 1 | 18% | 100 (Selesai) |
-| Sesi 2a | 18% | 100 (Selesai) |
-| Sesi 2b | 18% | 100 (Selesai) |
-| Sesi 3a | 18% | 100 (Usulan AI) |
-| Sesi 3b | 18% | Belum dilaksanakan |
+| Sesi 1 | 18% | 83,3 (usulan AI; sesi ulang) |
+| Sesi 2a | 18% | 87,50 (penilai; sebelum refleksi susulan) |
+| Sesi 2b | 18% | 79,2 (usulan AI; sesi ulang) |
+| Sesi 3a | 18% | 79,17 (penilai; sebelum refleksi susulan) |
+| Sesi 3b | 18% | 79,2 (usulan AI; sesi ulang) |
 | **Total** | **100%** | **Belum dihitung** |
 
-**Nilai akhir UTS = Belum dihitung** (Menunggu penyelesaian Sesi 3b serta moderasi dosen).
+**Nilai akhir UTS = Belum dihitung** (Menunggu nilai makalah dan penilaian ulang).

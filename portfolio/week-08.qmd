@@ -2,14 +2,14 @@
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
 status: "Selesai"
-self_score: "100"
+self_score: "87.5"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
 categories: [Assessment, UTS]
 ---
 
 ::: {.callout-tip title="Status Pengisian"}
-Seluruh rangkaian simulasi untuk lima laporan kasus (Sesi 1, 2a, 2b, 3a, 3b) beserta Makalah Pra-UTS telah selesai dilaksanakan. Halaman ini berfungsi sebagai rekapitulasi indeks dan rekap nilai komponen UTS.
+Makalah pra-UTS dan lima laporan kasus tersedia. Sesi 1, 2b, dan 3b diulang pada 16 Desember 2026 karena laporan lamanya terpotong. Laporan 2a dan 3a dilengkapi refleksi susulan pada tanggal yang sama. Penerimaan sesi ulang dan refleksi susulan menunggu keputusan dosen.
 :::
 
 ## Identitas dan status paket
@@ -19,21 +19,21 @@ Seluruh rangkaian simulasi untuk lima laporan kasus (Sesi 1, 2a, 2b, 3a, 3b) bes
 | Nama | Davindra Rasya Nugroho |
 | NIM | 18225075 |
 | Kelas | K1 |
-| Periode/tanggal pelaksanaan | 14 – 15 Oktober 2026 |
+| Periode/tanggal pelaksanaan | 14 Oktober 2026 (2a, 3a); sesi ulang 16 Desember 2026 (1, 2b, 3b) |
 | Versi bank/paket aktif | Bank 2.0; paket individual 2.0 |
 | Modalitas | Teks |
-| Status pengumpulan | Siap diunggah (Seluruh berkas QMD lengkap) |
+| Status pengumpulan | Tersedia di repositori; pengunggahan ke portal dilakukan mahasiswa |
 
 ## Makalah dan lima laporan
 
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
 | Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Selesai | Lengkap |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; Tokoh Pembanding K1 | Selesai | Lengkap (Transkrip U001–U008) |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Target 1 Kasus 2 (Budi/Aris) | Selesai | Lengkap (Transkrip U001–U008) |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Dimas (K2-04) | Selesai | Lengkap (Transkrip U001–U008) |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Fajar (K3-06) | Selesai | Lengkap (Transkrip U001–U008) |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Ali (K3-01) | Selesai | Lengkap (Transkrip U001–U008) |
+| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; pembanding Fajar (K1-06) | Selesai (sesi ulang) | Transkrip lengkap U001–U014 |
+| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Budi (K2-02) | Selesai, dengan refleksi susulan | Transkrip U001–U010; U002, U007, dan U010 hanya ringkasan |
+| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Dimas (K2-04) | Selesai (sesi ulang) | Transkrip lengkap U001–U017 |
+| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Fajar (K3-06) | Selesai, dengan refleksi susulan | Transkrip U001–U008; U002, U006, dan U008 hanya ringkasan |
+| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Ali (K3-01) | Selesai (sesi ulang) | Transkrip lengkap U001–U017; U013–U016 dibantu AI lain |
 
 {{< include "../includes/uts-penilaian.md" >}}
 
@@ -41,11 +41,11 @@ Seluruh rangkaian simulasi untuk lima laporan kasus (Sesi 1, 2a, 2b, 3a, 3b) bes
 
 | Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
 |---|---:|---|---|---|---|
-| Makalah | 10% | 100 | — | — | Menunggu Penilaian Dosen |
-| Sesi 1 | 18% | 100 | 100 | — | Lengkap (6 DimensiBT: 4) |
-| Sesi 2a | 18% | 100 | 100 | — | Lengkap (6 DimensiBT: 4) |
-| Sesi 2b | 18% | 100 | 100 | — | Lengkap (6 DimensiBT: 4) |
-| Sesi 3a | 18% | 100 | 100 | — | Lengkap (6 DimensiBT: 4) |
-| Sesi 3b | 18% | 100 | 100 | — | Lengkap (6 DimensiBT: 4) |
+| Makalah | 10% | 87,5 | — | — | Menunggu Penilaian Dosen |
+| Sesi 1 | 18% | 87,5 | 83,3 | — | Sesi ulang; menunggu penilaian ulang |
+| Sesi 2a | 18% | 87,5 | 100 | — | Penilai: 87,50 sebelum refleksi susulan |
+| Sesi 2b | 18% | 87,5 | 79,2 | — | Sesi ulang; menunggu penilaian ulang |
+| Sesi 3a | 18% | 87,5 | 100 | — | Penilai: 79,17 sebelum refleksi susulan |
+| Sesi 3b | 18% | 87,5 | 79,2 | — | Sesi ulang; menunggu penilaian ulang |
 
-**Nilai akhir UTS resmi:** Belum dihitung. (*Rata-rata Usulan AI untuk 5 Sesi Simulasi = 100; Nilai Akhir UTS menunggu pengisian nilai makalah dan moderasi resmi dari Dosen*).
+**Nilai akhir UTS resmi:** Belum dihitung. (*Menunggu nilai makalah, penilaian ulang, dan moderasi resmi dosen. Usulan AI bukan nilai resmi.*).
