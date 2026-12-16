@@ -2,7 +2,7 @@
 title: "Character Map"
 week: 1
 status: "Selesai"
-self_score: "14/20"
+self_score: "16/20"
 assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -28,6 +28,16 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 | Work — HR staff | Anggota dan koordinator divisi dalam IMPACT 6.0 | Memantau progres pekerjaan dan membantu mengidentifikasi hambatan sebelum melewati deadline | Check-in, follow-up, asking for obstacles; “Apa yang masih menjadi kendala untuk menyelesaikan bagian ini?” | Follow-up dapat terasa seperti menekan anggota; pahami hambatan sebelum meminta penyelesaian |
 | Community — mentor | Maba dalam kelompok mentoring KAT ITB; hubungan sebagai mentor dan mentee | Membantu maba beradaptasi, merasa nyaman, dan mengikuti proses OSKM dengan baik | Observation, active listening, discussion, explanation; menyesuaikan komunikasi dengan kondisi maba | Terlalu fokus pada kegiatan dan kurang memperhatikan kebutuhan peserta; lebih aktif mengecek kondisi dan memberi ruang untuk menyampaikan kebutuhan |
 
+## Person, personality, dan character
+
+| Konsep | Penerapan pada diri saya | Batas |
+|---|---|---|
+| **Person** | Saya adalah teman Damar, sesama anggota Rohis, dan orang yang juga memiliki peran lain di keluarga serta organisasi | Satu episode tidak menggambarkan diri saya secara utuh |
+| **Personality** | Saya cenderung suka membantu | Kecenderungan ini dapat membuat saya terlalu cepat memberi solusi |
+| **Character** | Saya memilih menjadi problem-solver ketika melihat Damar kewalahan | Character ini tidak selalu tepat; kadang teman hanya ingin didengar |
+
+Personality saya mendorong keinginan untuk membantu, sedangkan character menentukan cara saya membantu dalam situasi tertentu. Dengan personality yang sama, saya dapat memilih menjadi pendengar, problem-solver, atau HR staff sesuai kebutuhan dan tanggung jawab.
+
 ## Episode yang dianalisis
 
 **Konteks:** Damar sedang menjadi penanggung jawab Ramadhan Cup, sebuah program kerja yang mengadakan beberapa lomba selama bulan Ramadhan. Saya sering mengerjakan tugas di kamar Damar sehingga cukup sering melihat kondisinya. Saat itu saya melihat Damar beberapa hari berturut-turut terlihat lelah dan kurang bersemangat ketika mengerjakan pekerjaannya. Saya mengetahui bahwa Ramadhan Cup memiliki workload yang cukup besar dan Damar juga sedang memiliki kesibukan lain.
@@ -36,44 +46,84 @@ Membedakan person, personality, dan character serta memilih objective, repertoir
 
 **Repertoire:** Observasi kondisi orang lain, initiating conversation, mendengarkan situasi, task delegation, mencocokkan tugas dengan kemampuan anggota, serta membantu membuat timeline dan pembagian tanggung jawab.
 
+Percakapan berikut ditulis berdasarkan ingatan saya, bukan rekaman.
+
 > **Saya:** “Mar, lagi ngapain? Kok kayaknya dari kemarin capek banget?”
 > **Damar:** “Ini lagi ngurusin Ramadhan Cup.”
 > **Saya:** “Yang bagian divisi ini masih lu kerjain sendiri?”
 > **Damar:** “Iya, masih banyak yang harus diurus.”
 > **Saya:** “Coba dibagi aja tugasnya. Lu kerjain yang berhubungan sama pihak eksternal, terus tugas yang ini kasih ke A dan yang itu ke B. Lu tinggal kasih timeline sama ngawasin progress mereka.”
 
-Saya merespons berdasarkan observasi terhadap kondisi Damar serta pengetahuan saya mengenai kemampuan dan kesibukan anggota divisinya. Saya tidak hanya melihat masalah dari workload Damar, tetapi juga mempertimbangkan tugas mana yang dapat dialihkan kepada anggota lain. Response tersebut mengubah pendekatan Damar dari mengerjakan banyak hal sendiri menjadi membagi tanggung jawab dan memantau progress anggota.
+> **Damar:** “Emang bakal pada mau ya? Gua ga yakin.”
 
-**Agreement:** Damar membagi beberapa tugas kepada anggota divisinya dan mempertahankan tanggung jawab untuk mengurus bagian yang berhubungan dengan pihak eksternal serta memantau timeline pekerjaan. Setelah pembagian tersebut, beban kerja Damar menjadi lebih ringan dan Ramadhan Cup tetap dapat berjalan.
+Setelah itu, saya meyakinkan Damar lagi dan ia setuju untuk mencoba membagi tugas. Kalimat persis yang saya gunakan sudah tidak saya ingat.
+
+### Membaca respons Damar
+
+Damar mengerjakan banyak hal sendiri karena sebagian anggota tidak mendengarkannya dan tidak berinisiatif bertanya apa yang perlu dikerjakan. Pertanyaannya menunjukkan bahwa masalahnya bukan hanya jumlah tugas. Ia juga ragu apakah anggota akan mengikuti pembagian darinya.
+
+Saya menanggapi keraguan itu dengan meyakinkannya lagi. Respons tersebut membantunya mengambil langkah, tetapi saya belum menanyakan siapa yang sulit diajak bekerja sama atau apa yang akan dilakukan jika mereka menolak.
+
+### Perubahan state
+
+| Tahap | State Damar | Evidence |
+|---|---|---|
+| Sebelum percakapan | Lelah dan menangani banyak tugas sendiri | Pengamatan saya dan jawabannya bahwa masih banyak yang harus diurus |
+| Setelah saran | Ragu | “Emang bakal pada mau ya? Gua ga yakin.” |
+| Setelah diyakinkan | Bersedia mencoba | Ia menyetujui pembagian tugas |
+| Setelah tugas dibagi | Beban terasa lebih ringan | Damar menyampaikannya langsung kepada saya |
+
+### Objective yang bersaing dan power
+
+| Pihak | Objective | Authority dan batas |
+|---|---|---|
+| Damar | Program berjalan dan beban kerja berkurang | Sebagai penanggung jawab, ia berwenang membagi tugas, tetapi pengaruhnya terbatas ketika anggota tidak mendengarkan |
+| Saya | Membantu teman tanpa mengambil alih pekerjaannya | Saya hanya teman sesama Rohis dan tidak berwenang memerintah anggota divisinya |
+| Anggota divisi | Belum saya ketahui karena tidak bertanya langsung kepada mereka | Dapat menerima, menolak, atau tidak menjalankan tugas |
+
+Ada trade-off antara mempercepat pembagian tugas dan memastikan anggota benar-benar bersedia. Jika saya langsung menghubungi anggota, pekerjaan mungkin bergerak lebih cepat, tetapi posisi Damar sebagai penanggung jawab dapat melemah. Karena itu, keputusan dan pembagian tugas tetap berada pada Damar.
+
+### Agreement dan batas evidence
+
+Damar setuju membagi beberapa tugas kepada anggota, tetap mengurus pihak eksternal, dan memantau timeline. Setelah itu, ia menyampaikan bahwa bebannya menjadi lebih ringan, dan Ramadhan Cup tetap berjalan.
+
+Kesepakatan saat itu masih umum. Saya tidak memiliki catatan tentang tugas setiap anggota, deadline, atau waktu pengecekan. Saya juga tidak mengetahui apakah semua anggota menjalankan tugasnya dengan baik.
+
+### Replay agreement
+
+Percakapan berikut adalah latihan untuk memperjelas kesepakatan, bukan bagian dari percakapan asli. Detail tugas dan waktunya adalah contoh.
+
+> **Saya:** “Siapa yang paling lu ragukan bakal mau? Lu udah pernah tanya kendalanya?”
+>
+> **Saya:** “Coba lu tanya dulu mereka sanggup pegang apa. Misalnya A pegang perlengkapan dan B pegang pendaftaran, dua-duanya selesai Jumat. Lu setuju?”
+>
+> **Saya:** “Kalau sampai Rabu belum ada progres, lu tanya kendalanya dan bagi ulang kalau perlu. Gua bisa bantu bikin timeline, tapi yang ngomong ke anggota tetap lu, ya.”
+
+Versi ini memuat owner, deadline, waktu review, dan rencana jika anggota tidak bergerak. Saya juga mulai dengan menanyakan keraguan Damar sebelum memberi solusi.
 
 ## Perubahan language
 
 Sebagai **sahabat**, saya lebih banyak menggunakan observasi dan pendekatan personal, seperti “Mar, lagi ngapain? Kok kayaknya dari kemarin capek banget?” karena tujuan saya adalah memahami kondisi Damar dan membantu mengurangi bebannya. 
-Sebagai **HR staff**, saya menggunakan bahasa yang lebih terstruktur dan berorientasi pada pekerjaan, seperti “Apa yang masih menjadi kendala untuk menyelesaikan bagian ini?” karena responsibility saya adalah memastikan progress dan deadline tetap berjalan. Core care tetap sama, yaitu memperhatikan kondisi orang lain, tetapi objective, responsibility, dan cara berkomunikasi berbeda sesuai dengan character.
+Sebagai **HR staff**, saya menggunakan bahasa yang lebih terstruktur dan berorientasi pada pekerjaan, seperti “Apa yang masih menjadi kendala untuk menyelesaikan bagian ini?” karena responsibility saya adalah memastikan progress dan deadline tetap berjalan. Sebagai sahabat, saya hanya dapat menyarankan. Sebagai HR staff, saya memiliki tanggung jawab untuk memantau progres, tetapi nada menekan tetap dapat membuat anggota menyembunyikan hambatan. Core care tetap sama, yaitu memperhatikan kondisi orang lain, tetapi objective, responsibility, dan cara berkomunikasi berbeda sesuai dengan character.
 
 ## Evidence, AI, dan feedback
 
 - Evidence: observasi saya terhadap kondisi Damar saat mengerjakan Ramadhan Cup dan percakapan langsung dengan Damar mengenai pekerjaannya.
 - Fakta yang saya amati adalah Damar terlihat lelah dan masih mengerjakan beberapa tugas Ramadhan Cup. Saya kemudian mengetahui bahwa masih banyak pekerjaan yang ia tangani sendiri.
 - Saya menggunakan pengetahuan saya mengenai kemampuan anggota divisinya, kesibukan Damar, dan workload Ramadhan Cup untuk memberikan saran pembagian tugas.
-- AI tidak digunakan dalam analisis maupun percakapan ini.
-- Feedback: setelah tugas dibagi kepada anggota lain, beban kerja Damar menjadi lebih ringan dan program kerja tetap dapat berjalan.
-- Next practice: tetap menggunakan observasi dan pemahaman terhadap situasi sebagai dasar sebelum memberikan bantuan atau solusi.
 
 ## Self-assessment
 
 | Dimensi | Skor | Alasan |
 |---|---:|---|
-| Person & Character | 3 | Person, relationship sebagai sahabat, konteks Ramadhan Cup, dan character sebagai problem-solver dapat dipetakan |
-| Objective & State | 3 | Kondisi awal Damar terlihat lelah dan menangani banyak tugas sendiri, sedangkan tujuan saya adalah membantu membagi workload tanpa mengambil alih tanggung jawabnya |
-| Repertoire, Language & AI | 3 | Menggunakan observasi, initiating conversation, listening, dan task delegation; bahasa yang digunakan menyesuaikan hubungan sebagai sahabat; AI tidak digunakan dalam episode |
-| Response & Adaptation | 3 | Saya menyesuaikan tindakan berdasarkan kondisi Damar serta pengetahuan mengenai kemampuan dan kesibukan anggota divisinya |
-| Agreement, Action & Relationship | 2 | Pembagian tugas dan tanggung jawab menjadi lebih jelas dan hubungan tetap baik, tetapi agreement dan deadline tidak dibuat secara eksplisit dalam percakapan |
+| Person & Character | 4 | Person, personality, dan character dibedakan, serta batas peran saya sebagai teman dan authority Damar dijelaskan |
+| Objective & State | 3 | State Damar ditelusuri dari lelah, ragu, bersedia mencoba, sampai merasa lebih ringan |
+| Repertoire, Language & AI | 3 | Observasi, pertanyaan, saran, dan dorongan digunakan; language dibandingkan antara sahabat dan HR staff |
+| Response & Adaptation | 3 | Keraguan Damar ditanggapi, lalu kekurangan respons saya diperbaiki dalam replay |
+| Agreement, Action & Relationship | 3 | Pembagian tugas disetujui dan dijalankan, sedangkan owner serta deadline yang tidak tercatat dinyatakan terbuka |
 
-**Total: 14/20 — Kompeten.** Belum level 4 karena agreement dan perubahan state belum didokumentasikan secara eksplisit, serta perubahan power dan objective yang saling bersaing belum dianalisis secara mendalam.
+**Total: 16/20 — Kompeten.**
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 1](../examples/week-01.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
-
-{{< include ../includes/evidence-template.md >}}

@@ -73,5 +73,3 @@ Next practice: Untuk kompetisi berikutnya, akan dibuat *checkpoint* internal (H-
 | Agreement, Action & Relationship | 3 | Keputusan mandiri menghasilkan kesepakatan tim siang hari dan submit tepat waktu |
 
 **Total: 15/20 — Kompeten.**
-
-```

@@ -2,7 +2,7 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Selesai"
-self_score: "15/20"
+self_score: "16/20"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
@@ -34,7 +34,20 @@ Pertanyaan utama yang disiapkan:
 4. Bagaimana cara terbaik membangun hubungan dan komunikasi yang efektif antara kating dan adik tingkat?
 5. Constraint atau batasan apa yang tetap harus dijaga dalam interaksi antara kating dan maba?
 
-## Potongan transcript
+### Konteks, role, dan authority
+
+Wawancara berlangsung melalui Google Meet pada 6 Agustus 2026 malam, bersama beberapa peserta dan kating. Analisis ini berfokus pada percakapan saya dengan Kating A.
+
+| Person | Role dan kebutuhan | Authority dan batas |
+|---|---|---|
+| Saya | Mahasiswa baru jurusan sekaligus pewawancara; perlu memahami harapan kating dan menyelesaikan tugas OSJ | Dapat bertanya dan merangkum, tetapi tidak dapat menjanjikan perubahan kegiatan OSJ |
+| Kating A | Narasumber dan senior; membagikan pengalaman serta batas interaksi | Dapat menyetujui rangkuman atas pandangannya sendiri, tetapi tidak otomatis mewakili semua kating atau panitia OSJ |
+
+Ada perbedaan power karena Kating A lebih senior dan wawancara ini bagian dari OSJ. Jawaban yang santai membantu percakapan, tetapi belum membuktikan bahwa semua mahasiswa baru akan merasa sama nyamannya.
+
+## Rekonstruksi percakapan
+
+Wawancara tidak direkam. Potongan berikut ditulis berdasarkan ingatan dan catatan saya, sehingga susunan katanya mungkin tidak persis sama.
 
 > **Saya:** "Jujur Kak, awal mau wawancara kami sempat ragu dan takut katingnya bakal galak atau senioritas."  
 > **Kating A:** "Santai aja, bro. Kita di kampus itu sama-sama belajar. OSJ itu dibuat bukan buat nakut-nakutin, tapi biar kalian kenal kultur jurusan dan nggak kaget pas masuk labtek."  
@@ -43,31 +56,90 @@ Pertanyaan utama yang disiapkan:
 > **Saya:** "Apa yang perlu tetap kita jaga pas interaksi santai kayak gini?"  
 > **Kating A:** "Tetap saling respek aja, tahu batasan waktu kalau mau nanya tugas, dan jangan sungkan buat inisiasi sapa atau ajak ngobrol duluan."
 
+### Ketika narasumber menolak menjawab
+
+Dalam wawancara, kami juga menanyakan mengapa Kating A tidak menjadi panitia OSJ, padahal ia memegang jabatan di salah satu badan di bawah himpunan. Ia tidak bersedia menjelaskan dan hanya menyampaikan bahwa ada sesuatu di baliknya.
+
+| Lapisan | Pembacaan |
+|---|---|
+| **Fakta** | Kating A menolak menjelaskan alasannya |
+| **Asumsi di balik pertanyaan** | Orang yang memiliki jabatan di lingkungan himpunan seharusnya juga menjadi panitia OSJ |
+| **Yang tidak diketahui** | Alasannya. Saya tidak menyimpulkan adanya konflik atau masalah dari jawaban tersebut |
+| **Boundary** | Ia terbuka membahas adaptasi mahasiswa baru, tetapi tidak untuk keputusan pribadinya |
+| **Authority** | Ia berhak menentukan informasi pribadi yang ingin dibagikan, meskipun wawancara ini merupakan tugas kami |
+
+Penolakan ini menunjukkan bahwa suasana yang santai tidak berarti semua topik boleh digali. Trade-off-nya, menghormati batas membuat alasan tersebut tetap tidak diketahui, sedangkan mendesaknya dapat merusak rasa percaya. Informasi itu juga tidak diperlukan untuk memahami kesulitan mahasiswa baru, sehingga tidak saya masukkan ke problem statement.
+
+**Respons saya saat itu:** Saya tidak meminta penjelasan secara serius. Karena sudah mengenal sedikit konteks pribadinya, saya menanggapinya dengan bercanda dan melontarkan tebakan ringan tentang alasannya.
+
+**Evaluasi respons:** Saya memilih candaan agar penolakan itu tidak membuat suasana canggung. Cara ini saya anggap sesuai karena obrolan sudah santai dan saya mengetahui sedikit tentang dirinya. Namun, candaan tersebut tetap menyentuh topik yang baru saja ia tolak, dan tebakan saya belum tentu benar. Candaan yang sama dapat terasa melanggar batas jika hubungan belum akrab, ada perbedaan power yang kuat, atau didengar peserta lain.
+
+**Perbaikan:** Saya akan tetap menjaga suasana ringan tanpa menebak alasannya, misalnya, "Siap Kak, aman, kita lanjut ke pertanyaan berikutnya." Saya juga akan menyampaikan sejak awal bahwa narasumber boleh melewati pertanyaan.
+
 ## Pembaruan pembacaan
 
-*Initial assumption* mengenai "kating galak/senioritas" tidak terbukti. Evidence dari wawancara menunjukkan bahwa hambatan komunikasi antara maba dan kating berasal dari *mutual distance* (persepsi takut/canggung dari maba, serta kating yang bingung mencari cara mendekati maba tanpa berkesan menggurui).
+Percakapan dengan Kating A tidak mendukung asumsi awal saya bahwa kating akan galak atau mengutamakan senioritas. Satu wawancara belum cukup untuk menyimpulkan hal yang sama tentang seluruh kating.
+
+| Elemen discovery | Evidence dari percakapan | Interpretasi dan batas |
+|---|---|---|
+| **Problem** | Mahasiswa baru kaget dengan alur tugas kelompok dan kaku bertanya kepada kating | Hambatannya mencakup adaptasi akademik dan rasa sungkan |
+| **Impact** | "Banyak maba pusing di awal" | Ini pengamatan Kating A; jumlah mahasiswa yang mengalaminya tidak diketahui |
+| **Need** | Mahasiswa baru dapat bertanya tanpa merasa canggung | Kebutuhan ini saya simpulkan dari jawabannya dan perlu diperiksa kepada mahasiswa baru |
+| **Constraint** | "Tahu batasan waktu kalau mau nanya tugas" dan tetap saling menghargai | Keterbukaan kating tidak berarti ia selalu tersedia |
+| **Kemungkinan solusi** | Diskusi santai dan inisiatif menyapa lebih dulu | Nongkrong adalah salah satu cara, bukan masalah atau kebutuhan itu sendiri |
 
 **Shared problem statement yang dikonfirmasi Kating A:**
 
 > "Mahasiswa baru dan kating membutuhkan ruang interaksi informal yang santai (seperti nongkrong bareng) untuk mencairkan rasa canggung dan mempermudah transfer pengalaman akademik, karena kesan awal yang kaku membuat maba sungkan meminta bantuan saat mengalami kesulitan belajar."
 
-Kating A menyetujui frasa ini dan menambahkan bahwa inisiatif dari maba untuk menyapa/mengajak diskusi duluan sangat diapresiasi oleh senior.
+Kating A menyetujui frasa ini dan menambahkan bahwa ia mengapresiasi inisiatif maba untuk menyapa atau mengajak diskusi lebih dulu. Persetujuan tersebut berlaku untuk rumusan masalah, bukan janji bahwa kating akan mengadakan kegiatan tertentu.
+
+**Perbaikan setelah refleksi:** Rumusan di atas masih menggabungkan masalah dengan solusi berupa ruang informal. Versi yang lebih hati-hati adalah:
+
+> "Sebagian mahasiswa baru sungkan bertanya kepada kating ketika mengalami kesulitan beradaptasi dengan tugas. Mereka membutuhkan cara bertanya yang nyaman dan tetap menghargai waktu kating."
+
+Versi ini saya susun pada 16 Desember 2026 dan belum dikonfirmasi kepada Kating A.
+
+## Boundary, trade-off, dan agreement
+
+| Pilihan | Kelebihan | Risiko | Kapan digunakan |
+|---|---|---|---|
+| Nongkrong atau diskusi santai | Membantu mencairkan rasa canggung | Membutuhkan waktu bersama dan belum tentu nyaman bagi semua orang | Membangun relationship, tanpa kebutuhan mendesak |
+| Chat dengan pertanyaan yang jelas | Kating dapat menjawab saat tersedia | Penjelasan bisa terbatas dan balasan tidak langsung | Pertanyaan akademik yang spesifik |
+| Membuat janji diskusi singkat | Waktu kedua pihak lebih jelas | Terasa lebih formal dan jadwal perlu disepakati | Masalah membutuhkan penjelasan lebih panjang |
+
+Dari jawaban Kating A, saya memilih prinsip **mulai menyapa, tanyakan ketersediaan, lalu hormati jawabannya**. Trade-off-nya, saya mungkin tidak langsung mendapat jawaban, tetapi hubungan tidak dibangun dengan mengabaikan waktu kating.
+
+Agreement yang tercapai adalah persetujuan atas problem statement serta batas interaksi berupa saling menghargai dan memperhatikan waktu. Jadwal pertemuan lanjutan dan owner suatu kegiatan tidak disepakati.
 
 ## Evidence, feedback, dan next step
 
-**Artefak Konfirmasi Shared Problem Statement & Dokumentasi:**
+**Dokumentasi sesi wawancara:**
 
-![Bukti Konfirmasi Problem Statement & Sesi Discovery](./wwc-kating.jpg)
+![Sesi wawancara OSJ melalui Google Meet, 6 Agustus 2026.](./wwc-kating.jpg)
 
-- **Catatan Dokumentasi:** Sesi obrolan dilakukan secara terbuka dan hangat.
-- **Feedback Observer:** Sesi discovery berjalan sangat mencair; saya berhasil mengarahkan obrolan dari suasana kaku menjadi wawancara eksploratif yang hangat.
-- **Next Practice:** Menghilangkan prasangka awal (*prejudice*) terhadap figur senior/atasan dalam sesi discovery berikutnya dan memperbanyak pertanyaan terbuka.
+- **Yang dibuktikan gambar:** Wawancara berlangsung dan saya hadir di dalamnya. Isi percakapan serta persetujuan atas problem statement bersumber dari ingatan dan catatan saya, bukan dari gambar ini.
+- **Refleksi saya:** Percakapan terasa lebih santai setelah saya menyampaikan keraguan secara jujur dan Kating A menanggapinya dengan terbuka. Tidak ada feedback observer yang tercatat secara terpisah.
+- **Next practice:** Saya akan memperbanyak pertanyaan terbuka. Pertanyaan saya tentang "tantangan utama" sudah memuat jawaban yang saya duga, sehingga narasumber dapat terdorong untuk sekadar mengiyakan.
 
-AI digunakan untuk merapikan sintesis transkrip dan membantu mengelompokkan kutipan ke dalam kategori `fakta`, `interpretasi`, dan `solusi`. Nama asli narasumber disamarkan demi privasi.
+**Replay pertanyaan (latihan, bukan percakapan asli):**
+
+> "Menurut Kakak, apa yang paling membuat mahasiswa baru kesulitan? Boleh ceritakan satu contoh?"
+>
+> "Kalau saya ingin bertanya soal tugas, kapan waktu yang cocok? Kalau Kakak sedang tidak bisa, sebaiknya saya bertanya ke mana?"
+
+## Penggunaan AI
+
+AI digunakan untuk merapikan sintesis percakapan dan mengelompokkan kutipan ke dalam fakta, interpretasi, dan solusi. Revisi pada 16 Desember 2026 juga disusun dengan bantuan AI berdasarkan ingatan saya, rekonstruksi percakapan, dan dokumentasi yang sudah ada. Kating A hanya disebut dengan inisial dalam tulisan.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Ekspektasi dan persepsi kating sebagai narasumber dipetakan jernih |
-| Objective & State | 3 | Asumsi "
+| Person & Character | 3 | Role, perbedaan power, dan boundary Kating A dijelaskan, termasuk ketika ia menolak menjawab |
+| Objective & State | 3 | Asumsi "kating galak" diuji, lalu problem, need, constraint, dan solusi dibedakan |
+| Repertoire, Language & AI | 3 | Pertanyaan dan paraphrase digunakan; penggunaan AI dijelaskan |
+| Response & Adaptation | 4 | Fokus berubah dari senioritas ke kesulitan adaptasi; penolakan ditanggapi dengan ringan, lalu risiko candaan itu dievaluasi |
+| Agreement, Action & Relationship | 3 | Problem statement dikonfirmasi, serta trade-off dan batas topik maupun waktu dijelaskan |
+
+**Total: 16/20 — Kompeten.**

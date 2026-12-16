@@ -2,7 +2,7 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
@@ -61,4 +61,4 @@ AI dimanfaatkan untuk memeriksa apakah kelima versi tetap konsisten mempertahank
 | Response & Adaptation | 4 | Artefak screenshot chat bersama Sisi dan Theo menunjukkan loop adaptasi nyata dari pengumuman hingga kesepakatan draf |
 | Agreement, Action & Relationship | 3 | Opsi keputusan tim dan alur finalisasi berkas dinyatakan secara transparan |
 
-**Total: 17/20 — Kompeten.*
+**Total: 17/20 — Lanjut.**
