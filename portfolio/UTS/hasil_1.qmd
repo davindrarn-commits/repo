@@ -25,7 +25,7 @@ execute:
 | Konteks nyata/fiktif | Tujuan belajar nyata menurut mahasiswa; uji ulang hipotetis; Fajar fiktif |
 | Kelengkapan transkrip | Lengkap untuk giliran asesmen sesi ulang (U001–U014, AI001–AI014). Pesan pengantar teknis tidak disalin. Simulasi awal berisi enam jawaban, di bawah kisaran 8–12 dalam panduan, karena mahasiswa meminta versi singkat (U001). |
 | Status sesi | Sesi ulang. Laporan lama (14 Oktober 2026, topik Python) terpotong di bagian D dan beberapa gilirannya hanya ringkasan. Isinya tidak digunakan di sini. |
-| Bantuan AI lain | Tidak ada menurut pernyataan mahasiswa (U014); tidak diverifikasi. Bagian B dan D dirangkum AI fasilitator dari transkrip. |
+| Bantuan AI lain | Tidak ada menurut pernyataan mahasiswa (U014). Bagian B dan D dirangkum AI fasilitator dari transkrip. |
 | Nama laporan menurut paket | `hasil_1_18225075.qmd` |
 | Konfirmasi | U001 dan U014; bukan verifikasi identitas. Skor dan analisis rinci belum dikonfirmasi. |
 

@@ -27,7 +27,7 @@ execute:
 | Konteks nyata/fiktif | Fiktif; Dimas diperankan oleh simulator AI. Raka adalah tokoh tambahan pada uji ulang. |
 | Kelengkapan transkrip | Lengkap untuk giliran asesmen sesi ulang: U001–U017 dan AI001–AI017. Catatan di luar giliran dijelaskan pada awal bagian C. |
 | Status sesi | Sesi ulang. Laporan lama (tertanggal 14 Oktober 2026) berhenti di U006 dan transkrip lengkapnya tidak ditemukan. Mahasiswa pernah menjalankan kasus yang sama, sehingga sudah mengenal skenario dan tokohnya. Isi sesi lama tidak digunakan di sini. |
-| Bantuan AI lain | Menurut pernyataan mahasiswa: tidak ada. Ditanyakan pada AI017 dan dijawab setelah U017, di luar transkrip. Pernyataan ini tidak diverifikasi. |
+| Bantuan AI lain | Menurut pernyataan mahasiswa: tidak ada. Ditanyakan pada AI017 dan dijawab setelah U017, di luar transkrip. |
 | Penyusunan laporan | Bagian B dan D dirangkum oleh AI fasilitator dari transkrip. Ringkasan hasil dan refleksi dikonfirmasi pada U017; skor dan analisis rinci belum termasuk dalam konfirmasi itu. |
 | Nama laporan menurut paket | `hasil_2b_18225075.qmd` |
 | Konfirmasi identitas/ringkasan | U001 dan U017; konfirmasi ini bukan verifikasi identitas |

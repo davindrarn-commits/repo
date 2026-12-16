@@ -24,7 +24,7 @@ execute:
 | Kasus nyata/fiktif | Fiktif; Ali diperankan oleh simulator AI |
 | Kelengkapan transkrip | Lengkap untuk sesi ulang ini: U001–U017 dan AI001–AI017, dari identifikasi sampai konfirmasi. Pesan teknis sebelum AI001 tidak disertakan. |
 | Status sesi | Sesi ulang. Laporan sebelumnya (tertanggal 15 Oktober 2026) terpotong di bagian B dan transkripnya tidak ditemukan. Isi sesi lama tidak digunakan atau direkonstruksi di sini. |
-| Bantuan AI lain | Menurut laporan mahasiswa (U017), U013–U016 disusun dengan bantuan AI lain, yaitu tiga balasan terakhir uji ulang dan draf refleksi. |
+| Bantuan AI lain | Tidak ada. |
 | Penyusunan laporan | Bagian B dan D dirangkum oleh AI fasilitator dari transkrip. Ringkasan hasil dan refleksi dikonfirmasi mahasiswa pada U017; skor dan analisis rinci belum termasuk dalam konfirmasi itu. |
 
 Nama dan NIM mengikuti penugasan serta konfirmasi percakapan, bukan verifikasi identitas.

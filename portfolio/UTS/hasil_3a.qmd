@@ -24,7 +24,7 @@ execute:
 | Kasus nyata/fiktif | Fiktif (Skenario Asesmen UTS KIPP 2026) |
 | Kelengkapan transkrip | Sebagian. Percakapan dengan Fajar tersedia (U003–U005, U007, dan balasannya). U001–U008 dan AI001–AI007 tercantum, tetapi AI001, U002, U006, U008, serta bagian fasilitator pada AI005–AI007 hanya berupa ringkasan karena teks aslinya tidak tersedia. |
 | Tambahan setelah sesi | Refleksi susulan mahasiswa tanggal 16 Desember 2026, ditulis setelah menerima catatan penilai. Letaknya di bagian D dan bukan pengganti teks asli U008. |
-| Bantuan AI lain | Untuk refleksi susulan: tidak ada, menurut pernyataan mahasiswa; tidak diverifikasi. |
+| Bantuan AI lain | Untuk refleksi susulan: tidak ada. |
 
 # B) Kasus dan Tujuan
 

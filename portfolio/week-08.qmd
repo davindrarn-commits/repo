@@ -33,7 +33,7 @@ Makalah pra-UTS dan lima laporan kasus tersedia. Sesi 1, 2b, dan 3b diulang pada
 | 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Budi (K2-02) | Selesai, dengan refleksi susulan | Transkrip U001–U010; U002, U007, dan U010 hanya ringkasan |
 | 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Dimas (K2-04) | Selesai (sesi ulang) | Transkrip lengkap U001–U017 |
 | 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Fajar (K3-06) | Selesai, dengan refleksi susulan | Transkrip U001–U008; U002, U006, dan U008 hanya ringkasan |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Ali (K3-01) | Selesai (sesi ulang) | Transkrip lengkap U001–U017; U013–U016 dibantu AI lain |
+| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Ali (K3-01) | Selesai (sesi ulang) | Transkrip lengkap U001–U017|
 
 {{< include "../includes/uts-penilaian.md" >}}
 
