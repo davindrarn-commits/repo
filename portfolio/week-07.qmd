@@ -24,81 +24,122 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 
 ## Konteks performance
 
-**Tanggal dan setting:** Kegiatan ini merupakan bagian dari tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD). Kelompok saya mengangkat fenomena titip absen di ITB dan mengembangkan prototype website presensi dengan verifikasi dua langkah. Pada akhir proyek, kami mempresentasikan dan mendemonstrasikan prototype tersebut kepada dosen.
+**Setting:** Kegiatan ini merupakan bagian dari tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD). Kelompok saya mengangkat fenomena titip absen di ITB dan mengembangkan prototype website presensi. Interaksi yang dianalisis terjadi saat **asistensi**, sebelum kelompok memakai RFID.
 
-**Persons dan relationship:** Target komunikasi kami adalah dosen mata kuliah PRD. Dosen berperan sebagai penilai yang perlu memahami relevansi masalah, cara kerja solusi, dan kesesuaian prototype dengan masalah yang kami angkat. Saya merupakan anggota kelompok yang bertanggung jawab membuat interface website dan membantu sebagian proses coding.
+**Persons dan relationship:** Target komunikasi kami adalah dosen PRD. Saat asistensi ia membimbing arah solusi, dan pada akhirnya ia juga menilai proyek kami. Saya adalah anggota kelompok yang memegang interface website dan membantu sebagian coding. Anggota B memegang validasi koordinat.
 
-**Objective dan initial state:** Objective kami adalah membuat dosen melihat bahwa titip absen merupakan masalah yang memerlukan solusi dan memahami bagaimana prototype kami dapat mengurangi praktik tersebut. Sebelum menjelaskan solusi, kami membangun Attention melalui hasil survei dan observasi langsung terhadap fenomena titip absen di lingkungan ITB.
+**Objective dan initial state:** Kami ingin dosen memahami bagaimana prototype dapat mengurangi titip absen, lalu mengetahui bagian mana yang belum meyakinkan. Kami membangun Attention melalui hasil survei dan observasi kelompok tentang titip absen.
+
+::: {.callout-note title="Koreksi 16 Desember 2026"}
+Versi sebelumnya menyebut pertanyaan dosen muncul pada presentasi akhir dan langsung dijawab dengan bukti tes. Setelah saya mengingat kembali dan memeriksa chat kelompok, pertanyaan itu muncul saat asistensi. Bukti tes baru ditunjukkan setelah tugas dibagi dan validasi koordinat dikerjakan.
+:::
 
 ## Attention evidence dan solution hypothesis
 
-Kelompok kami memilih masalah titip absen karena kami pernah melihat fenomena tersebut secara langsung. Kami juga melakukan survei untuk mengetahui bahwa masalah ini tidak hanya berasal dari asumsi kelompok. Evidence tersebut digunakan untuk menunjukkan bahwa titip absen merupakan masalah nyata yang perlu diperhatikan.
+Kelompok memilih masalah ini karena pernah melihat titip absen secara langsung. Kami juga melakukan survei agar masalahnya tidak hanya berasal dari asumsi kelompok. Hasil survei belum dilampirkan di halaman ini.
 
-**Solution hypothesis:** Website presensi dengan verifikasi lokasi dan wajah dapat mempersulit mahasiswa melakukan presensi dari luar kampus atau mewakili mahasiswa lain.
+**Solution hypothesis:** Pemeriksaan lokasi dan selfie dapat mempersulit mahasiswa melakukan presensi dari luar kelas atau mewakili orang lain.
 
-| Problem | Mechanism | Expected benefit | Value bagi target |
-|---|---|---|---|
-| Mahasiswa dapat melakukan titip absen | Sistem memeriksa koordinat ponsel dan hanya menerima presensi dari area ITB | Presensi dari luar area kampus dapat ditolak | Data kehadiran menjadi lebih sesuai dengan keberadaan mahasiswa |
-| Identitas pengguna belum tentu sesuai dengan mahasiswa yang tercatat | Mahasiswa mengambil selfie yang menyimpan informasi lokasi dan waktu serta digunakan untuk konfirmasi wajah | Identitas dan kondisi saat presensi dapat diverifikasi | Kemungkinan presensi yang diwakilkan oleh orang lain dapat dikurangi |
+| Problem | Mechanism | Benefit | Value bagi dosen | Batas |
+|---|---|---|---|---|
+| Presensi dilakukan dari tempat lain | Sistem membandingkan koordinat perangkat dengan radius kelas | Presensi di luar radius ditolak | Data kehadiran lebih sesuai dengan lokasi mahasiswa | Lokasi GPS masih bisa dimanipulasi |
+| Presensi diwakilkan orang lain | Mahasiswa mengambil selfie dengan informasi waktu dan lokasi | Ada bukti visual saat presensi | Presensi yang diwakilkan lebih mudah diperiksa | Selfie juga masih bisa dimanipulasi |
 
-Ide solusi tersebut berasal dari diskusi bersama seluruh anggota kelompok. Kontribusi utama saya adalah membuat interface website agar alur verifikasi dapat dipahami pengguna serta membantu sebagian coding website.
+## Pitch dan response dosen
 
-## Pitch dan demonstration
+Kami memulai dari masalah titip absen, lalu menjelaskan alur lokasi dan selfie. Dosen kemudian menanyakan apakah sistem benar-benar bekerja jika seseorang mencoba presensi dari luar ITB. Saya tidak mengingat kalimat persisnya, jadi bagian ini adalah parafrase.
 
-Dalam presentasi, kami menjelaskan bahwa fenomena titip absen sudah menjadi masalah yang cukup mengkhawatirkan dan mulai dianggap sebagai kebiasaan oleh sebagian mahasiswa. Setelah menyampaikan hasil survei dan observasi, kami mendemonstrasikan prototype website sebagai solusi.
+| Lapisan | Isi |
+|---|---|
+| **Yang terjadi** | Dosen menanyakan presensi dari luar ITB saat asistensi |
+| **Tafsiran saya** | Dosen sudah masuk ke **Interest**, karena pertanyaannya tentang cara kerja dan kecocokan solusi. Concern-nya adalah keandalan verifikasi lokasi |
+| **Yang belum pasti** | Kami tidak menanyakan balik alasan di balik pertanyaan itu, sehingga concern tersebut belum dikonfirmasi langsung saat itu |
 
-Kami menunjukkan bahwa proses presensi tidak hanya meminta mahasiswa menekan tombol hadir. Sistem terlebih dahulu memeriksa apakah koordinat ponsel berada di area ITB. Mahasiswa kemudian perlu mengambil selfie untuk menyimpan lokasi dan waktu serta melakukan konfirmasi wajah. Melalui demonstrasi ini, dosen dapat melihat hubungan antara masalah titip absen dan setiap mekanisme yang kami rancang.
+Tafsiran tersebut didukung oleh kejadian berikutnya. Pada asistensi setelahnya, dosen menyampaikan bahwa GPS dan selfie masih dapat dimanipulasi ([Week 9](week-09.qmd)). Ini menunjukkan bahwa keandalan verifikasi memang menjadi perhatiannya. Interest tersebut belum berarti dosen menyetujui solusi kami.
 
-Saya berkontribusi dengan mengembangkan interface yang digunakan dalam demonstrasi dan membantu sebagian implementasi teknisnya. Interface tersebut membantu menyampaikan solusi secara visual, sehingga penjelasan tidak hanya bergantung pada uraian lisan.
+## Agreement dan action
 
-## Response, hidden concern, dan adaptation
+Setelah asistensi, kelompok membagi pekerjaan melalui grup chat.
 
-Dosen terlihat memberikan respons positif terhadap presentasi dan prototype kami. Signal **Interest** muncul ketika dosen bertanya apakah prototype tersebut benar-benar dapat bekerja apabila seseorang mencoba melakukan presensi dari luar ITB. Pertanyaan ini menunjukkan bahwa dosen tidak hanya mengakui masalah, tetapi ingin mengetahui apakah mekanisme pembatasan lokasi benar-benar sesuai dengan situasi nyata.
+| Owner | Action | Dasar |
+|---|---|---|
+| Saya | Interface website | Chat pukul 16.50 |
+| Anggota B | Validasi koordinat, "sesuai asistensi sama bapak tadi" | Chat pukul 16.52 |
+| Anggota B | Menguji presensi dari kos | Foto hasil tes dan keterangan saya |
+| Kelompok | Menunjukkan hasil tes kepada dosen | Keterangan saya |
 
-Respons tersebut memperlihatkan concern utama mengenai **keandalan verifikasi lokasi**. Dosen ingin memastikan bahwa fitur lokasi bukan sekadar konsep pada interface, tetapi dapat membedakan presensi di dalam dan di luar area ITB.
+Anggota C juga ingin memegang interface, tetapi kemudian melihat bahwa bagian itu sudah saya ambil (17.05). Dengan begitu, tidak ada dua orang yang mengerjakan bagian yang sama tanpa koordinasi.
 
-Sebagai respons, kami tidak hanya mengulang penjelasan mengenai fitur. Kami langsung menunjukkan bukti pengujian ketika sistem digunakan untuk mencoba presensi dari kos yang berada di luar ITB. Bukti tersebut menunjukkan bagaimana prototype merespons percobaan presensi dari luar area yang ditentukan. Adaptasi ini membuat komunikasi berubah dari penjelasan konsep menjadi demonstrasi berbasis evidence.
+**Batas authority:** Dosen memberi arahan dan penilaian, sedangkan kelompok menentukan pembagian kerja. Agreement dalam chat adalah kesepakatan antaranggota. Dosen tidak memberi persetujuan untuk memakai sistem ini di kelas sungguhan. Deadline setiap tugas juga tidak terlihat dalam chat.
 
 ## Evidence
 
 ::: {.evidence-block}
-Evidence utama berikut menunjukkan hasil pengujian prototype ketika presensi dicoba dari kos yang berada di luar radius kelas. Sistem mendeteksi bahwa perangkat berjarak 672 meter dan menolak proses presensi. Hasil ini digunakan untuk menjawab pertanyaan dosen mengenai kemampuan verifikasi lokasi.
+**Pembagian tugas setelah asistensi.** Chat ini menunjukkan bahwa arahan asistensi diteruskan menjadi tugas dengan owner yang jelas. Tanggalnya tidak terlihat pada tangkapan layar.
 
-![Hasil pengujian prototype dari kos menunjukkan bahwa pengguna berada di luar radius kelas sehingga presensi ditolak.](evidence-week-07.png){fig-alt="Screenshot prototype yang menampilkan pesan di luar radius kelas dengan jarak 672 meter." width="55%"}
+![Chat kelompok setelah asistensi. Anggota B adalah pengirim pesan pukul 16.52 dan Anggota C pengirim pesan pukul 16.55.](evidence-week-07-chat.jpg){fig-alt="Chat pembagian tugas. Saya mengambil interface website dan Anggota B mengambil validasi koordinat sesuai asistensi dengan dosen." width="55%"}
 
-Evidence pendukung lain yang dapat dilampirkan adalah hasil survei, screenshot interface lainnya, dokumentasi demonstrasi, dan slide presentasi yang menghubungkan masalah dengan solusi.
+**Pengujian dari kos.** Anggota B mencoba presensi dari kosnya. Sistem mendeteksi jarak 672 meter dari kelas dan menampilkan pesan di luar radius.
 
-Kontribusi saya dapat ditunjukkan melalui screenshot halaman interface yang saya buat dan bagian prototype atau dokumentasi kode yang saya bantu kerjakan. Data pribadi, foto wajah, koordinat yang terlalu spesifik, dan identitas responden survei perlu disamarkan sebelum evidence dimasukkan ke portofolio.
+![Hasil pengujian dari luar radius kelas.](evidence-week-07.png){fig-alt="Prototype menampilkan pesan di luar radius kelas dengan jarak 672 meter." width="45%"}
+
+Satu pengujian ini menunjukkan bahwa sistem mengenali lokasi di luar radius pada percobaan tersebut. Pengujian ini belum membuktikan bahwa sistem tahan terhadap lokasi palsu atau selalu akurat di dalam kelas.
 :::
+
+## Adaptation dan loop berikutnya
+
+1. Dosen mempertanyakan presensi dari luar ITB.
+2. Kelompok membagi tugas dan Anggota B mengerjakan validasi koordinat.
+3. Anggota B menguji sistem dari kos, lalu hasilnya kami tunjukkan kepada dosen.
+4. Pada asistensi berikutnya, muncul concern bahwa GPS dan selfie masih bisa dimanipulasi.
+5. Saya mengusulkan RFID dan kelompok membuat prototype-nya ([Week 9](week-09.qmd) dan [Week 10](week-10.qmd)).
+
+Kami menanggapi pertanyaan dosen dengan pekerjaan dan pengujian, bukan hanya mengulang penjelasan. Saya tidak memiliki catatan tanggal maupun reaksi spesifik dosen ketika melihat hasil tes.
+
+**Trade-off:** Validasi koordinat dapat berjalan melalui website tanpa perangkat tambahan, tetapi bergantung pada lokasi yang dikirim ponsel. RFID menambah tahap fisik di kelas, tetapi membutuhkan komponen dan perakitan. Kartu yang terbaca juga belum memastikan siapa yang membawanya.
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Dosen diposisikan sebagai target yang menilai relevansi masalah dan kelayakan solusi. Penjelasan diarahkan pada evidence dan cara kerja prototype. |
-| Objective & state | Objective kami adalah membawa dosen dari pengakuan terhadap masalah menuju Interest pada solusi. Pertanyaan mengenai presensi dari luar ITB menjadi signal bahwa dosen ingin memahami fit solusi. |
-| Repertoire & language | Kami menggunakan survei, observasi, presentasi, interface, dan demonstrasi prototype agar informasi disampaikan secara bertahap dan tidak hanya berupa daftar fitur. |
-| Response & adaptation | Pertanyaan dosen mengungkap concern tentang keandalan verifikasi lokasi. Kami beradaptasi dengan menunjukkan bukti pengujian presensi dari kos. |
-| Agreement/action | Dosen menerima penjelasan lanjutan dan melihat bukti pengujian prototype. Tidak ada persetujuan implementasi nyata karena konteksnya masih berupa tugas dan prototype. |
-| Relationship outcome | Respons dosen tetap positif dan diskusi berfokus pada pengujian kemampuan solusi, bukan hanya tampilan website. |
+| Person & character | Dosen berperan sebagai pembimbing saat asistensi dan penilai proyek. Pertanyaannya menunjukkan bahwa ia memerlukan bukti cara kerja, bukan sekadar tampilan website. |
+| Objective & state | Objective bergeser dari menjelaskan fitur menjadi membuktikan validasi lokasi. Interest dibaca dari pertanyaan dosen, sedangkan persetujuan tidak diasumsikan. |
+| Repertoire & language | Kami memulai dari masalah, menjelaskan mekanisme, lalu menambah bukti pengujian sesuai pertanyaan dosen. |
+| Response & adaptation | Pertanyaan dosen menghasilkan validasi koordinat dan pengujian. Concern berikutnya menghasilkan tambahan RFID. |
+| Agreement/action | Owner interface dan validasi koordinat terlihat dalam chat. Deadline dan reaksi akhir dosen tidak terdokumentasi. |
+| Relationship outcome | Masukan dosen dipakai sebagai dasar kerja, dan asistensi berlanjut ke pembahasan kelemahan berikutnya. |
 
-## Feedback dan tindak lanjut
+## Jika target atau konteksnya berbeda
 
-**Feedback yang diterima:** Dosen menunjukkan ketertarikan dengan menanyakan apakah prototype benar-benar bekerja ketika presensi dilakukan dari luar ITB. Pertanyaan tersebut menjadi feedback bahwa klaim mengenai verifikasi lokasi perlu didukung oleh bukti pengujian.
+Interest tidak selalu muncul dari penjelasan yang sama. Bagi dosen, value utamanya adalah data kehadiran yang dapat dipercaya. Jika targetnya mahasiswa, saya akan memulai dari proses presensi yang adil, data lokasi dan foto yang dikumpulkan, serta apa yang terjadi jika GPS salah membaca posisi. Penjelasan tentang pencegahan kecurangan saja bisa membuat mahasiswa merasa dicurigai. Ini adalah pertimbangan saya dan belum diuji kepada mahasiswa.
 
-**Adaptation/replay:** Kami merespons dengan menunjukkan bukti percobaan presensi dari kos yang berada di luar ITB. Jika mengulang presentasi, saya akan menampilkan hasil pengujian di dalam dan di luar ITB sejak awal agar batas kerja fitur dapat dibandingkan dengan lebih jelas.
+## Feedback dan replay
 
-**Next practice:** Saya akan berlatih menyiapkan satu demonstrasi untuk setiap klaim utama dalam solusi, termasuk kondisi ketika fitur berhasil dan ketika sistem menolak tindakan pengguna.
+**Feedback yang diterima:** Pertanyaan dosen menunjukkan bahwa klaim verifikasi lokasi perlu dibuktikan. Asistensi berikutnya menunjukkan bahwa satu bukti keberhasilan belum menjawab risiko manipulasi.
+
+**Replay (latihan, bukan percakapan asli):**
+
+> "Bagian mana dari verifikasi lokasi yang paling membuat Bapak khawatir, akurasinya atau kemungkinan dimanipulasi?"
+>
+> "Kami bisa menguji satu percobaan di dalam dan satu di luar radius, lalu mencatat batasnya. Apakah bukti itu cukup untuk asistensi berikutnya, atau ada kondisi lain yang perlu kami uji?"
+
+Pertanyaan pertama mengonfirmasi concern sebelum kelompok memilih solusi. Pertanyaan kedua memperjelas bukti yang diminta dan waktu peninjauannya.
+
+**Next practice:** Setelah asistensi, saya akan menulis arahan dosen, owner, deadline, dan bukti yang harus dibawa pada pertemuan berikutnya.
+
+## Penggunaan AI
+
+Dalam proyek, AI membantu coding website dan pengerjaan hardware RFID. AI tidak menggantikan arahan dosen, pembagian tugas, atau pengujian dari kos. Revisi halaman ini pada 16 Desember 2026 disusun dengan bantuan AI berdasarkan ingatan saya, chat kelompok, dan catatan Week 9 serta Week 10.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Presentasi disesuaikan dengan peran dosen sebagai penilai masalah dan solusi |
-| Objective & State | 3 | Pertanyaan dosen digunakan sebagai signal perpindahan dari Attention menuju Interest |
-| Repertoire, Language & AI | 3 | Survei, interface, presentasi, dan demonstrasi digunakan secara berlapis |
-| Response & Adaptation | 4 | Concern mengenai lokasi dijawab dengan bukti pengujian dari luar ITB |
-| Agreement, Action & Relationship | 3 | Dosen melihat bukti kerja prototype, tetapi belum ada implementasi nyata |
+| Person & Character | 3 | Peran dosen sebagai pembimbing dan penilai dihubungkan dengan pertanyaannya |
+| Objective & State | 3 | Interest dibedakan dari persetujuan, dan bagian yang belum pasti dinyatakan |
+| Repertoire, Language & AI | 3 | Penjelasan dan pengujian mengikuti pertanyaan dosen; penggunaan AI dijelaskan |
+| Response & Adaptation | 4 | Pertanyaan dosen menghasilkan validasi dan pengujian, lalu concern berikutnya menghasilkan RFID |
+| Agreement, Action & Relationship | 3 | Owner dan action terlihat dalam chat, dengan batas authority dan deadline dinyatakan |
 
 **Total: 16/20 — Kompeten.**
 

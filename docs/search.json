@@ -6812,7 +6812,7 @@
     "href": "portfolio/week-07.html#konteks-performance",
     "title": "Problem–Solution Interest Pitch",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "text": "Konteks performance\nSetting: Kegiatan ini merupakan bagian dari tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD). Kelompok saya mengangkat fenomena titip absen di ITB dan mengembangkan prototype website presensi. Interaksi yang dianalisis terjadi saat asistensi, sebelum kelompok memakai RFID.\nPersons dan relationship: Target komunikasi kami adalah dosen PRD. Saat asistensi ia membimbing arah solusi, dan pada akhirnya ia juga menilai proyek kami. Saya adalah anggota kelompok yang memegang interface website dan membantu sebagian coding. Anggota B memegang validasi koordinat.\nObjective dan initial state: Kami ingin dosen memahami bagaimana prototype dapat mengurangi titip absen, lalu mengetahui bagian mana yang belum meyakinkan. Kami membangun Attention melalui hasil survei dan observasi kelompok tentang titip absen.\n\n\n\n\n\n\nCatatanKoreksi 16 Desember 2026\n\n\n\nVersi sebelumnya menyebut pertanyaan dosen muncul pada presentasi akhir dan langsung dijawab dengan bukti tes. Setelah saya mengingat kembali dan memeriksa chat kelompok, pertanyaan itu muncul saat asistensi. Bukti tes baru ditunjukkan setelah tugas dibagi dan validasi koordinat dikerjakan.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6823,7 +6823,7 @@
     "href": "portfolio/week-07.html#evidence",
     "title": "Problem–Solution Interest Pitch",
     "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "text": "Evidence\n\nPembagian tugas setelah asistensi. Chat ini menunjukkan bahwa arahan asistensi diteruskan menjadi tugas dengan owner yang jelas. Tanggalnya tidak terlihat pada tangkapan layar.\n\n\n\nChat kelompok setelah asistensi. Anggota B adalah pengirim pesan pukul 16.52 dan Anggota C pengirim pesan pukul 16.55.\n\n\nPengujian dari kos. Anggota B mencoba presensi dari kosnya. Sistem mendeteksi jarak 672 meter dari kelas dan menampilkan pesan di luar radius.\n\n\n\nHasil pengujian dari luar radius kelas.\n\n\nSatu pengujian ini menunjukkan bahwa sistem mengenali lokasi di luar radius pada percobaan tersebut. Pengujian ini belum membuktikan bahwa sistem tahan terhadap lokasi palsu atau selalu akurat di dalam kelas.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6834,7 +6834,7 @@
     "href": "portfolio/week-07.html#analisis-komunikasi",
     "title": "Problem–Solution Interest Pitch",
     "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "text": "Analisis komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nDosen berperan sebagai pembimbing saat asistensi dan penilai proyek. Pertanyaannya menunjukkan bahwa ia memerlukan bukti cara kerja, bukan sekadar tampilan website.\n\n\nObjective & state\nObjective bergeser dari menjelaskan fitur menjadi membuktikan validasi lokasi. Interest dibaca dari pertanyaan dosen, sedangkan persetujuan tidak diasumsikan.\n\n\nRepertoire & language\nKami memulai dari masalah, menjelaskan mekanisme, lalu menambah bukti pengujian sesuai pertanyaan dosen.\n\n\nResponse & adaptation\nPertanyaan dosen menghasilkan validasi koordinat dan pengujian. Concern berikutnya menghasilkan tambahan RFID.\n\n\nAgreement/action\nOwner interface dan validasi koordinat terlihat dalam chat. Deadline dan reaksi akhir dosen tidak terdokumentasi.\n\n\nRelationship outcome\nMasukan dosen dipakai sebagai dasar kerja, dan asistensi berlanjut ke pembahasan kelemahan berikutnya.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6845,7 +6845,7 @@
     "href": "portfolio/week-07.html#penggunaan-ai",
     "title": "Problem–Solution Interest Pitch",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "text": "Penggunaan AI\nDalam proyek, AI membantu coding website dan pengerjaan hardware RFID. AI tidak menggantikan arahan dosen, pembagian tugas, atau pengujian dari kos. Revisi halaman ini pada 16 Desember 2026 disusun dengan bantuan AI berdasarkan ingatan saya, chat kelompok, dan catatan Week 9 serta Week 10.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -6867,7 +6867,7 @@
     "href": "portfolio/week-07.html#self-assessment",
     "title": "Problem–Solution Interest Pitch",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n3\nPeran dosen sebagai pembimbing dan penilai dihubungkan dengan pertanyaannya\n\n\nObjective & State\n3\nInterest dibedakan dari persetujuan, dan bagian yang belum pasti dinyatakan\n\n\nRepertoire, Language & AI\n3\nPenjelasan dan pengujian mengikuti pertanyaan dosen; penggunaan AI dijelaskan\n\n\nResponse & Adaptation\n4\nPertanyaan dosen menghasilkan validasi dan pengujian, lalu concern berikutnya menghasilkan RFID\n\n\nAgreement, Action & Relationship\n3\nOwner dan action terlihat dalam chat, dengan batas authority dan deadline dinyatakan\n\n\n\nTotal: 16/20 — Kompeten.\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -8986,5 +8986,71 @@
     "title": "Laporan UTS KIPP 2026 — Versi 2.0",
     "section": "Evaluasi stimulus–respons dan diagnosis profil",
     "text": "Evaluasi stimulus–respons dan diagnosis profil\n\n\n\n\n\n\n\n\n\n\n\nEpisode/ID\nEstimasi status dan bukti\nStimulus mahasiswa\nRespons target\nPerubahan ASK/SWOT\nAdaptasi\n\n\n\n\nU003 / AI002\nA: Pragmatis & terburu-buru (“Bisa langsung ditunjukkan manfaatnya?”)\nMenawarkan perbaikan 2 masalah utama tanpa penjelasan rumit (U003)\nMenjelaskan kendala utama: pesan tertimbun di HP admin (AI003)\nA: Defensivitas berkurang; K: Menyampaikan kondisi operasional riil.\nMenawarkan solusi WA Business & Google Sheets tanpa AI (U004).\n\n\nU004 / AI004\nK: Bingung cara rekap saat jam sibuk (peak hour)\nMenawarkan alur label WA & rekap Sheets per 30 menit (U004, U005)\nMenyetujui alur 4 langkah & menyepakati tes 3 hari (AI005)\nS: Kesiapan membaik untuk melakukan uji coba terstruktur.\nMengarahkan ke kesepakatan indikator terukur uji coba 3 hari (U005).\n\n\nU007 / AI007\nS: Fallback berantakan saat ada perubahan pesanan mendadak (Uji Ulang)\nMenyusun alur fallback 3 langkah (Label Perubahan → Catat di WA → Rekam saat reda)\nMengapresiasi kepraktisan fallback & mengunci kesiapan tes (AI007)\nS: Hambatan fallback operasional teratasi secara solutif.\nMenegaskan kriteria evaluasi penutupan hari berbasis konfirmasi WA (U008)."
+  },
+  {
+    "objectID": "portfolio/week-07.html#attention-evidence-dan-solution-hypothesis",
+    "href": "portfolio/week-07.html#attention-evidence-dan-solution-hypothesis",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Attention evidence dan solution hypothesis",
+    "text": "Attention evidence dan solution hypothesis\nKelompok memilih masalah ini karena pernah melihat titip absen secara langsung. Kami juga melakukan survei agar masalahnya tidak hanya berasal dari asumsi kelompok. Hasil survei belum dilampirkan di halaman ini.\nSolution hypothesis: Pemeriksaan lokasi dan selfie dapat mempersulit mahasiswa melakukan presensi dari luar kelas atau mewakili orang lain.\n\n\n\n\n\n\n\n\n\n\nProblem\nMechanism\nBenefit\nValue bagi dosen\nBatas\n\n\n\n\nPresensi dilakukan dari tempat lain\nSistem membandingkan koordinat perangkat dengan radius kelas\nPresensi di luar radius ditolak\nData kehadiran lebih sesuai dengan lokasi mahasiswa\nLokasi GPS masih bisa dimanipulasi\n\n\nPresensi diwakilkan orang lain\nMahasiswa mengambil selfie dengan informasi waktu dan lokasi\nAda bukti visual saat presensi\nPresensi yang diwakilkan lebih mudah diperiksa\nSelfie juga masih bisa dimanipulasi",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#pitch-dan-response-dosen",
+    "href": "portfolio/week-07.html#pitch-dan-response-dosen",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Pitch dan response dosen",
+    "text": "Pitch dan response dosen\nKami memulai dari masalah titip absen, lalu menjelaskan alur lokasi dan selfie. Dosen kemudian menanyakan apakah sistem benar-benar bekerja jika seseorang mencoba presensi dari luar ITB. Saya tidak mengingat kalimat persisnya, jadi bagian ini adalah parafrase.\n\n\n\n\n\n\n\nLapisan\nIsi\n\n\n\n\nYang terjadi\nDosen menanyakan presensi dari luar ITB saat asistensi\n\n\nTafsiran saya\nDosen sudah masuk ke Interest, karena pertanyaannya tentang cara kerja dan kecocokan solusi. Concern-nya adalah keandalan verifikasi lokasi\n\n\nYang belum pasti\nKami tidak menanyakan balik alasan di balik pertanyaan itu, sehingga concern tersebut belum dikonfirmasi langsung saat itu\n\n\n\nTafsiran tersebut didukung oleh kejadian berikutnya. Pada asistensi setelahnya, dosen menyampaikan bahwa GPS dan selfie masih dapat dimanipulasi (Week 9). Ini menunjukkan bahwa keandalan verifikasi memang menjadi perhatiannya. Interest tersebut belum berarti dosen menyetujui solusi kami.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#agreement-dan-action",
+    "href": "portfolio/week-07.html#agreement-dan-action",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Agreement dan action",
+    "text": "Agreement dan action\nSetelah asistensi, kelompok membagi pekerjaan melalui grup chat.\n\n\n\n\n\n\n\n\nOwner\nAction\nDasar\n\n\n\n\nSaya\nInterface website\nChat pukul 16.50\n\n\nAnggota B\nValidasi koordinat, “sesuai asistensi sama bapak tadi”\nChat pukul 16.52\n\n\nAnggota B\nMenguji presensi dari kos\nFoto hasil tes dan keterangan saya\n\n\nKelompok\nMenunjukkan hasil tes kepada dosen\nKeterangan saya\n\n\n\nAnggota C juga ingin memegang interface, tetapi kemudian melihat bahwa bagian itu sudah saya ambil (17.05). Dengan begitu, tidak ada dua orang yang mengerjakan bagian yang sama tanpa koordinasi.\nBatas authority: Dosen memberi arahan dan penilaian, sedangkan kelompok menentukan pembagian kerja. Agreement dalam chat adalah kesepakatan antaranggota. Dosen tidak memberi persetujuan untuk memakai sistem ini di kelas sungguhan. Deadline setiap tugas juga tidak terlihat dalam chat.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#adaptation-dan-loop-berikutnya",
+    "href": "portfolio/week-07.html#adaptation-dan-loop-berikutnya",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Adaptation dan loop berikutnya",
+    "text": "Adaptation dan loop berikutnya\n\nDosen mempertanyakan presensi dari luar ITB.\nKelompok membagi tugas dan Anggota B mengerjakan validasi koordinat.\nAnggota B menguji sistem dari kos, lalu hasilnya kami tunjukkan kepada dosen.\nPada asistensi berikutnya, muncul concern bahwa GPS dan selfie masih bisa dimanipulasi.\nSaya mengusulkan RFID dan kelompok membuat prototype-nya (Week 9 dan Week 10).\n\nKami menanggapi pertanyaan dosen dengan pekerjaan dan pengujian, bukan hanya mengulang penjelasan. Saya tidak memiliki catatan tanggal maupun reaksi spesifik dosen ketika melihat hasil tes.\nTrade-off: Validasi koordinat dapat berjalan melalui website tanpa perangkat tambahan, tetapi bergantung pada lokasi yang dikirim ponsel. RFID menambah tahap fisik di kelas, tetapi membutuhkan komponen dan perakitan. Kartu yang terbaca juga belum memastikan siapa yang membawanya.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#jika-target-atau-konteksnya-berbeda",
+    "href": "portfolio/week-07.html#jika-target-atau-konteksnya-berbeda",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Jika target atau konteksnya berbeda",
+    "text": "Jika target atau konteksnya berbeda\nInterest tidak selalu muncul dari penjelasan yang sama. Bagi dosen, value utamanya adalah data kehadiran yang dapat dipercaya. Jika targetnya mahasiswa, saya akan memulai dari proses presensi yang adil, data lokasi dan foto yang dikumpulkan, serta apa yang terjadi jika GPS salah membaca posisi. Penjelasan tentang pencegahan kecurangan saja bisa membuat mahasiswa merasa dicurigai. Ini adalah pertimbangan saya dan belum diuji kepada mahasiswa.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#feedback-dan-replay",
+    "href": "portfolio/week-07.html#feedback-dan-replay",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "Feedback dan replay",
+    "text": "Feedback dan replay\nFeedback yang diterima: Pertanyaan dosen menunjukkan bahwa klaim verifikasi lokasi perlu dibuktikan. Asistensi berikutnya menunjukkan bahwa satu bukti keberhasilan belum menjawab risiko manipulasi.\nReplay (latihan, bukan percakapan asli):\n\n“Bagian mana dari verifikasi lokasi yang paling membuat Bapak khawatir, akurasinya atau kemungkinan dimanipulasi?”\n“Kami bisa menguji satu percobaan di dalam dan satu di luar radius, lalu mencatat batasnya. Apakah bukti itu cukup untuk asistensi berikutnya, atau ada kondisi lain yang perlu kami uji?”\n\nPertanyaan pertama mengonfirmasi concern sebelum kelompok memilih solusi. Pertanyaan kedua memperjelas bukti yang diminta dan waktu peninjauannya.\nNext practice: Setelah asistensi, saya akan menulis arahan dosen, owner, deadline, dan bukti yang harus dibawa pada pertemuan berikutnya.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
   }
 ]
