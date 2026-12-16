@@ -41,6 +41,20 @@ Inti pesan yang terlihat:
 
 > "besok pagi kita bakal ada rapat internal sehabis makan rukan untuk membahas terkait larangan kegiatan makan bersama siswa non-muslim. di rapat nanti kita bakal menentukan sikap kita sebagai rohis gimana."
 
+**Salinan teks bagian berikutnya:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 21.17 | Saya | Lanjutan pengumuman: "maaf sebelumnya mendadak infoin semangat frens" |
+| 21.17 | Saya | "spam montir jika kalian monitor" |
+| 21.20 | Anggota 1 | "montir montir montirrrrrr" |
+| 21.21 | Anggota 2 | "montir" |
+| 21.22 | Anggota 3 | "kalau malu, react utk minotor" |
+| 21.24 | Anggota 4 | "monitor kakk" |
+| 21.27 | Anggota 5 | "mintor" |
+
+"Montir", "mintor", dan "minotor" adalah plesetan dari "monitor", yaitu tanda bahwa pesan sudah dibaca.
+
 Bagian awal pesan dan tanggalnya tidak terlihat pada tangkapan layar. Hasil rapat bersumber dari ingatan saya dan dijelaskan lebih lanjut di [Week 11](week-11.qmd).
 :::
 

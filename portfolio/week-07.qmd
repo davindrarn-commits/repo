@@ -72,6 +72,19 @@ Anggota C juga ingin memegang interface, tetapi kemudian melihat bahwa bagian it
 
 **Batas authority:** Dosen memberi arahan dan penilaian, sedangkan kelompok menentukan pembagian kerja. Agreement dalam chat adalah kesepakatan antaranggota. Dosen tidak memberi persetujuan untuk memakai sistem ini di kelas sungguhan. Deadline setiap tugas juga tidak terlihat dalam chat.
 
+### Kriteria bukti dari dosen
+
+Kelompok tidak meminta dosen menetapkan kriteria bukti secara eksplisit setelah asistensi pertama. Kriteria itu baru menjadi lebih jelas melalui respons dosen pada asistensi berikutnya.
+
+| Tahap | Kriteria yang dipahami kelompok | Tanggapan dosen |
+|---|---|---|
+| Asistensi pertama | Sistem harus bekerja ketika presensi dicoba dari luar ITB | Diajukan sebagai pertanyaan |
+| Setelah validasi dan tes | Presensi di luar radius ditolak | Hasil ditunjukkan, tetapi pernyataan bahwa bukti sudah cukup tidak tercatat |
+| Asistensi berikutnya | GPS dan selfie saja belum cukup; perlu perangkat fisik di kelas | Dosen mengoreksi dan menambah kebutuhan ([Week 9](week-09.qmd)) |
+| Tindak lanjut | Tap RFID menjadi tahap sebelum presensi di website | Prototype dibuat dan didemonstrasikan ([Week 9](week-09.qmd) dan [Week 10](week-10.qmd)) |
+
+Dengan demikian, tindak lanjut tidak hanya berasal dari kesepakatan antaranggota. Dosen ikut membentuk kriteria melalui koreksinya. Kelemahannya, kami menafsirkan sendiri arti "cukup" di antara dua asistensi dan tidak menyepakati waktu peninjauan secara tertulis.
+
 ## Evidence
 
 ::: {.evidence-block}
@@ -79,9 +92,24 @@ Anggota C juga ingin memegang interface, tetapi kemudian melihat bahwa bagian it
 
 ![Chat kelompok setelah asistensi. Anggota B adalah pengirim pesan pukul 16.52 dan Anggota C pengirim pesan pukul 16.55.](evidence-week-07-chat.jpg){fig-alt="Chat pembagian tugas. Saya mengambil interface website dan Anggota B mengambil validasi koordinat sesuai asistensi dengan dosen." width="55%"}
 
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 16.43 | Anggota A | "gais yuk bagi-bagi tugas abis asistensi tadi, siapa yang mau megang validasi koordinat, interface, codingan website sama database?" |
+| 16.50 | Saya | "gua boleh deh megang interface website" |
+| 16.52 | Anggota B | "gua mau validasi koordinat yaa sesuai asistensi sama bapak tadi" |
+| 16.55 | Anggota C | "kemaren kt jadinya tema website nya gmn ya? gua mau megang interface" |
+| 17.00 | Anggota A | "kayak presensi di SIX kita biasaa" |
+| 17.05 | Anggota C | "eh udah rasya ya" |
+
+"Rasya" adalah saya. Nama panggilan Anggota C pada pesan 17.00 tidak disalin. Pesan terakhir pada gambar tentang database tidak disalin karena terpotong.
+
 **Pengujian dari kos.** Anggota B mencoba presensi dari kosnya. Sistem mendeteksi jarak 672 meter dari kelas dan menampilkan pesan di luar radius.
 
 ![Hasil pengujian dari luar radius kelas.](evidence-week-07.png){fig-alt="Prototype menampilkan pesan di luar radius kelas dengan jarak 672 meter." width="45%"}
+
+**Salinan teks pada layar:** "Di luar radius kelas! Jarak Anda: 672 m." Di bawahnya terdapat tombol "Cek Ulang Lokasi".
 
 Satu pengujian ini menunjukkan bahwa sistem mengenali lokasi di luar radius pada percobaan tersebut. Pengujian ini belum membuktikan bahwa sistem tahan terhadap lokasi palsu atau selalu akurat di dalam kelas.
 :::
@@ -125,7 +153,11 @@ Interest tidak selalu muncul dari penjelasan yang sama. Bagi dosen, value utaman
 
 Pertanyaan pertama mengonfirmasi concern sebelum kelompok memilih solusi. Pertanyaan kedua memperjelas bukti yang diminta dan waktu peninjauannya.
 
-**Next practice:** Setelah asistensi, saya akan menulis arahan dosen, owner, deadline, dan bukti yang harus dibawa pada pertemuan berikutnya.
+**Contoh pesan konfirmasi setelah asistensi (latihan, tidak dikirim saat itu):**
+
+> "Selamat siang, Pak. Berdasarkan asistensi tadi, kami akan menguji presensi di dalam dan di luar radius kelas. Apakah bukti itu sudah sesuai, atau ada kondisi lain yang perlu diuji sebelum asistensi berikutnya?"
+
+**Next practice:** Setelah asistensi, saya akan mengirim pesan konfirmasi seperti di atas, lalu menulis owner, deadline, dan bukti yang harus dibawa pada pertemuan berikutnya.
 
 ## Penggunaan AI
 

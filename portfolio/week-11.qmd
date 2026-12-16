@@ -97,6 +97,21 @@ Evidence berikut adalah tangkapan layar dokumentasi pelaksanaan Peringatan Isra 
 
 ![Lanjutan chat tentang pendapat teman saya dan izin penggunaan percakapan.](evidence-week-11-chat-2.jpg){fig-alt="Teman saya mengatakan bahwa Rohkatris memahami sisi Rohis, tetapi ia sendiri ingin ikut makan bersama. Ia juga mengizinkan chat digunakan." width="50%"}
 
+**Salinan teks kedua chat, 16 Desember 2026:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 14.56 | Saya | "koe inget ga waktu aku jd ketuplak isra miraj yg rohkatris gabole ikut acara makan bersama?" |
+| 14.58 | Teman | "hooh inget knp pin?" |
+| 14.58 | Saya | "waktu itu lu dpt penjelasan dari kesiswaan ga? soalnya kesepakatan akhir nya kaya gitu" |
+| 14.58 | Saya | "kalo iya katanya apa?" |
+| 14.59 | Teman | "oiya dapet co, kt bu is gajadi ikut acara bareng soale biar keadaan sekolah aman dulu" |
+| 14.59 | Teman | "bu is jelasinnya cuma ke yang rohkatris sih kebetulan aku kan anggota rohkatris jg" |
+| 14.59 | Teman | "tp kita disuru jelasin pas acara ibadah mingguan jg sih ke anak-anak yg lain" |
+| 15.05 | Saya | "Makasih jet. Menurut lu waktu itu keputusannya gimana, fair nggak? Terus gimana rasanya disuruh jelasin ke anak-anak lain? Oh iya, chat ini gua pakai buat tugas kuliah yang websitenya publik, nama lu kelihatan. Gapapa nggak?" |
+| 15.06 | Teman | "jujur sih kami dari rohkatris pahamin dari sisi rohis ya, cuma ya aku sendiri yo pgn ikut makan2 la wkwkwk" |
+| 15.06 | Teman | "yoo aman ae pin" |
+
 | Yang disampaikan teman saya | Yang belum diketahui |
 |---|---|
 | Ia menerima penjelasan dari Bu Is bahwa kegiatan tidak jadi bersama agar keadaan sekolah aman dulu | Apakah semua penerima memahami alasan itu dengan cara yang sama |
