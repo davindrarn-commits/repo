@@ -2,7 +2,7 @@
 title: "Public Contribution Challenge"
 week: 13
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -91,7 +91,7 @@ Pesan ini cukup singkat bagi panitia yang mengetahui persoalannya. Bagi orang di
 | Siswa Muslim di luar panitia | Mengira sikap Rohis atau daftar peserta sudah final | Menyebarkan informasi yang belum diputuskan |
 | Orang tua | Membacanya sebagai pernyataan resmi Rohis tentang konflik | Memperbesar ketegangan dan memengaruhi reputasi Rohis serta sekolah |
 
-Tabel ini adalah analisis saya, bukan hasil tes kepada pembaca luar. Saya tidak mengetahui adanya pesan yang diteruskan atau salah paham yang benar-benar terjadi saat itu.
+Tabel ini adalah prediksi yang saya buat sebelum tes. Saya tidak mengetahui adanya pesan yang diteruskan atau salah paham yang benar-benar terjadi saat itu.
 
 ### Correction untuk pesan serupa
 
@@ -108,6 +108,36 @@ Tabel ini adalah analisis saya, bukan hasil tes kepada pembaca luar. Saya tidak 
 
 Perbaikan ini mempertahankan core meaning, yaitu rapat untuk menentukan sikap. Trade-off-nya, pesan menjadi lebih panjang dan menyebut pembina secara langsung. Karena itu, versi ini hanya cocok untuk grup internal. Jika ditujukan kepada seluruh siswa, informasi sebaiknya disampaikan setelah ada keputusan dan bersama pihak sekolah.
 
+### Hasil context-collapse test
+
+Pada 17 Desember 2026, saya mengirim pesan asli kepada seorang teman sekelas di kuliah. Ia bukan panitia acara tersebut dan tidak mengetahui konteksnya. Saya bertanya siapa yang membuat larangan, bagaimana sikap Rohis, dan apa kesan pertamanya. Setelah ia menjawab, saya mengirim versi perbaikan.
+
+![Tes pesan asli dan versi perbaikan kepada seorang pembaca.](evidence-week-13-test.jpg){fig-alt="Chat tes. Pembaca menebak sekolah yang melarang dan Rohis menolak, lalu menyatakan konteksnya jelas setelah membaca versi perbaikan." width="75%"}
+
+**Salinan jawaban pembaca:**
+
+| Waktu | Pesan yang dibaca | Jawaban |
+|---|---|---|
+| 20.36 | Pesan asli | "menurut gua mungkin sekolah yg ngelarang(?)" |
+| 20.37 | Pesan asli | "mungkin sih sikap rohis menolak cuma ya jujur gua nebak aja gua gatau konteks nya nih" |
+| 20.39 | Versi perbaikan | "nah kalo gini kan jelass konteksnyee, klo gini gua ga nebak2 lagi" |
+
+| Prediksi saya | Hasil pada pembaca ini |
+|---|---|
+| Rohis dikira membuat larangan | **Terbantah.** Ia menebak sekolah, meskipun masih ragu. |
+| Sikap Rohis dikira sudah final | **Terkonfirmasi sebagian.** Ia menebak Rohis "menolak", padahal pesan menyebut sikap baru akan ditentukan. Ia juga mengakui bahwa itu hanya tebakan. |
+| Sumber larangan dan status sikap perlu disebut | **Didukung.** Setelah keduanya disebut, ia tidak lagi menebak. |
+
+Kata "menolak" dalam jawabannya juga bisa berarti dua hal: menolak larangan atau menolak siswa non-Muslim ikut. Saya tidak menanyakannya lebih lanjut. Ini menunjukkan bahwa kata "sikap" masih terbuka untuk tafsiran yang berlawanan.
+
+**Penyesuaian setelah tes:** Kalimat "Rohis belum menentukan sikap" saya ubah menjadi:
+
+> "Rohis belum menentukan apakah kita setuju atau tidak dengan larangan itu."
+
+Penyesuaian ini memperjelas hal yang akan dibahas, tetapi belum diuji lagi.
+
+**Batas tes:** Tes ini hanya melibatkan satu teman, sehingga tidak mewakili siswa non-Muslim, siswa lain, atau orang tua. Pertanyaan tentang kesan pertama tidak dijawab. Ia menyatakan versi perbaikan jelas, tetapi saya tidak memintanya menjelaskan ulang isi pesan.
+
 ## Analisis komunikasi
 
 | Elemen | Bukti dan analisis |
@@ -115,7 +145,7 @@ Perbaikan ini mempertahankan core meaning, yaitu rapat untuk menentukan sikap. T
 | Person & character | Saya berbicara sebagai ketua pelaksana kepada panitia. Siswa non-Muslim, siswa lain, dan orang tua dibedakan karena konteks serta dampaknya tidak sama. |
 | Objective & state | Panitia sudah mengetahui persoalannya, tetapi sikap bersama belum ada. Pesan mengajak mereka menentukannya dalam rapat. |
 | Repertoire & language | Bahasa santai sesuai dengan grup dan mengundang balasan cepat. Singkatnya pesan menjadi risiko jika dibaca di luar konteks. |
-| Response & adaptation | Saya meminta tanda monitor dan menerima beberapa balasan. Correction pada sumber larangan dan authority baru saya buat saat refleksi. |
+| Response & adaptation | Saya meminta tanda monitor dan menerima beberapa balasan. Saat refleksi, saya memperbaiki pesan, mengujinya kepada pembaca, lalu menyesuaikannya lagi dari jawaban yang muncul. |
 | Agreement/action | Pengumuman berlanjut ke rapat internal, sikap tidak setuju, lalu penyampaian pendapat kepada sekolah. |
 | Relationship outcome | Anggota diberi kesempatan menentukan sikap bersama. Siswa non-Muslim belum dilibatkan dalam pembahasan ini. |
 
@@ -123,8 +153,13 @@ Perbaikan ini mempertahankan core meaning, yaitu rapat untuk menentukan sikap. T
 
 **Feedback yang saya terima:** Balasan anggota menunjukkan bahwa pengumuman diterima dengan cepat. Tidak ada balasan pada tangkapan layar yang membahas isi larangan, sehingga pemahaman anggota baru dapat diperiksa dalam rapat.
 
-**Latihan berikutnya:** Sebelum mengirim pesan sensitif, saya akan memeriksa tiga hal: siapa yang membuat keputusan, apa yang masih dibahas, dan siapa yang dapat salah paham jika pesan diteruskan.
+**Pelajaran dari tes:** Saya terlalu yakin bahwa Rohis akan dikira sebagai pembuat larangan. Masalah yang benar-benar muncul adalah pembaca mengisi sendiri informasi yang tidak ada. Prediksi saya tentang pembaca tetap perlu diuji.
 
+**Latihan berikutnya:** Sebelum mengirim pesan sensitif, saya akan memeriksa tiga hal: siapa yang membuat keputusan, apa yang masih dibahas, dan siapa yang dapat salah paham jika pesan diteruskan. Saya juga akan meminta satu orang di luar grup menjelaskan ulang isi pesan dengan kalimatnya sendiri.
+
+## Penggunaan AI
+
+Pengumuman asli di grup panitia ditulis sebelum revisi ini dan tidak diubah. Saat merevisi portofolio, AI membantu menyusun prediksi salah paham, pertanyaan tes, versi perbaikan pesan, dan analisisnya. Saya sendiri yang mengirim tes kepada pembaca, dan jawabannya berasal dari orang tersebut, bukan dari AI. Hasil tes juga menunjukkan bahwa salah satu prediksi yang disusun dengan bantuan AI tidak terbukti.
 
 ## Self-assessment
 
@@ -132,11 +167,11 @@ Perbaikan ini mempertahankan core meaning, yaitu rapat untuk menentukan sikap. T
 |---|---:|---|
 | Person & Character | 4/4 | Peran dan batas authority dijelaskan, serta pembaca dibedakan berdasarkan konteks dan dampaknya. |
 | Objective & State | 3/4 | Pesan membedakan persoalan yang sudah diketahui dari sikap Rohis yang belum ditentukan. |
-| Repertoire, Language & AI | 3/4 | Artefak asli ditinjau, lalu diperbaiki tanpa mengubah core meaning. |
-| Response & Adaptation | 3/4 | Balasan anggota terdokumentasi dan tidak disamakan dengan persetujuan. Correction baru dibuat saat refleksi. |
+| Repertoire, Language & AI | 3/4 | Artefak asli diperbaiki tanpa mengubah core meaning. Penggunaan AI dijelaskan dan prediksinya diuji kepada pembaca. |
+| Response & Adaptation | 4/4 | Prediksi diuji kepada pembaca. Satu prediksi terbantah, satu terkonfirmasi sebagian, dan pesan disesuaikan dari jawabannya. |
 | Agreement, Action & Relationship | 3/4 | Pengumuman berlanjut ke sikap bersama dan penyampaian pendapat kepada sekolah. |
 
-**Total penilaian diri: 16/20 — Kompeten.**
+**Total penilaian diri: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

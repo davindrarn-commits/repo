@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Usulan RFID setelah asistensi PRD, masukan dari teman sekelompok, dan replay penjelasan rancangan presensi.">
+<meta name="description" content="Perubahan rancangan presensi dari GPS ke RFID berdasarkan respons dosen dan teman, beserta kesepakatan, replay, AI critique, dan refleksi.">
 
 <title>Capstone Performance Portfolio – Portfolio KIPP-2</title>
 <style>
@@ -279,10 +279,24 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-dan-rencana-komunikasi" id="toc-konteks-dan-rencana-komunikasi" class="nav-link" data-scroll-target="#konteks-dan-rencana-komunikasi">Konteks dan rencana komunikasi</a></li>
-  <li><a href="#peta-pihak-yang-terlibat" id="toc-peta-pihak-yang-terlibat" class="nav-link" data-scroll-target="#peta-pihak-yang-terlibat">Peta pihak yang terlibat</a></li>
-  <li><a href="#evidence-percakapan-dan-perubahan-rancangan" id="toc-evidence-percakapan-dan-perubahan-rancangan" class="nav-link" data-scroll-target="#evidence-percakapan-dan-perubahan-rancangan">Evidence percakapan dan perubahan rancangan</a></li>
-  <li><a href="#kesepakatan-tindakan-dan-hubungan-kerja" id="toc-kesepakatan-tindakan-dan-hubungan-kerja" class="nav-link" data-scroll-target="#kesepakatan-tindakan-dan-hubungan-kerja">Kesepakatan, tindakan, dan hubungan kerja</a></li>
+  <li><a href="#peta-person-character-dan-state" id="toc-peta-person-character-dan-state" class="nav-link" data-scroll-target="#peta-person-character-dan-state">Peta person, character, dan state</a>
+  <ul class="collapse">
+  <li><a href="#rencana-komunikasi" id="toc-rencana-komunikasi" class="nav-link" data-scroll-target="#rencana-komunikasi">Rencana komunikasi</a></li>
+  </ul></li>
+  <li><a href="#evidence-percakapan-dan-perubahan-rancangan" id="toc-evidence-percakapan-dan-perubahan-rancangan" class="nav-link" data-scroll-target="#evidence-percakapan-dan-perubahan-rancangan">Evidence percakapan dan perubahan rancangan</a>
+  <ul class="collapse">
+  <li><a href="#rangkaian-respons-dan-perubahan" id="toc-rangkaian-respons-dan-perubahan" class="nav-link" data-scroll-target="#rangkaian-respons-dan-perubahan">Rangkaian respons dan perubahan</a></li>
+  <li><a href="#bukti-hasil-kerja" id="toc-bukti-hasil-kerja" class="nav-link" data-scroll-target="#bukti-hasil-kerja">Bukti hasil kerja</a></li>
+  <li><a href="#perubahan-yang-paling-menentukan" id="toc-perubahan-yang-paling-menentukan" class="nav-link" data-scroll-target="#perubahan-yang-paling-menentukan">Perubahan yang paling menentukan</a></li>
+  </ul></li>
+  <li><a href="#kesepakatan-tindakan-dan-hubungan-kerja" id="toc-kesepakatan-tindakan-dan-hubungan-kerja" class="nav-link" data-scroll-target="#kesepakatan-tindakan-dan-hubungan-kerja">Kesepakatan, tindakan, dan hubungan kerja</a>
+  <ul class="collapse">
+  <li><a href="#keputusan-mengganti-modul" id="toc-keputusan-mengganti-modul" class="nav-link" data-scroll-target="#keputusan-mengganti-modul">Keputusan mengganti modul</a></li>
+  <li><a href="#hasil-dan-hubungan-kerja" id="toc-hasil-dan-hubungan-kerja" class="nav-link" data-scroll-target="#hasil-dan-hubungan-kerja">Hasil dan hubungan kerja</a></li>
+  </ul></li>
   <li><a href="#observer-feedback-dan-replay" id="toc-observer-feedback-dan-replay" class="nav-link" data-scroll-target="#observer-feedback-dan-replay">Observer feedback dan replay</a></li>
+  <li><a href="#ai-critique" id="toc-ai-critique" class="nav-link" data-scroll-target="#ai-critique">AI critique</a></li>
+  <li><a href="#refleksi-dan-tindak-lanjut" id="toc-refleksi-dan-tindak-lanjut" class="nav-link" data-scroll-target="#refleksi-dan-tindak-lanjut">Refleksi dan tindak lanjut</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
@@ -305,7 +319,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Usulan RFID setelah asistensi PRD, masukan dari teman sekelompok, dan replay penjelasan rancangan presensi.
+    Perubahan rancangan presensi dari GPS ke RFID berdasarkan respons dosen dan teman, beserta kesepakatan, replay, AI critique, dan refleksi.
   </div>
 </div>
 
@@ -353,8 +367,48 @@ ul.task-list li input[type="checkbox"] {
 <p>Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), kelompok saya mengembangkan prototipe website presensi untuk mengurangi titip absen. Rancangan awal kami menggunakan lokasi GPS dan <em>selfie</em> untuk memeriksa kehadiran mahasiswa. Saya mengerjakan antarmuka website dan membantu sebagian pemrogramannya.</p>
 <p>Saat asistensi, tujuan kami adalah menjelaskan alur presensi dan menunjukkan bagaimana kedua langkah verifikasi itu bekerja. Dosen memahami alurnya, tetapi menilai bahwa lokasi dan foto masih bisa dimanipulasi. Ia menginginkan perangkat fisik di ruang kelas. Setelah asistensi selesai, saya membawa masukan itu ke diskusi kelompok. Saya mengusulkan RFID agar ada satu tahap presensi yang dilakukan menggunakan perangkat di kelas.</p>
 </section>
-<section id="peta-pihak-yang-terlibat" class="level2">
-<h2 class="anchored" data-anchor-id="peta-pihak-yang-terlibat">Peta pihak yang terlibat</h2>
+<section id="peta-person-character-dan-state" class="level2">
+<h2 class="anchored" data-anchor-id="peta-person-character-dan-state">Peta person, character, dan state</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pihak</th>
+<th>Character dan authority</th>
+<th>State awal</th>
+<th>State setelah respons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Saya</td>
+<td>Pembuat antarmuka website, lalu pengusul RFID dan pengambil komponen di toko. Saya boleh mengusulkan, tetapi tidak memutuskan sendiri untuk kelompok.</td>
+<td>Ikut menjelaskan rancangan GPS dan <em>selfie</em>.</td>
+<td>Mencari cara menghubungkan perangkat di kelas dengan website yang sudah ada.</td>
+</tr>
+<tr class="even">
+<td>Dosen PRD</td>
+<td>Pembimbing saat asistensi sekaligus penilai proyek. Dosen memberi arahan, sedangkan perakitan dikerjakan kelompok.</td>
+<td>Memahami alur website, tetapi mempertanyakan keandalannya (<strong>Interest</strong>).</td>
+<td>Menyebut kondisi yang diinginkan, yaitu ada perangkat fisik di kelas (<strong>Desire</strong>).</td>
+</tr>
+<tr class="odd">
+<td>Teman sekelompok</td>
+<td>Rekan setara yang ikut memutuskan dan mengerjakan rancangan.</td>
+<td>Mengerjakan bagian website masing-masing.</td>
+<td>Menyetujui RFID, dan salah seorang meminta alasannya dijelaskan.</td>
+</tr>
+</tbody>
+</table>
+<p>Peran saya berubah selama proses ini. Di depan dosen, saya menjelaskan hasil kerja kepada orang yang akan menilai. Di depan kelompok, saya mengajak rekan setara mengambil pekerjaan tambahan. Karena itu, alasan yang cukup bagi dosen belum tentu cukup bagi teman yang ikut menanggung pengerjaannya.</p>
+<section id="rencana-komunikasi" class="level3">
+<h3 class="anchored" data-anchor-id="rencana-komunikasi">Rencana komunikasi</h3>
+<p>Saat itu kelompok tidak menulis rencana komunikasi. Tabel ini membandingkan yang terjadi dengan rencana yang saya susun sekarang.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -363,34 +417,40 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>Pihak</th>
-<th>Peran</th>
-<th>Pandangan dan tujuan saat itu</th>
+<th>Langkah</th>
+<th>Yang terjadi</th>
+<th>Rencana jika diulang</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Saya</td>
-<td>Anggota kelompok yang mengerjakan antarmuka website, membantu pemrograman, dan mengusulkan RFID.</td>
-<td>Awalnya saya ikut menjelaskan rancangan berbasis GPS dan <em>selfie</em>. Setelah asistensi, saya ingin mencari cara menghubungkan perangkat di kelas dengan website yang sudah kami buat.</td>
+<td>Membuka</td>
+<td>Kami langsung menjelaskan alur GPS dan <em>selfie</em>.</td>
+<td>Menyebut masalah titip absen dan batas rancangan sejak awal.</td>
 </tr>
 <tr class="even">
-<td>Dosen PRD</td>
-<td>Pembimbing dan penilai yang memberi masukan saat asistensi.</td>
-<td>Dosen sudah memahami cara kerja website. Hal yang masih menjadi perhatian beliau adalah bagaimana proses presensi bisa dikaitkan dengan kehadiran fisik di kelas.</td>
+<td>Memeriksa pemahaman</td>
+<td>Kami menangkap keberatan dosen tanpa menanyakan balik alasannya.</td>
+<td>Mengulang keberatan dosen dengan kalimat sendiri, lalu meminta koreksi.</td>
 </tr>
 <tr class="odd">
-<td>Teman sekelompok</td>
-<td>Ikut mempertimbangkan usulan dan mengerjakan perubahan rancangan.</td>
-<td>Mereka menyetujui ide RFID. Salah seorang teman juga mengingatkan saya agar menjelaskan alasan perangkat itu diperlukan.</td>
+<td>Memberi pilihan</td>
+<td>Saya membawa satu usulan, yaitu RFID.</td>
+<td>Membandingkan RFID dengan sedikitnya satu pilihan lain sebelum kelompok memutuskan.</td>
+</tr>
+<tr class="even">
+<td>Menutup</td>
+<td>Kelompok sepakat mengerjakan RFID.</td>
+<td>Menyebut penanggung jawab, tenggat, bukti yang dibutuhkan, dan waktu peninjauan.</td>
 </tr>
 </tbody>
 </table>
 </section>
+</section>
 <section id="evidence-percakapan-dan-perubahan-rancangan" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-percakapan-dan-perubahan-rancangan">Evidence percakapan dan perubahan rancangan</h2>
 <div class="evidence-block">
-<p>Saya tidak menyertakan rekaman atau transkrip asli. Tabel berikut merangkum dua percakapan berdasarkan ingatan saya dan catatan proyek. Masukan dosen saya terima saat asistensi, sedangkan usulan RFID saya sampaikan kepada kelompok setelah asistensi selesai.</p>
+<p>Asistensi dan diskusi di kelas tidak direkam, sehingga tabel berikut merangkumnya berdasarkan ingatan saya dan catatan proyek. Chat asli tentang penggantian modul disalin pada bagian <a href="#keputusan-mengganti-modul">Keputusan mengganti modul</a>. Masukan dosen saya terima saat asistensi, sedangkan usulan RFID saya sampaikan kepada kelompok setelah asistensi selesai.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -416,6 +476,11 @@ ul.task-list li input[type="checkbox"] {
 <td>Kelompok sepakat menambahkan RFID ke prototipe.</td>
 </tr>
 <tr class="odd">
+<td>Konfirmasi kepada dosen sebelum alat dibuat</td>
+<td>Kami menyampaikan rencana menambahkan RFID. Dosen menyetujui dan menyambut baik ide itu. Ini ringkasan ingatan saya, bukan kutipan.</td>
+<td>Kelompok mulai mengerjakan perangkat.</td>
+</tr>
+<tr class="even">
 <td>Masukan dari teman dalam diskusi</td>
 <td>Salah seorang teman menyarankan agar saya menjelaskan mengapa RFID dibutuhkan. Saya masih mengingat inti sarannya, tetapi tidak mengingat kalimat lengkapnya.</td>
 <td>Saat menyusun <em>replay</em> untuk portofolio ini, saya mendahulukan alasan penambahan RFID sebelum menjelaskan cara kerjanya.</td>
@@ -424,12 +489,237 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <p><a href="../portfolio/week-09.html">Portofolio Week 9</a> memuat catatan asistensi dan foto demonstrasi perangkat RFID bersama website. <a href="../portfolio/week-10.html">Portofolio Week 10</a> memuat proses pengadaan komponen, penggantian modul RFID, dan dokumentasi prototipe akhir. Foto-foto tersebut mendukung keterangan bahwa perubahan rancangan benar-benar dikerjakan. Keterangan tentang saran teman bersumber dari ingatan saya.</p>
 </div>
+<section id="rangkaian-respons-dan-perubahan" class="level3">
+<h3 class="anchored" data-anchor-id="rangkaian-respons-dan-perubahan">Rangkaian respons dan perubahan</h3>
+<p>Capstone ini merangkum proses yang dicatat di Week 7, 9, dan 10.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Respons yang muncul</th>
+<th>Pembacaan kami</th>
+<th>Tindakan</th>
+<th>Yang masih kurang</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dosen menanyakan presensi dari luar ITB.</td>
+<td>Validasi lokasi perlu dibuktikan.</td>
+<td>Tugas dibagi. Dalam chat, Anggota B menulis: “gua mau validasi koordinat yaa sesuai asistensi sama bapak tadi”.</td>
+<td>Alasan di balik pertanyaan dosen belum kami tanyakan.</td>
+</tr>
+<tr class="even">
+<td>Tes dari kos ditolak sistem: “Di luar radius kelas! Jarak Anda: 672 m.”</td>
+<td>Validasi lokasi bekerja pada percobaan itu.</td>
+<td>Hasil tes ditunjukkan kepada dosen.</td>
+<td>Satu tes belum menjawab risiko lokasi palsu.</td>
+</tr>
+<tr class="odd">
+<td>Dosen menilai GPS dan <em>selfie</em> masih bisa dimanipulasi.</td>
+<td>Persoalannya ada pada jenis bukti, sehingga memperbaiki GPS saja tidak cukup.</td>
+<td>Saya mengusulkan RFID. Kelompok menyetujuinya, lalu rencana itu disampaikan kepada dosen dan disetujui sebelum alat dibuat.</td>
+<td>Pilihan selain RFID tidak tercatat.</td>
+</tr>
+<tr class="even">
+<td>Rangkaian berkali-kali gagal saat dirakit bersama setelah kelas.</td>
+<td>Kelompok menduga modul RFID yang rusak, karena modul itu sempat saya jatuhkan.</td>
+<td>Kelompok sepakat mengganti modul. Setelah diganti, rangkaian langsung berfungsi.</td>
+<td>Pembahasannya lisan dan tidak dicatat.</td>
+</tr>
+<tr class="odd">
+<td>Teman meminta alasan RFID dijelaskan.</td>
+<td>Persetujuan belum berarti alasannya sudah jelas.</td>
+<td>Saya mengubah urutan penjelasan dalam <em>replay</em>.</td>
+<td>Hasil <em>replay</em> belum dikonfirmasi kepada teman itu.</td>
+</tr>
+</tbody>
+</table>
+<p>Salinan chat dan hasil tes ada di <a href="../portfolio/week-07.html">Portofolio Week 7</a>.</p>
+</section>
+<section id="bukti-hasil-kerja" class="level3">
+<h3 class="anchored" data-anchor-id="bukti-hasil-kerja">Bukti hasil kerja</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="evidence-week-09.jpg" class="img-fluid figure-img" style="width:50.0%" alt="Lima orang berdiri mengelilingi perangkat RFID, laptop, dan ponsel yang menampilkan website presensi."></p>
+<figcaption>Demonstrasi prototipe RFID bersama website.</figcaption>
+</figure>
+</div>
+<p><strong>Isi foto:</strong> lima orang berdiri melingkar. Satu orang memegang perangkat yang tersambung kabel ke laptop, satu orang memegang kartu, dan satu orang memegang ponsel yang menampilkan halaman website.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="evidence-week-10.jpg" class="img-fluid figure-img" style="width:60.0%" alt="Modul RFID-RC522, layar LCD, breadboard, mikrokontroler, kabel, dan kartu putih."></p>
+<figcaption>Rangkaian prototipe setelah modul RFID diganti.</figcaption>
+</figure>
+</div>
+<p><strong>Isi foto:</strong> modul bertuliskan RFID-RC522, layar LCD, <em>breadboard</em>, mikrokontroler, kabel penghubung, serta kartu putih dalam plastik.</p>
+<p>Kedua foto menunjukkan bahwa perangkatnya dibuat. Foto tidak menunjukkan isi percakapan, tanggapan dosen, atau keandalan alat di kelas sungguhan.</p>
+</section>
+<section id="perubahan-yang-paling-menentukan" class="level3">
+<h3 class="anchored" data-anchor-id="perubahan-yang-paling-menentukan">Perubahan yang paling menentukan</h3>
 <p>Perubahan terpenting terjadi ketika kami menanggapi keberatan dosen. Sebelumnya, mahasiswa bisa memulai presensi langsung dari website. Dalam rancangan yang kami kerjakan setelah diskusi, kartu perlu dibaca oleh perangkat RFID di kelas agar nama mahasiswa muncul sebagai pilihan di website. Setelah itu, mahasiswa dapat melanjutkan verifikasi dengan <em>selfie</em>. Masukan saat asistensi akhirnya mengubah urutan tindakan yang harus dilakukan pengguna.</p>
+</section>
 </section>
 <section id="kesepakatan-tindakan-dan-hubungan-kerja" class="level2">
 <h2 class="anchored" data-anchor-id="kesepakatan-tindakan-dan-hubungan-kerja">Kesepakatan, tindakan, dan hubungan kerja</h2>
-<p>Setelah kelompok menyetujui usulan RFID, saya membeli komponen yang dibutuhkan. Modul RFID pertama tidak bisa digunakan sehingga saya membeli penggantinya. Kelompok kemudian melanjutkan perakitan dan pengujian sampai prototipe dapat didemonstrasikan.</p>
+<p>Setelah kelompok menyetujui usulan RFID, kami menyampaikan rencana itu kepada dosen. Dosen menyetujuinya sebelum alat dibuat. Komponen kemudian dibeli dengan uang Anggota B dan saya yang mengambilnya di toko. Anggota B adalah orang yang sama dengan Anggota B di Week 7.</p>
+<section id="keputusan-mengganti-modul" class="level3">
+<h3 class="anchored" data-anchor-id="keputusan-mengganti-modul">Keputusan mengganti modul</h3>
+<p>Setelah kelas, kami mencoba merakit perangkat bersama, tetapi rangkaiannya berkali-kali gagal. Kami membahas penyebabnya langsung di kelas. Kelompok yakin masalahnya ada pada modul RFID, karena modul itu sempat saya jatuhkan. Saya menanyakan penggantian modul kepada kelompok lebih dulu, dan modul baru diambil setelah kami sepakat.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pertimbangan</th>
+<th>Yang terjadi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Siapa yang memutuskan</td>
+<td>Kelompok, melalui pembahasan di kelas</td>
+</tr>
+<tr class="even">
+<td>Siapa yang membayar</td>
+<td>Anggota B, terlihat dalam chat pukul 10.20</td>
+</tr>
+<tr class="odd">
+<td>Siapa yang menjalankan</td>
+<td>Anggota B menghubungi toko, saya mengambil modul, lalu perakitan dilanjutkan bersama</td>
+</tr>
+<tr class="even">
+<td>Perbedaan pendapat</td>
+<td>Tidak ada keberatan yang saya ingat mengenai dugaan kerusakan modul</td>
+</tr>
+<tr class="odd">
+<td>Cara meninjau hasil</td>
+<td>Modul diganti dan rangkaian dicoba lagi. Rangkaian langsung berfungsi.</td>
+</tr>
+</tbody>
+</table>
+<p>Hasil itu mendukung dugaan bahwa modul lama bermasalah, tetapi kami tidak menguji apakah penyebabnya memang karena terjatuh.</p>
+<p>Dalam keputusan ini, saya memiliki tanggung jawab tetapi tidak memiliki kewenangan penuh. Modul rusak setelah sempat saya jatuhkan, sedangkan biaya penggantinya ditanggung orang lain. Karena itu, persetujuan kelompok perlu ada sebelum saya mengambil modul baru. Pembahasan penyebab kerusakan berlangsung lisan di kelas, sehingga bagian itu berasal dari ingatan saya. Konfirmasi pembeliannya tercatat di grup chat.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="evidence-week-15-chat.jpg" class="img-fluid figure-img" style="width:50.0%" alt="Chat grup PRD. Saya memastikan modul RFID baru jadi dibeli, dan Anggota B menjawab bahwa toko sudah dihubungi dan modul sudah dibayar."></p>
+<figcaption>Chat kelompok untuk mengonfirmasi pembelian dan pengambilan modul RFID baru.</figcaption>
+</figure>
+</div>
+<p><strong>Salinan teks chat di atas:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Waktu</th>
+<th>Pengirim</th>
+<th>Pesan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>09.59</td>
+<td>Saya</td>
+<td>“gais”</td>
+</tr>
+<tr class="even">
+<td>09.59</td>
+<td>Saya</td>
+<td>“ini jadi beli modul rfid yg baru kan?”</td>
+</tr>
+<tr class="odd">
+<td>10.03</td>
+<td>Anggota B</td>
+<td>“jadi sya gua udh chat toko nya”</td>
+</tr>
+<tr class="even">
+<td>10.05</td>
+<td>Saya</td>
+<td>“okee atas nama siapa?”</td>
+</tr>
+<tr class="odd">
+<td>10.06</td>
+<td>Saya</td>
+<td>“uda bayar kan ya?”</td>
+</tr>
+<tr class="even">
+<td>10.20</td>
+<td>Anggota B</td>
+<td>“atas nama gua udh bayar juga”</td>
+</tr>
+<tr class="odd">
+<td>10.20</td>
+<td>Anggota B</td>
+<td>“kabarin ya sya jalan jam brp biar bisa gua chat tokonya”</td>
+</tr>
+<tr class="even">
+<td>10.22</td>
+<td>Saya</td>
+<td>“okk palingan jam 11an si mumpung gua lagi diluar”</td>
+</tr>
+<tr class="odd">
+<td>10.22</td>
+<td>Anggota B</td>
+<td>“okok ntar kabarin lg aja ya sya kalo udah otw”</td>
+</tr>
+</tbody>
+</table>
+<p>“Sya” adalah panggilan saya. Tanggal chat tidak terlihat pada gambar.</p>
+<p>Chat ini menunjukkan empat hal:</p>
+<ol type="1">
+<li>Saya memastikan keputusan kelompok sebelum berangkat, bukan menganggapnya sudah pasti.</li>
+<li>Pembayar dan pengambil modul jelas.</li>
+<li>Waktu pengambilan disebut, yaitu sekitar pukul 11.</li>
+<li>Ada tindak lanjut, karena saya diminta memberi kabar lagi saat berangkat.</li>
+</ol>
+<p>Chat hanya memperlihatkan jawaban Anggota B. Persetujuan anggota lain diberikan secara lisan di kelas.</p>
+</section>
+<section id="hasil-dan-hubungan-kerja" class="level3">
+<h3 class="anchored" data-anchor-id="hasil-dan-hubungan-kerja">Hasil dan hubungan kerja</h3>
 <p>Hal yang saya ingat dari diskusi kelompok itu adalah teman saya bisa menyetujui idenya sekaligus memberi masukan tentang cara saya menjelaskannya. Persetujuan teman-teman membuat kami bisa mulai mengerjakan prototipe. Sementara itu, saran untuk menjelaskan alasan penggunaan RFID memberi saya bahan untuk memperbaiki cara menyampaikan usulan. Hasil yang bisa saya pastikan adalah kelompok menjalankan keputusan tersebut sampai tahap demonstrasi. Saya belum memiliki catatan tanggapan akhir dosen terhadap hasilnya.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Unsur</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kesepakatan</td>
+<td>Menambahkan tap RFID sebelum presensi di website</td>
+</tr>
+<tr class="even">
+<td>Penanggung jawab</td>
+<td>Anggota B membayar komponen. Saya mengambil komponen, mengerjakan antarmuka, dan membantu pemrograman. Simulasi, perakitan, dan pengujian dikerjakan bersama.</td>
+</tr>
+<tr class="odd">
+<td>Batas kewenangan</td>
+<td>Dosen menyetujui arah penambahan RFID. Kelompok berwenang atas rancangan dan pembelian komponen. Pemakaian sistem di kelas sungguhan berada di luar kewenangan kami.</td>
+</tr>
+<tr class="even">
+<td>Peninjauan</td>
+<td>Kelompok mencoba ulang rangkaian setelah modul diganti. Waktu pengambilan modul tercatat dalam chat. Tenggat keseluruhan dan jadwal peninjauan bersama dosen tidak tercatat.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Trade-off:</strong> RFID menambah biaya, waktu perakitan, dan satu langkah bagi mahasiswa. Sebagai gantinya, presensi memiliki tahap yang terjadi di kelas. Kartu tetap bisa dititipkan, sehingga RFID mengurangi satu celah dan menyisakan celah lain. Batas ini perlu disebut saat meminta persetujuan, supaya kelompok memilih dengan informasi yang lengkap. Saya tidak memiliki catatan apakah hal itu sudah dibahas saat diskusi.</p>
+</section>
 </section>
 <section id="observer-feedback-dan-replay" class="level2">
 <h2 class="anchored" data-anchor-id="observer-feedback-dan-replay">Observer feedback dan replay</h2>
@@ -439,6 +729,66 @@ ul.task-list li input[type="checkbox"] {
 <p>Waktu asistensi, dosen menyoroti bahwa lokasi GPS dan <em>selfie</em> masih bisa dimanipulasi. Karena itu, saya mengusulkan satu langkah tambahan di kelas. Mahasiswa perlu tap kartu pada pembaca RFID sebelum namanya muncul di website dan ia bisa lanjut ke tahap <em>selfie</em>. Dari tap itu, yang bisa kita pastikan adalah kartunya terbaca di kelas. Identitas orang yang membawa kartu masih perlu diperiksa.</p>
 </blockquote>
 <p>Dalam <em>replay</em> ini, saya mulai dari persoalan yang disampaikan dosen. Saya juga menjelaskan batas kemampuan alat supaya teman-teman bisa menilai apa yang benar-benar ditambahkan RFID ke sistem presensi.</p>
+<p>Bagian ini adalah latihan tertulis. Masukan yang saya terima bersifat lisan dari teman sekelompok, dan tidak ada pengamat khusus yang mencatat jalannya diskusi.</p>
+</section>
+<section id="ai-critique" class="level2">
+<h2 class="anchored" data-anchor-id="ai-critique">AI critique</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Penggunaan</th>
+<th>Keputusan saya dan batasnya</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Membantu kode website dan pengerjaan perangkat RFID</td>
+<td>Hasilnya tetap harus diuji pada perangkat nyata. Kerusakan modul pertama diselesaikan dengan mengganti komponennya.</td>
+</tr>
+<tr class="even">
+<td>Membuat draf pertanyaan survei</td>
+<td>Saya menulis ulang redaksinya sebelum dipakai (<a href="../portfolio/week-14.html">Week 14</a>).</td>
+</tr>
+<tr class="odd">
+<td>Membantu menyusun halaman ini</td>
+<td>AI tidak hadir saat asistensi. Urutan kejadian perlu dicocokkan dengan ingatan saya, chat, dan foto.</td>
+</tr>
+</tbody>
+</table>
+<p>Risiko terbesar AI dalam portofolio ini adalah membuat cerita terdengar lebih rapi daripada kejadiannya. Pentingnya pemeriksaan ini terlihat di Week 7. Catatan sebelumnya menyebut pertanyaan dosen muncul pada presentasi akhir. Setelah saya memeriksa chat kelompok, pertanyaan itu ternyata muncul saat asistensi, lalu catatannya saya koreksi. Karena itu, ucapan dosen dan teman yang tidak saya ingat persis ditulis di halaman ini sebagai ringkasan, bukan kutipan.</p>
+<p>Keputusan memilih RFID, membagi tugas, dan menerima masukan tetap berada pada kelompok.</p>
+</section>
+<section id="refleksi-dan-tindak-lanjut" class="level2">
+<h2 class="anchored" data-anchor-id="refleksi-dan-tindak-lanjut">Refleksi dan tindak lanjut</h2>
+<p>Pada awalnya kami berusaha menunjukkan bahwa GPS dan <em>selfie</em> bisa bekerja. Hasil tes 672 meter mendukung hal itu, tetapi keberatan dosen tetap ada. Dari situ saya belajar bahwa fitur yang berfungsi belum tentu menjawab hal yang dikhawatirkan orang lain.</p>
+<p>Saya juga belajar bahwa teman yang sudah setuju masih bisa membutuhkan penjelasan. Saran teman menunjukkan bahwa saya terlalu cepat masuk ke cara kerja alat. Bagian yang perlu saya perbaiki adalah bertanya sebelum membawa solusi dan menyebut kelemahan usulan saya sendiri.</p>
+<p>Dari penggantian modul, saya melihat bahwa kesepakatan lisan cukup untuk bergerak cepat, tetapi alasannya sulit ditunjukkan kembali. Chat kami mencatat pembayaran dan pengambilan, tetapi tidak mencatat mengapa modul diganti. Untuk keputusan yang memakai uang teman, saya akan menuliskan ringkasannya di grup: apa yang diganti, alasannya, siapa yang membayar, siapa yang mengambil, dan kapan dicoba lagi.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tindak lanjut</th>
+<th>Ukuran keberhasilan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mengulang keberatan lawan bicara sebelum mengusulkan solusi</td>
+<td>Ia membenarkan atau mengoreksi rangkuman saya</td>
+</tr>
+<tr class="even">
+<td>Menjelaskan alasan, manfaat, dan batas usulan sebelum meminta persetujuan</td>
+<td>Teman bisa menyebut alasan dan satu kelemahan usulan dengan kalimatnya sendiri</td>
+</tr>
+<tr class="odd">
+<td>Menulis penanggung jawab, tenggat, dan waktu peninjauan setelah diskusi</td>
+<td>Semua anggota mengonfirmasi catatan yang sama di grup</td>
+</tr>
+</tbody>
+</table>
 </section>
 <section id="analisis-komunikasi" class="level2">
 <h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
@@ -472,7 +822,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Persetujuan kelompok diikuti pembelian komponen, penggantian modul, perakitan, dan demonstrasi prototipe.</td>
+<td>Persetujuan kelompok dan dosen diikuti pembelian komponen, penggantian modul, perakitan, dan demonstrasi prototipe.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
@@ -519,12 +869,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">3/4</td>
-<td>Kelompok menyepakati usulan dan bekerja sama sampai demonstrasi. Tanggapan akhir dosen belum terdokumentasi.</td>
+<td style="text-align: right;">4/4</td>
+<td>RFID disetujui kelompok dan dosen sebelum dibuat. Penggantian modul dikonfirmasi lewat chat dengan pembayar, pelaksana, dan waktu yang jelas, lalu hasilnya diuji. Trade-off dijelaskan, sedangkan tanggapan dosen saat demonstrasi belum terdokumentasi.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total penilaian diri: 16/20 — Kompeten.</strong></p>
+<p><strong>Total penilaian diri: 17/20 — Lanjut.</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>

@@ -279,7 +279,12 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-dan-tujuan" id="toc-konteks-dan-tujuan" class="nav-link" data-scroll-target="#konteks-dan-tujuan">Konteks dan tujuan</a></li>
-  <li><a href="#penggunaan-ai-dan-revisi-saya" id="toc-penggunaan-ai-dan-revisi-saya" class="nav-link" data-scroll-target="#penggunaan-ai-dan-revisi-saya">Penggunaan AI dan revisi saya</a></li>
+  <li><a href="#penggunaan-ai-dan-revisi-saya" id="toc-penggunaan-ai-dan-revisi-saya" class="nav-link" data-scroll-target="#penggunaan-ai-dan-revisi-saya">Penggunaan AI dan revisi saya</a>
+  <ul class="collapse">
+  <li><a href="#prompt-dan-output-asli" id="toc-prompt-dan-output-asli" class="nav-link" data-scroll-target="#prompt-dan-output-asli">Prompt dan output asli</a></li>
+  <li><a href="#feedback-teman-atas-draf-form" id="toc-feedback-teman-atas-draf-form" class="nav-link" data-scroll-target="#feedback-teman-atas-draf-form">Feedback teman atas draf form</a></li>
+  <li><a href="#perbandingan-output-ai-dan-revisi" id="toc-perbandingan-output-ai-dan-revisi" class="nav-link" data-scroll-target="#perbandingan-output-ai-dan-revisi">Perbandingan output AI dan revisi</a></li>
+  </ul></li>
   <li><a href="#evidence-dan-kontribusi-saya" id="toc-evidence-dan-kontribusi-saya" class="nav-link" data-scroll-target="#evidence-dan-kontribusi-saya">Evidence dan kontribusi saya</a></li>
   <li><a href="#privasi-risiko-dan-batas-penggunaan-ai" id="toc-privasi-risiko-dan-batas-penggunaan-ai" class="nav-link" data-scroll-target="#privasi-risiko-dan-batas-penggunaan-ai">Privasi, risiko, dan batas penggunaan AI</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
@@ -349,12 +354,12 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="konteks-dan-tujuan" class="level2">
 <h2 class="anchored" data-anchor-id="konteks-dan-tujuan">Konteks dan tujuan</h2>
-<p>Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), saya mengusulkan ide website presensi untuk menangani persoalan titip absen di ITB. Waktu itu saya sudah punya gambaran tentang aplikasi yang ingin dibuat. Hal yang masih perlu saya cari tahu adalah apakah mahasiswa lain juga merasa solusi seperti itu dibutuhkan.</p>
+<p>Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), saya mengusulkan ide website presensi untuk menangani persoalan titip absen di ITB. Sejak awal kelompok sudah sepakat membuat website dengan <em>selfie</em> dan GPS. RFID belum terpikirkan saat itu. Melalui survei, kami ingin mengetahui pengalaman dan pandangan mahasiswa ITB tentang titip absen.</p>
 <p>Untuk mengambil data, saya menyusun Google Form yang bisa diisi mahasiswa ITB dari semua angkatan di kampus Ganesha, Jatinangor, dan Cirebon. Saya menentukan tujuan form dan sasaran respondennya. Untuk menyusun draf awal pertanyaan, saya meminta bantuan AI.</p>
 </section>
 <section id="penggunaan-ai-dan-revisi-saya" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai-dan-revisi-saya">Penggunaan AI dan revisi saya</h2>
-<p>Inti permintaan saya kepada AI adalah membuat draf pertanyaan untuk mencari tahu apakah mahasiswa membutuhkan solusi presensi yang saya usulkan. Saya merangkum instruksi itu berdasarkan ingatan saya.</p>
+<p>Saya memakai Gemini untuk membuat draf pertanyaan survei. Prompt, potongan output, dan keputusan saya dicatat di bawah ini.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -369,7 +374,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Sebelum menggunakan AI</td>
-<td>Saya menentukan persoalan yang ingin dibahas dan siapa yang bisa mengisi form. Kebutuhan mahasiswa terhadap aplikasi masih menjadi pertanyaan.</td>
+<td>Saya menentukan persoalan yang ingin dibahas dan siapa yang bisa mengisi form. Bentuk solusi sudah disepakati kelompok.</td>
 </tr>
 <tr class="even">
 <td>Output AI</td>
@@ -377,23 +382,175 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Revisi saya</td>
-<td>Saya membaca kembali pertanyaan dari AI, lalu mengubah redaksinya agar sesuai dengan gaya penulisan saya sebelum memasukkannya ke Google Form.</td>
+<td>Saya membaca kembali pertanyaan dari AI, lalu mengubah redaksi dan menyesuaikannya dengan kebutuhan kelompok sebelum memasukkannya ke Google Form.</td>
+</tr>
+<tr class="even">
+<td>Pemeriksaan kelompok</td>
+<td>Saya mengirim draf Google Form ke grup agar bisa diperiksa teman sekelompok.</td>
 </tr>
 </tbody>
 </table>
 <p>Dalam proses ini, AI berperan sebagai <em>copilot</em>. Saya meminta bantuan untuk menyusun draf awal, lalu saya sendiri yang menentukan kalimat yang akhirnya dibaca mahasiswa. Perubahan yang paling saya ingat ada pada pilihan kata dan cara menyusun pertanyaan.</p>
+<section id="prompt-dan-output-asli" class="level3">
+<h3 class="anchored" data-anchor-id="prompt-dan-output-asli">Prompt dan output asli</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="evidence-week-14-chat.png" class="img-fluid figure-img" style="width:55.0%" alt="Tangkapan layar Gemini yang memuat prompt saya serta draf pertanyaan bagian identitas dan fenomena titip absen."></p>
+<figcaption>Percakapan dengan Gemini saat membuat draf pertanyaan survei.</figcaption>
+</figure>
+</div>
+<p><strong>Prompt saya yang terlihat pada gambar:</strong></p>
+<blockquote class="blockquote">
+<p>“jadi gua lagi bikin projek sistem presensi mahasiswa itb berbasis selfie dan gps location di hape saat memencet presensi di web kami. nah sebelum itu kami membutuhkan survei kepada mahasiswa sebenarnya fenomena titip abs…”</p>
+</blockquote>
+<p>Lanjutan prompt terlipat pada gambar.</p>
+<p><strong>Salinan output Gemini yang terlihat:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Bagian</th>
+<th>Pertanyaan dari Gemini</th>
+<th>Pilihan atau keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Identitas</td>
+<td>Nama Lengkap</td>
+<td>Opsional atau inisial</td>
+</tr>
+<tr class="even">
+<td>Identitas</td>
+<td>NIM</td>
+<td>Opsional, “berguna kalau mau validasi keaslian responden”</td>
+</tr>
+<tr class="odd">
+<td>Identitas</td>
+<td>Fakultas/Sekolah, Program Studi, Angkatan</td>
+<td>Isian singkat atau pilihan</td>
+</tr>
+<tr class="even">
+<td>Identitas</td>
+<td>Kampus Utama tempat kamu berkuliah</td>
+<td>Ganesha, Jatinangor, Cirebon</td>
+</tr>
+<tr class="odd">
+<td>Titip absen</td>
+<td>“Menurut pengamatan kamu, apakah fenomena”titip absen” di lingkungan perkuliahan ITB benar-benar terjadi?”</td>
+<td>Sangat sering, cukup sering, jarang, tidak pernah melihat/mendengar</td>
+</tr>
+<tr class="even">
+<td>Titip absen</td>
+<td>“Apakah kamu pernah diminta tolong atau melakukan”titip absen” (baik menitipkan maupun dititipi)?”</td>
+<td>Pernah keduanya, menitipkan saja, dititipi saja; pilihan berikutnya terpotong</td>
+</tr>
+</tbody>
+</table>
+<p>Gemini membagi draf menjadi lima bagian: identitas, realita titip absen, pendapat tentang sistem presensi, validasi ide <em>selfie</em> dan GPS, serta saran perbaikan. Gambar hanya memuat dua bagian pertama.</p>
+</section>
+<section id="feedback-teman-atas-draf-form" class="level3">
+<h3 class="anchored" data-anchor-id="feedback-teman-atas-draf-form">Feedback teman atas draf form</h3>
+<p>Setelah draf form dikirim ke grup, teman sekelompok memberi masukan. Saya menerapkan keduanya sebelum form disebar. Isinya saya rangkum dari ingatan.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output Gemini</th>
+<th>Masukan teman</th>
+<th>Alasan</th>
+<th>Perubahan pada form</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Meminta NIM (opsional) dan menanyakan apakah responden pernah titip absen</td>
+<td>Hapus NIM</td>
+<td>Menjaga privasi responden</td>
+<td>Pertanyaan NIM dihapus</td>
+</tr>
+<tr class="even">
+<td>Menyarankan jaminan kerahasiaan sebagai keterangan opsional di deskripsi form</td>
+<td>Tambahkan paragraf persetujuan di awal form</td>
+<td>Responden perlu tahu bahwa data pribadinya aman dan hanya dipakai untuk tugas besar ini</td>
+<td>Paragraf persetujuan ditambahkan di awal</td>
+</tr>
+</tbody>
+</table>
+<p>Gemini menilai NIM berguna untuk memeriksa keaslian responden. Teman saya melihat akibatnya bagi orang yang harus mengaku pernah titip absen. Di sini ada <em>trade-off</em>: tanpa NIM, jawaban ganda lebih sulit diperiksa, tetapi responden lebih aman untuk menjawab jujur.</p>
+</section>
+<section id="perbandingan-output-ai-dan-revisi" class="level3">
+<h3 class="anchored" data-anchor-id="perbandingan-output-ai-dan-revisi">Perbandingan output AI dan revisi</h3>
+<p>Versi akhir form yang dulu disebar tidak saya temukan lagi. Penghapusan NIM dan penambahan paragraf persetujuan memang diterapkan saat itu. Kalimat revisi lainnya dibuat sekarang, saat memperbaiki portofolio, sehingga tabel ini <strong>bukan salinan form lama</strong>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kalimat asli Gemini</th>
+<th>Revisi</th>
+<th>Waktu</th>
+<th>Alasan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>“NIM (Opsional — berguna kalau mau validasi keaslian responden)”</td>
+<td>Dihapus</td>
+<td>Sebelum form disebar</td>
+<td>Mengikuti masukan teman. Data ini tidak diperlukan untuk mengetahui pengalaman mahasiswa.</td>
+</tr>
+<tr class="even">
+<td>“Nama Lengkap (Opsional / Boleh Inisial)”</td>
+<td>Dihapus</td>
+<td>Sekarang</td>
+<td>Alasannya sama dengan NIM. Kampus dan angkatan sudah cukup.</td>
+</tr>
+<tr class="odd">
+<td>“Menurut pengamatan kamu, apakah fenomena”titip absen” di lingkungan perkuliahan ITB benar-benar terjadi?”</td>
+<td>“Seberapa sering kamu melihat atau mendengar titip absen di perkuliahanmu?”</td>
+<td>Sekarang</td>
+<td>Kata “benar-benar” memberi kesan bahwa pembuat form ingin membuktikan sesuatu. Pilihan jawabannya juga menanyakan frekuensi.</td>
+</tr>
+<tr class="even">
+<td>“Apakah kamu pernah diminta tolong atau melakukan”titip absen” (baik menitipkan maupun dititipi)?”</td>
+<td>Pertanyaan dipertahankan, dengan tambahan pilihan “Tidak ingin menjawab”</td>
+<td>Sekarang</td>
+<td>Responden tetap punya pilihan untuk tidak mengaku.</td>
+</tr>
+</tbody>
+</table>
+<p>Paragraf persetujuan yang asli menjelaskan bahwa data pribadi responden aman dan hanya dipakai untuk tugas besar. Kalimat lengkapnya tidak saya temukan lagi. Berikut versi yang saya susun ulang sekarang:</p>
+<blockquote class="blockquote">
+<p>“Survei ini dibuat untuk tugas besar mata kuliah PRD. Kami tidak meminta nama atau NIM. Jawabanmu hanya dipakai untuk tugas ini dan ditampilkan sebagai ringkasan. Kamu boleh berhenti mengisi kapan saja. Dengan melanjutkan, kamu setuju jawabanmu dipakai untuk keperluan tersebut.”</p>
+</blockquote>
+<p>Saya juga menemukan masalah pada prompt saya sendiri. Prompt itu langsung menyebut <em>selfie</em> dan GPS, lalu Gemini membuat bagian “validasi ide”. Survei akhirnya cenderung mencari dukungan untuk solusi yang sudah dipilih. Jika mengulang, saya akan menanyakan masalah presensi yang dialami mahasiswa sebelum memperkenalkan solusi.</p>
+</section>
 </section>
 <section id="evidence-dan-kontribusi-saya" class="level2">
 <h2 class="anchored" data-anchor-id="evidence-dan-kontribusi-saya">Evidence dan kontribusi saya</h2>
 <div class="evidence-block">
 <p><a href="../portfolio/week-07.html">Portofolio Week 7</a> memuat konteks tugas besar PRD dan prototipe website presensi yang kemudian dipresentasikan kelompok saya kepada dosen.</p>
-<p>Untuk proses penyusunan Google Form, saya menggunakan catatan pengalaman saya sendiri. Kontribusi saya mencakup penentuan tujuan dan sasaran form, pemberian instruksi kepada AI, serta penulisan ulang pertanyaan. Pasangan kalimat asli dari AI dan versi akhirnya di form belum saya sertakan, sehingga perubahan redaksi yang bisa saya jelaskan di sini masih sebatas prosesnya.</p>
+<p>Kontribusi saya mencakup penentuan tujuan dan sasaran form, pemberian instruksi kepada AI, penyesuaian pertanyaan, serta pengiriman draf ke grup. Prompt dan output asli tersedia di atas. Versi akhir form dan hasil survei tidak saya temukan lagi. Karena itu, perbandingan di atas membedakan perubahan yang diterapkan saat itu dari revisi yang dibuat sekarang, dan saya tidak mencantumkan jumlah responden atau angka apa pun.</p>
 </div>
 </section>
 <section id="privasi-risiko-dan-batas-penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="privasi-risiko-dan-batas-penggunaan-ai">Privasi, risiko, dan batas penggunaan AI</h2>
 <p>Saat melihat kembali prosesnya, saya menyadari bahwa posisi saya sebagai pengusul aplikasi bisa memengaruhi cara saya bertanya. Saya sudah tertarik mengembangkan website presensi tersebut. Kalau pertanyaan di form sejak awal memberi kesan bahwa aplikasi itu pasti diperlukan, mahasiswa yang merasa sistem presensinya sudah cukup akan kesulitan menyampaikan pengalamannya. Saya pun akan sulit membedakan apakah jawaban yang terkumpul mencerminkan kebutuhan mereka atau dipengaruhi cara saya bertanya.</p>
-<p>Untuk membuat draf pertanyaan, AI cukup diberi konteks proyek, tujuan survei, dan gambaran umum calon responden. Nama, NIM, dan jawaban pribadi mahasiswa tidak diperlukan untuk pekerjaan tersebut.</p>
+<p>Untuk membuat draf pertanyaan, AI cukup diberi konteks proyek, tujuan survei, dan gambaran umum calon responden. Nama, NIM, dan jawaban pribadi mahasiswa tidak diperlukan untuk pekerjaan tersebut. Prompt yang terlihat pada gambar juga tidak memuat data pribadi responden.</p>
 <p>Saya membatasi peran AI sampai penyusunan draf karena hal yang ingin saya ketahui adalah pengalaman mahasiswa. AI bisa membantu merumuskan pertanyaan. Alasan seseorang membutuhkan atau tidak membutuhkan aplikasi tetap perlu datang dari orang yang mengisi form.</p>
 </section>
 <section id="analisis-komunikasi" class="level2">
@@ -416,7 +573,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Objective &amp; state</td>
-<td>Saya sudah memiliki ide solusi, tetapi saat menyusun form saya belum tahu apakah kebutuhan itu juga dirasakan mahasiswa lain.</td>
+<td>Saya sudah memiliki ide solusi, tetapi masih membutuhkan gambaran tentang pengalaman mahasiswa lain.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire &amp; language</td>
@@ -424,11 +581,11 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Response &amp; adaptation</td>
-<td>Setelah membaca output AI, saya mengubah cara penyampaian pertanyaannya sebelum menggunakannya di form.</td>
+<td>Output AI saya sesuaikan dengan kebutuhan kelompok. Setelah draf dikirim ke grup, teman menyoroti privasi responden. Saya menghapus NIM dan menambahkan paragraf persetujuan sebelum form disebar.</td>
 </tr>
 <tr class="odd">
 <td>Agreement/action</td>
-<td>Saya menyusun form untuk meminta masukan langsung dari mahasiswa. Pengaruh jawaban mereka terhadap keputusan proyek belum terdokumentasi di sini.</td>
+<td>Saya menyusun form untuk meminta masukan langsung dari mahasiswa. Jawaban mereka memberi gambaran tentang pengalaman mahasiswa, tetapi tidak banyak mengubah rancangan.</td>
 </tr>
 <tr class="even">
 <td>Relationship outcome</td>
@@ -439,7 +596,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p>Saat meninjau draf AI, perhatian saya waktu itu paling banyak tertuju pada pilihan kata. Saya ingin pertanyaan di form terasa wajar saat saya sendiri yang menyampaikannya. Perubahan yang bisa saya ceritakan berasal dari peninjauan tersebut. Saya belum menyertakan contoh masukan responden yang kemudian mengubah isi form.</p>
+<p>Saat meninjau draf AI, perhatian saya waktu itu paling banyak tertuju pada pilihan kata. Saya ingin pertanyaan di form terasa wajar saat saya sendiri yang menyampaikannya. Teman sekelompok justru memperhatikan hal yang saya lewatkan, yaitu rasa aman responden. Dari situ saya belajar bahwa kalimat yang terdengar natural belum tentu aman untuk dijawab.</p>
+<p>Hasil survei memberi kami gambaran dari mahasiswa ITB, tetapi tidak banyak memengaruhi rancangan karena website, <em>selfie</em>, dan GPS sudah disepakati sejak awal. Perubahan besar baru terjadi setelah dosen mengkritik GPS dan <em>selfie</em>, lalu kami menambahkan RFID (<a href="../portfolio/week-09.html">Week 9</a>). Dari sini saya melihat bahwa survei yang dibuat setelah solusi dipilih mudah menjadi pelengkap, bukan dasar keputusan.</p>
 <p>Kalau menyusun form serupa lagi, saya ingin membaca setiap pertanyaan dari sudut pandang mahasiswa yang belum pernah mengalami masalah presensi. Hal yang ingin saya periksa sederhana: apakah mereka bisa menjawab sesuai pengalamannya tanpa harus menyetujui asumsi saya? Kalau jawabannya sulit, berarti ada bagian dari pertanyaan yang perlu saya tulis ulang meskipun bahasanya sudah terdengar natural.</p>
 <p>Untuk penulisan portofolio ini, saya juga menggunakan AI untuk menyusun draf berdasarkan pengalaman yang saya ceritakan. Saya memeriksa drafnya dan memastikan ringkasan instruksi serta penjelasan tentang revisi sesuai dengan yang masih saya ingat.</p>
 </section>
@@ -467,17 +625,17 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>Objective &amp; State</td>
 <td style="text-align: right;">3/4</td>
-<td>Saya membedakan solusi yang sudah saya bayangkan dari kebutuhan mahasiswa yang masih perlu diperiksa melalui form.</td>
+<td>Saya membedakan solusi yang sudah disepakati kelompok dari pengalaman mahasiswa yang ingin diketahui melalui form.</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">3/4</td>
-<td>Saya menggunakan AI untuk menyusun draf awal, lalu menentukan sendiri redaksi yang dipakai di Google Form.</td>
+<td style="text-align: right;">4/4</td>
+<td>Prompt dan output asli tersedia. Peran AI dibatasi sampai draf, setiap revisi memiliki alasan, <em>trade-off</em> NIM dan privasi dijelaskan, dan kelemahan prompt saya sendiri ikut ditinjau.</td>
 </tr>
 <tr class="even">
 <td>Response &amp; Adaptation</td>
-<td style="text-align: right;">3/4</td>
-<td>Saya menindaklanjuti output AI dengan menulis ulang pertanyaannya sesuai gaya saya sebelum digunakan.</td>
+<td style="text-align: right;">4/4</td>
+<td>Masukan teman memperlihatkan risiko privasi yang saya lewatkan. NIM dihapus dan paragraf persetujuan ditambahkan sebelum form disebar.</td>
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
@@ -486,7 +644,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Total penilaian diri: 15/20 — Kompeten.</strong></p>
+<p><strong>Total penilaian diri: 17/20 — Lanjut.</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>

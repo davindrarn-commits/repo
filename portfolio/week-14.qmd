@@ -2,7 +2,7 @@
 title: "AI-Mediated Communication Design"
 week: 14
 status: "Siap dinilai"
-self_score: "15/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Penggunaan AI untuk menyusun draf pertanyaan Google Form tentang kebutuhan sistem presensi mahasiswa ITB."
 categories: [AI, Ethics]
@@ -24,35 +24,87 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 
 ## Konteks dan tujuan
 
-Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), saya mengusulkan ide website presensi untuk menangani persoalan titip absen di ITB. Waktu itu saya sudah punya gambaran tentang aplikasi yang ingin dibuat. Hal yang masih perlu saya cari tahu adalah apakah mahasiswa lain juga merasa solusi seperti itu dibutuhkan.
+Saat mengerjakan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD), saya mengusulkan ide website presensi untuk menangani persoalan titip absen di ITB. Sejak awal kelompok sudah sepakat membuat website dengan *selfie* dan GPS. RFID belum terpikirkan saat itu. Melalui survei, kami ingin mengetahui pengalaman dan pandangan mahasiswa ITB tentang titip absen.
 
 Untuk mengambil data, saya menyusun Google Form yang bisa diisi mahasiswa ITB dari semua angkatan di kampus Ganesha, Jatinangor, dan Cirebon. Saya menentukan tujuan form dan sasaran respondennya. Untuk menyusun draf awal pertanyaan, saya meminta bantuan AI.
 
 ## Penggunaan AI dan revisi saya
 
-Inti permintaan saya kepada AI adalah membuat draf pertanyaan untuk mencari tahu apakah mahasiswa membutuhkan solusi presensi yang saya usulkan. Saya merangkum instruksi itu berdasarkan ingatan saya.
+Saya memakai Gemini untuk membuat draf pertanyaan survei. Prompt, potongan output, dan keputusan saya dicatat di bawah ini.
 
 | Tahap | Proses penyusunan Google Form |
 |---|---|
-| Sebelum menggunakan AI | Saya menentukan persoalan yang ingin dibahas dan siapa yang bisa mengisi form. Kebutuhan mahasiswa terhadap aplikasi masih menjadi pertanyaan. |
+| Sebelum menggunakan AI | Saya menentukan persoalan yang ingin dibahas dan siapa yang bisa mengisi form. Bentuk solusi sudah disepakati kelompok. |
 | Output AI | AI menghasilkan draf pertanyaan yang saya gunakan sebagai bahan awal untuk menyusun form. |
-| Revisi saya | Saya membaca kembali pertanyaan dari AI, lalu mengubah redaksinya agar sesuai dengan gaya penulisan saya sebelum memasukkannya ke Google Form. |
+| Revisi saya | Saya membaca kembali pertanyaan dari AI, lalu mengubah redaksi dan menyesuaikannya dengan kebutuhan kelompok sebelum memasukkannya ke Google Form. |
+| Pemeriksaan kelompok | Saya mengirim draf Google Form ke grup agar bisa diperiksa teman sekelompok. |
 
 Dalam proses ini, AI berperan sebagai *copilot*. Saya meminta bantuan untuk menyusun draf awal, lalu saya sendiri yang menentukan kalimat yang akhirnya dibaca mahasiswa. Perubahan yang paling saya ingat ada pada pilihan kata dan cara menyusun pertanyaan.
+
+### Prompt dan output asli
+
+![Percakapan dengan Gemini saat membuat draf pertanyaan survei.](evidence-week-14-chat.png){fig-alt="Tangkapan layar Gemini yang memuat prompt saya serta draf pertanyaan bagian identitas dan fenomena titip absen." width="55%"}
+
+**Prompt saya yang terlihat pada gambar:**
+
+> "jadi gua lagi bikin projek sistem presensi mahasiswa itb berbasis selfie dan gps location di hape saat memencet presensi di web kami. nah sebelum itu kami membutuhkan survei kepada mahasiswa sebenarnya fenomena titip abs..."
+
+Lanjutan prompt terlipat pada gambar.
+
+**Salinan output Gemini yang terlihat:**
+
+| Bagian | Pertanyaan dari Gemini | Pilihan atau keterangan |
+|---|---|---|
+| Identitas | Nama Lengkap | Opsional atau inisial |
+| Identitas | NIM | Opsional, "berguna kalau mau validasi keaslian responden" |
+| Identitas | Fakultas/Sekolah, Program Studi, Angkatan | Isian singkat atau pilihan |
+| Identitas | Kampus Utama tempat kamu berkuliah | Ganesha, Jatinangor, Cirebon |
+| Titip absen | "Menurut pengamatan kamu, apakah fenomena "titip absen" di lingkungan perkuliahan ITB benar-benar terjadi?" | Sangat sering, cukup sering, jarang, tidak pernah melihat/mendengar |
+| Titip absen | "Apakah kamu pernah diminta tolong atau melakukan "titip absen" (baik menitipkan maupun dititipi)?" | Pernah keduanya, menitipkan saja, dititipi saja; pilihan berikutnya terpotong |
+
+Gemini membagi draf menjadi lima bagian: identitas, realita titip absen, pendapat tentang sistem presensi, validasi ide *selfie* dan GPS, serta saran perbaikan. Gambar hanya memuat dua bagian pertama.
+
+### Feedback teman atas draf form
+
+Setelah draf form dikirim ke grup, teman sekelompok memberi masukan. Saya menerapkan keduanya sebelum form disebar. Isinya saya rangkum dari ingatan.
+
+| Output Gemini | Masukan teman | Alasan | Perubahan pada form |
+|---|---|---|---|
+| Meminta NIM (opsional) dan menanyakan apakah responden pernah titip absen | Hapus NIM | Menjaga privasi responden | Pertanyaan NIM dihapus |
+| Menyarankan jaminan kerahasiaan sebagai keterangan opsional di deskripsi form | Tambahkan paragraf persetujuan di awal form | Responden perlu tahu bahwa data pribadinya aman dan hanya dipakai untuk tugas besar ini | Paragraf persetujuan ditambahkan di awal |
+
+Gemini menilai NIM berguna untuk memeriksa keaslian responden. Teman saya melihat akibatnya bagi orang yang harus mengaku pernah titip absen. Di sini ada *trade-off*: tanpa NIM, jawaban ganda lebih sulit diperiksa, tetapi responden lebih aman untuk menjawab jujur.
+
+### Perbandingan output AI dan revisi
+
+Versi akhir form yang dulu disebar tidak saya temukan lagi. Penghapusan NIM dan penambahan paragraf persetujuan memang diterapkan saat itu. Kalimat revisi lainnya dibuat sekarang, saat memperbaiki portofolio, sehingga tabel ini **bukan salinan form lama**.
+
+| Kalimat asli Gemini | Revisi | Waktu | Alasan |
+|---|---|---|---|
+| "NIM (Opsional — berguna kalau mau validasi keaslian responden)" | Dihapus | Sebelum form disebar | Mengikuti masukan teman. Data ini tidak diperlukan untuk mengetahui pengalaman mahasiswa. |
+| "Nama Lengkap (Opsional / Boleh Inisial)" | Dihapus | Sekarang | Alasannya sama dengan NIM. Kampus dan angkatan sudah cukup. |
+| "Menurut pengamatan kamu, apakah fenomena "titip absen" di lingkungan perkuliahan ITB benar-benar terjadi?" | "Seberapa sering kamu melihat atau mendengar titip absen di perkuliahanmu?" | Sekarang | Kata "benar-benar" memberi kesan bahwa pembuat form ingin membuktikan sesuatu. Pilihan jawabannya juga menanyakan frekuensi. |
+| "Apakah kamu pernah diminta tolong atau melakukan "titip absen" (baik menitipkan maupun dititipi)?" | Pertanyaan dipertahankan, dengan tambahan pilihan "Tidak ingin menjawab" | Sekarang | Responden tetap punya pilihan untuk tidak mengaku. |
+
+Paragraf persetujuan yang asli menjelaskan bahwa data pribadi responden aman dan hanya dipakai untuk tugas besar. Kalimat lengkapnya tidak saya temukan lagi. Berikut versi yang saya susun ulang sekarang:
+
+> "Survei ini dibuat untuk tugas besar mata kuliah PRD. Kami tidak meminta nama atau NIM. Jawabanmu hanya dipakai untuk tugas ini dan ditampilkan sebagai ringkasan. Kamu boleh berhenti mengisi kapan saja. Dengan melanjutkan, kamu setuju jawabanmu dipakai untuk keperluan tersebut."
+
+Saya juga menemukan masalah pada prompt saya sendiri. Prompt itu langsung menyebut *selfie* dan GPS, lalu Gemini membuat bagian "validasi ide". Survei akhirnya cenderung mencari dukungan untuk solusi yang sudah dipilih. Jika mengulang, saya akan menanyakan masalah presensi yang dialami mahasiswa sebelum memperkenalkan solusi.
 
 ## Evidence dan kontribusi saya
 
 ::: {.evidence-block}
 [Portofolio Week 7](week-07.qmd) memuat konteks tugas besar PRD dan prototipe website presensi yang kemudian dipresentasikan kelompok saya kepada dosen.
 
-Untuk proses penyusunan Google Form, saya menggunakan catatan pengalaman saya sendiri. Kontribusi saya mencakup penentuan tujuan dan sasaran form, pemberian instruksi kepada AI, serta penulisan ulang pertanyaan. Pasangan kalimat asli dari AI dan versi akhirnya di form belum saya sertakan, sehingga perubahan redaksi yang bisa saya jelaskan di sini masih sebatas prosesnya.
+Kontribusi saya mencakup penentuan tujuan dan sasaran form, pemberian instruksi kepada AI, penyesuaian pertanyaan, serta pengiriman draf ke grup. Prompt dan output asli tersedia di atas. Versi akhir form dan hasil survei tidak saya temukan lagi. Karena itu, perbandingan di atas membedakan perubahan yang diterapkan saat itu dari revisi yang dibuat sekarang, dan saya tidak mencantumkan jumlah responden atau angka apa pun.
 :::
 
 ## Privasi, risiko, dan batas penggunaan AI
 
 Saat melihat kembali prosesnya, saya menyadari bahwa posisi saya sebagai pengusul aplikasi bisa memengaruhi cara saya bertanya. Saya sudah tertarik mengembangkan website presensi tersebut. Kalau pertanyaan di form sejak awal memberi kesan bahwa aplikasi itu pasti diperlukan, mahasiswa yang merasa sistem presensinya sudah cukup akan kesulitan menyampaikan pengalamannya. Saya pun akan sulit membedakan apakah jawaban yang terkumpul mencerminkan kebutuhan mereka atau dipengaruhi cara saya bertanya.
 
-Untuk membuat draf pertanyaan, AI cukup diberi konteks proyek, tujuan survei, dan gambaran umum calon responden. Nama, NIM, dan jawaban pribadi mahasiswa tidak diperlukan untuk pekerjaan tersebut.
+Untuk membuat draf pertanyaan, AI cukup diberi konteks proyek, tujuan survei, dan gambaran umum calon responden. Nama, NIM, dan jawaban pribadi mahasiswa tidak diperlukan untuk pekerjaan tersebut. Prompt yang terlihat pada gambar juga tidak memuat data pribadi responden.
 
 Saya membatasi peran AI sampai penyusunan draf karena hal yang ingin saya ketahui adalah pengalaman mahasiswa. AI bisa membantu merumuskan pertanyaan. Alasan seseorang membutuhkan atau tidak membutuhkan aplikasi tetap perlu datang dari orang yang mengisi form.
 
@@ -61,15 +113,17 @@ Saya membatasi peran AI sampai penyusunan draf karena hal yang ingin saya ketahu
 | Elemen | Bukti dan analisis |
 |---|---|
 | Person & character | Saya adalah anggota kelompok yang mengusulkan ide website. Mahasiswa dari tiga kampus menjadi calon responden karena pengalaman merekalah yang ingin saya pahami. |
-| Objective & state | Saya sudah memiliki ide solusi, tetapi saat menyusun form saya belum tahu apakah kebutuhan itu juga dirasakan mahasiswa lain. |
+| Objective & state | Saya sudah memiliki ide solusi, tetapi masih membutuhkan gambaran tentang pengalaman mahasiswa lain. |
 | Repertoire & language | Saya memilih Google Form agar mahasiswa dari berbagai kampus dan angkatan bisa mengisinya. Saya menyesuaikan bahasa draf AI dengan gaya penulisan saya. |
-| Response & adaptation | Setelah membaca output AI, saya mengubah cara penyampaian pertanyaannya sebelum menggunakannya di form. |
-| Agreement/action | Saya menyusun form untuk meminta masukan langsung dari mahasiswa. Pengaruh jawaban mereka terhadap keputusan proyek belum terdokumentasi di sini. |
+| Response & adaptation | Output AI saya sesuaikan dengan kebutuhan kelompok. Setelah draf dikirim ke grup, teman menyoroti privasi responden. Saya menghapus NIM dan menambahkan paragraf persetujuan sebelum form disebar. |
+| Agreement/action | Saya menyusun form untuk meminta masukan langsung dari mahasiswa. Jawaban mereka memberi gambaran tentang pengalaman mahasiswa, tetapi tidak banyak mengubah rancangan. |
 | Relationship outcome | Mahasiswa mendapat ruang untuk menilai ide dari sudut pandang mereka. Sebagai pengusul, saya perlu mempertimbangkan juga jawaban dari orang yang merasa aplikasi tersebut tidak diperlukan. |
 
 ## Feedback dan tindak lanjut
 
-Saat meninjau draf AI, perhatian saya waktu itu paling banyak tertuju pada pilihan kata. Saya ingin pertanyaan di form terasa wajar saat saya sendiri yang menyampaikannya. Perubahan yang bisa saya ceritakan berasal dari peninjauan tersebut. Saya belum menyertakan contoh masukan responden yang kemudian mengubah isi form.
+Saat meninjau draf AI, perhatian saya waktu itu paling banyak tertuju pada pilihan kata. Saya ingin pertanyaan di form terasa wajar saat saya sendiri yang menyampaikannya. Teman sekelompok justru memperhatikan hal yang saya lewatkan, yaitu rasa aman responden. Dari situ saya belajar bahwa kalimat yang terdengar natural belum tentu aman untuk dijawab.
+
+Hasil survei memberi kami gambaran dari mahasiswa ITB, tetapi tidak banyak memengaruhi rancangan karena website, *selfie*, dan GPS sudah disepakati sejak awal. Perubahan besar baru terjadi setelah dosen mengkritik GPS dan *selfie*, lalu kami menambahkan RFID ([Week 9](week-09.qmd)). Dari sini saya melihat bahwa survei yang dibuat setelah solusi dipilih mudah menjadi pelengkap, bukan dasar keputusan.
 
 Kalau menyusun form serupa lagi, saya ingin membaca setiap pertanyaan dari sudut pandang mahasiswa yang belum pernah mengalami masalah presensi. Hal yang ingin saya periksa sederhana: apakah mereka bisa menjawab sesuai pengalamannya tanpa harus menyetujui asumsi saya? Kalau jawabannya sulit, berarti ada bagian dari pertanyaan yang perlu saya tulis ulang meskipun bahasanya sudah terdengar natural.
 
@@ -80,12 +134,12 @@ Untuk penulisan portofolio ini, saya juga menggunakan AI untuk menyusun draf ber
 | Dimensi | Skor 1–4 | Dasar penilaian |
 |---|---:|---|
 | Person & Character | 3/4 | Saya menjelaskan peran saya sebagai pengusul ide dan alasan mahasiswa dari tiga kampus menjadi pihak yang perlu saya dengar. |
-| Objective & State | 3/4 | Saya membedakan solusi yang sudah saya bayangkan dari kebutuhan mahasiswa yang masih perlu diperiksa melalui form. |
-| Repertoire, Language & AI | 3/4 | Saya menggunakan AI untuk menyusun draf awal, lalu menentukan sendiri redaksi yang dipakai di Google Form. |
-| Response & Adaptation | 3/4 | Saya menindaklanjuti output AI dengan menulis ulang pertanyaannya sesuai gaya saya sebelum digunakan. |
+| Objective & State | 3/4 | Saya membedakan solusi yang sudah disepakati kelompok dari pengalaman mahasiswa yang ingin diketahui melalui form. |
+| Repertoire, Language & AI | 4/4 | Prompt dan output asli tersedia. Peran AI dibatasi sampai draf, setiap revisi memiliki alasan, *trade-off* NIM dan privasi dijelaskan, dan kelemahan prompt saya sendiri ikut ditinjau. |
+| Response & Adaptation | 4/4 | Masukan teman memperlihatkan risiko privasi yang saya lewatkan. NIM dihapus dan paragraf persetujuan ditambahkan sebelum form disebar. |
 | Agreement, Action & Relationship | 3/4 | Saya menyusun Google Form sebagai langkah konkret untuk meminta pandangan mahasiswa dan menempatkan mereka sebagai pihak yang menilai apakah solusi tersebut dibutuhkan. |
 
-**Total penilaian diri: 15/20 — Kompeten.**
+**Total penilaian diri: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

@@ -2,7 +2,7 @@
 title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "15/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -24,9 +24,9 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 
 ## Konteks performance
 
-Saat SMA, saya menjadi Ketua Pelaksana Peringatan Isra Mikraj 1445 H. Pada tahun-tahun sebelumnya, siswa Muslim dan non-Muslim ikut makan bersama di aula sekolah. Karena kegiatan ini sudah menjadi bagian dari acara, sejak awal panitia ingin tetap mengundang seluruh siswa.
+Saat SMA, saya menjadi Ketua Pelaksana Peringatan Isra Mikraj 1445 H. Pada tahun-tahun sebelumnya, siswa Muslim dan non-Muslim ikut makan bersama di aula sekolah. Karena kegiatan ini sudah menjadi bagian dari acara, panitia ingin tetap mengundang seluruh siswa. Pada tahun itu, pembina Rohis lebih dulu melarang siswa non-Muslim ikut.
 
-Sebelum bertemu pihak sekolah, saya memimpin rapat internal Rohis. Panitia sepakat untuk mempertahankan kegiatan makan bersama seperti tahun-tahun sebelumnya. Saya kemudian membawa hasil rapat tersebut kepada pembina Rohis dan wakil kepala sekolah bidang kesiswaan. Dalam pertemuan itu, pihak sekolah tidak mengizinkan siswa non-Muslim dilibatkan karena saat itu ada konflik antara orang tua siswa Muslim dan non-Muslim. Sebagai ketua pelaksana, saya bisa menyampaikan pertimbangan panitia, sedangkan keputusan tentang izin kegiatan tetap berada pada pihak sekolah.
+Setelah larangan itu, saya memimpin rapat internal untuk menentukan sikap Rohis. Panitia sepakat untuk mempertahankan kegiatan makan bersama seperti tahun-tahun sebelumnya. Saya kemudian membawa hasil rapat tersebut kepada pembina Rohis dan wakil kepala sekolah bidang kesiswaan. Dalam pertemuan itu, larangan tetap berlaku karena saat itu ada konflik antara orang tua siswa Muslim dan non-Muslim. Sebagai ketua pelaksana, saya bisa menyampaikan pertimbangan panitia, sedangkan keputusan tentang izin kegiatan tetap berada pada pihak sekolah.
 
 ## Peta pihak yang terlibat dan terdampak
 
@@ -35,13 +35,13 @@ Sebelum bertemu pihak sekolah, saya memimpin rapat internal Rohis. Panitia sepak
 | Saya dan panitia Rohis | Pada tahun-tahun sebelumnya, seluruh siswa ikut makan bersama. Kami sudah membahasnya dalam rapat internal. | Kami melihat makan bersama sebagai kesempatan menjaga kebersamaan di sekolah. | Tetap mengundang siswa Muslim dan non-Muslim. |
 | Pembina Rohis | Pembina menyampaikan bahwa kegiatan bersama tidak diizinkan dan mengaitkannya dengan konflik orang tua. | Dari alasan yang disampaikan, saya memahami bahwa pembina mempertimbangkan risiko memperburuk konflik. | Kegiatan makan bersama tidak melibatkan siswa non-Muslim pada tahun itu. |
 | Wakil kepala sekolah bidang kesiswaan | Wakil kepala sekolah ikut dalam pertemuan dan memiliki wewenang akhir terkait pelaksanaan kegiatan siswa. | Dari sisi kesiswaan, rancangan acara perlu bisa dijalankan dalam kondisi sekolah saat itu. | Acara dapat dilaksanakan dengan menyesuaikan pesertanya. |
-| Siswa non-Muslim | Pada tahun sebelumnya mereka ikut makan bersama. Tahun itu mereka terdampak oleh perubahan keputusan dan tidak hadir dalam rapat. | Saya tidak mendengar pandangan mereka secara langsung. Yang dapat saya pastikan adalah kesempatan mereka untuk ikut berubah. | Saya tidak memiliki dasar untuk menyatakan mereka setuju atau keberatan. |
+| Siswa non-Muslim | Pada tahun sebelumnya mereka ikut makan bersama. Tahun itu mereka terdampak oleh perubahan keputusan dan tidak hadir dalam rapat. | Saat itu saya tidak menanyakan pandangan mereka. Dalam konfirmasi susulan, satu anggota Rohkatris mengatakan bahwa mereka memahami sisi Rohis. | Posisi saat itu tidak terdengar dalam rapat. Teman yang saya tanya mengaku tetap ingin ikut makan bersama. Jawabannya tidak mewakili semua siswa non-Muslim. |
 
 ## Tiga cara memandang masalah
 
 1. **Kebersamaan antarsiswa.** Dari sudut pandang panitia, yang berubah bukan sekadar jumlah porsi makanan. Ada siswa yang tahun sebelumnya ikut berkumpul di aula, lalu tahun itu tidak lagi diundang. Itu yang membuat panitia tetap menyayangkan keputusan tersebut.
 2. **Tanggung jawab sekolah saat ada konflik.** Panitia memikirkan hubungan antarsiswa, sementara alasan yang disampaikan pihak sekolah berkaitan dengan konflik orang tua. Perbedaan ini membantu saya memahami mengapa kesepakatan seluruh panitia belum cukup untuk mendapatkan izin.
-3. **Kesempatan pihak terdampak untuk didengar.** Saat melihat kembali prosesnya, saya menyadari bahwa kami membahas keterlibatan siswa non-Muslim dalam dua rapat yang tidak mereka hadiri. Kami tahu apa yang diinginkan panitia, tetapi belum tahu bagaimana siswa yang terdampak memandang perubahan itu.
+3. **Kesempatan pihak terdampak untuk didengar.** Saat melihat kembali prosesnya, saya menyadari bahwa kami membahas keterlibatan siswa non-Muslim dalam dua rapat yang tidak mereka hadiri. Kami tahu apa yang diinginkan panitia, tetapi belum tahu bagaimana siswa yang terdampak memandang perubahan itu. Konfirmasi susulan kemudian menunjukkan bahwa memahami alasan sekolah tidak menghapus keinginan untuk ikut.
 
 ## Opsi tindakan
 
@@ -53,15 +53,70 @@ Sebelum bertemu pihak sekolah, saya memimpin rapat internal Rohis. Panitia sepak
 | 4. Meminta sekolah memfasilitasi percakapan singkat dengan perwakilan siswa terdampak sebelum format acara ditetapkan. | Alternatif saat refleksi. | Panitia bisa mendengar pandangan mereka secara langsung. Siswa yang diajak bicara juga perlu diberi ruang untuk menolak atau menyampaikan pendapat pribadi tanpa dianggap mewakili semuanya. |
 | 5. Menunda keputusan khusus untuk agenda makan bersama sampai ada pembahasan lanjutan, sambil meneruskan persiapan bagian acara yang lain. | Alternatif saat refleksi. | Ada waktu untuk mencari masukan, tetapi panitia perlu menetapkan batas waktu agar perubahan jumlah peserta tidak menghambat penyusunan anggaran. |
 
-Hanya opsi pertama dan kedua yang benar-benar dibahas. Sebelum rapat dengan pihak sekolah, kami sudah menyelesaikan rapat internal dan membawa satu usulan bersama. Tiga opsi terakhir merupakan hasil melihat kembali pengalaman tersebut ketika menyusun portofolio.
+Hanya opsi pertama dan kedua yang benar-benar dibahas. Sebelum rapat dengan pihak sekolah, kami sudah menyelesaikan rapat internal dan membawa satu usulan bersama. Tiga opsi terakhir merupakan hasil melihat kembali pengalaman tersebut ketika menyusun portofolio. Kelima opsi kemudian saya tanyakan kepada satu pihak terdampak.
 
 ## Diskusi, kesepakatan, dan tindakan
 
 Dalam rapat internal, seluruh panitia sepakat ingin mempertahankan makan bersama untuk semua siswa. Ketika saya membawa hasil itu ke rapat dengan pembina dan wakil kepala sekolah, pihak sekolah tetap tidak memberikan izin. Setelah itu, pembahasan kami bergeser dari siapa yang ingin kami undang menjadi apa yang masih bisa dijalankan panitia.
 
-Akhirnya, makan bersama tetap dilaksanakan dengan peserta sesuai izin sekolah. Panitia menerima keputusan itu agar persiapan bisa dilanjutkan. Kami menyesuaikan Rencana Anggaran Biaya (RAB) dan *rundown*. Sebagai langkah untuk mengurangi kesalahpahaman, panitia juga meminta agar pembina dan wakil kepala sekolah menjelaskan perubahan tersebut kepada siswa non-Muslim. Saya mengetahui adanya permintaan itu, tetapi saya tidak dapat memastikan apakah penjelasannya kemudian disampaikan.
+Akhirnya, makan bersama tetap dilaksanakan dengan peserta sesuai izin sekolah. Panitia menerima keputusan itu agar persiapan bisa dilanjutkan. Kami menyesuaikan Rencana Anggaran Biaya (RAB) dan *rundown*. Sebagai langkah untuk mengurangi kesalahpahaman, panitia juga meminta agar pembina dan wakil kepala sekolah menjelaskan perubahan tersebut kepada siswa non-Muslim. Saat itu saya tidak memeriksa apakah penjelasannya disampaikan. Konfirmasi pada 16 Desember 2026 menunjukkan bahwa penjelasan diberikan kepada anggota Rohkatris, lalu mereka diminta meneruskannya kepada siswa lain.
 
-Kesepakatan yang tercapai cukup untuk membagi tanggung jawab dan menjalankan acara. Namun, panitia tetap menyayangkan perubahan pesertanya. Saya juga tidak bisa menyimpulkan bahwa siswa non-Muslim menerima keputusan tersebut karena saya tidak mendengar tanggapan mereka secara langsung.
+Kesepakatan yang tercapai cukup untuk membagi tanggung jawab dan menjalankan acara. Namun, panitia tetap menyayangkan perubahan pesertanya. Saya juga tidak bisa menyimpulkan bahwa semua siswa non-Muslim menerima keputusan tersebut.
+
+## Jemput suara pihak terdampak
+
+Pada 16 Desember 2026, saya menanyakan langsung pengalaman seorang teman yang saat itu menjadi anggota Rohkatris, organisasi kerohanian siswa Kristen dan Katolik. Langkah ini terlambat karena keputusan sudah lama dijalankan. Ia mengizinkan percakapan ini digunakan dalam portofolio publik. Tangkapan layar dan salinan lengkapnya ada di [Week 11](week-11.qmd).
+
+| Yang ia sampaikan | Arti bagi proses kami |
+|---|---|
+| "bu is gajadi ikut acara bareng soale biar keadaan sekolah aman dulu" | Alasan sekolah sampai kepadanya. |
+| "bu is jelasinnya cuma ke yang rohkatris sih" | Saya tidak mengetahui apakah siswa non-Muslim di luar Rohkatris mendapat penjelasan langsung. |
+| "tp kita disuru jelasin pas acara ibadah mingguan jg sih ke anak-anak yg lain" | Pihak yang terdampak ikut menanggung tugas menjelaskan keputusan yang tidak mereka buat. |
+| "jujur sih kami dari rohkatris pahamin dari sisi rohis ya, cuma ya aku sendiri yo pgn ikut makan2 la wkwkwk" | Memahami alasan berbeda dari menyetujui hasilnya. Keinginan untuk ikut tetap ada. |
+
+**Perubahan pembacaan saya:** Sebelumnya saya menganggap masalah utamanya adalah apakah penjelasan sudah diberikan. Setelah mendengar jawabannya, saya melihat dua masalah lain. Penjelasan tidak langsung ditujukan kepada semua siswa yang terdampak, dan tidak ada ruang bagi mereka untuk menyampaikan keinginannya sebelum keputusan dijalankan.
+
+### Menguji lima opsi kepada pihak terdampak
+
+Pada 17 Desember 2026, saya menanyakan kelima opsi di atas kepada teman yang sama. Saya meminta pendapat pribadinya jika ia ditanya sebelum keputusan dibuat.
+
+![Chat tentang pilihan dari lima opsi.](evidence-week-12-chat.jpg){fig-alt="Saya menanyakan lima opsi. Teman saya memilih acara tetap berjalan tanpa siswa non-Muslim karena masih ada tahun depan dan suasana perlu tidak tegang lagi." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 20.49 | Saya | "Jet, satu lagi dong buat tugas gua. Kalo waktu itu lu ditanya dulu sebelum diputusin, lu bakal milih yang mana?" Pesan ini diikuti lima opsi, lalu: "Kenapa milih itu? Ada yang menurut lu malah bikin ga nyaman? Jawab pendapat lu sendiri aja" |
+| 20.50 | Teman | "jujur kayake aku bakal tetep milih jalan tanpa siswa non muslim deh pin" |
+| 20.50 | Teman | "soale masih ada tahun depan juga yg penting kan waktu itu suasana ga tegang lagi antara pihak muslim dan nonmuslim" |
+
+| Dugaan saya | Setelah mendengar jawabannya |
+|---|---|
+| Pihak terdampak akan memilih opsi yang lebih inklusif. | **Tidak terbukti pada teman ini.** Ia memilih opsi 2, yaitu opsi yang memang dijalankan. |
+| Nilai utamanya adalah ikut makan bersama. | Ia tetap ingin ikut, tetapi mendahulukan suasana yang tidak tegang. |
+| Keputusan tahun itu adalah akhir persoalan. | Ia menerima karena "masih ada tahun depan". Baginya, kesempatan berikutnya ikut menentukan apakah keputusan itu dapat diterima. |
+
+**Respons saya terhadap masukannya:**
+
+1. Saya tidak lagi menyebut opsi 2 sebagai pilihan yang pasti ditolak pihak terdampak.
+2. Opsi 2 perlu disertai rencana membahas kembali makan bersama pada tahun berikutnya. Saat itu kami tidak mencatat rencana seperti ini.
+3. Opsi 4 tetap diperlukan. Pilihan akhirnya bisa sama, tetapi pihak terdampak ikut didengar sebelum keputusan dibuat.
+
+**Batas:** Kedua percakapan berasal dari satu orang setelah acara lama berlalu. Ia menjawab setelah mengetahui hasilnya dan ia adalah teman saya, sehingga jawabannya bisa dipengaruhi kedua hal itu. Pendapatnya tidak mewakili seluruh siswa non-Muslim dan tidak membuktikan bahwa proses kami sudah adil. Pertanyaan tentang opsi yang membuat tidak nyaman tidak terjawab pada bagian chat yang terlihat.
+
+## Safeguard dan review plan
+
+Rencana ini disusun saat refleksi untuk situasi serupa. Langkah-langkahnya belum dijalankan.
+
+| Langkah | Penanggung jawab | Waktu | Tanda berhasil |
+|---|---|---|---|
+| Mengundang beberapa siswa terdampak secara sukarela, dengan pilihan menjawab secara anonim | Ketua pelaksana, dengan izin sekolah | Sebelum rapat internal | Ada lebih dari satu pandangan, termasuk yang berbeda |
+| Membacakan rangkuman kepada mereka sebelum dibawa ke sekolah | Ketua pelaksana | Sebelum rapat dengan sekolah | Mereka membenarkan atau mengoreksi rangkuman |
+| Menjelaskan keputusan langsung kepada semua siswa terdampak | Wakil kepala sekolah dan pembina | Sebelum acara | Penjelasan tidak dibebankan kepada siswa yang terdampak |
+| Menanyakan kembali dampaknya | Ketua pelaksana | Setelah acara | Tanggapan mereka masuk ke evaluasi dan mendapat jawaban |
+| Membahas lagi makan bersama seluruh siswa | Panitia baru, pembina, dan wakil kepala sekolah | Sebelum persiapan tahun berikutnya | Ada keputusan baru berdasarkan kondisi saat itu, bukan otomatis mengulang larangan |
+
+*Trade-off*-nya, proses ini membutuhkan waktu lebih lama dan bisa membuat siswa merasa harus mewakili kelompoknya. Karena itu, partisipasi perlu sukarela dan pendapat dicatat sebagai pendapat pribadi.
 
 ## Evidence dan kontribusi saya
 
@@ -75,33 +130,41 @@ Kontribusi saya adalah memimpin rapat internal Rohis, membawa hasilnya ke pertem
 
 | Elemen | Bukti dan analisis |
 |---|---|
-| Person & character | Saya membawa suara panitia berdasarkan rapat yang saya pimpin. Untuk siswa non-Muslim, saya hanya bisa menjelaskan dampak keputusan yang terlihat. Saya tidak mengetahui pendapat pribadi mereka. |
+| Person & character | Saya membawa suara panitia berdasarkan rapat yang saya pimpin. Untuk siswa non-Muslim, saya memakai jawaban satu anggota Rohkatris tanpa menjadikannya suara seluruh kelompok. |
 | Objective & state | Tujuan awal kami adalah mempertahankan makan bersama seluruh siswa. Setelah izin tidak diberikan, saya dan panitia perlu menentukan bentuk acara yang masih bisa dijalankan. |
 | Repertoire & language | Rapat internal membantu saya membawa usulan yang jelas ke pihak sekolah. Keterbatasannya, pembicaraan langsung berpusat pada usulan panitia dan batas izin sekolah. |
 | Response & adaptation | Setelah pihak sekolah mempertahankan keputusannya, panitia menyesuaikan peserta, RAB, dan *rundown*. Kami juga meminta pihak sekolah ikut menjelaskan perubahan tersebut. |
 | Agreement/action | Keputusan akhirnya cukup jelas untuk dilaksanakan. Evaluasi setelah acara menunjukkan bahwa keberatan panitia mengenai keterlibatan seluruh siswa masih ada. |
-| Relationship outcome | Panitia dan sekolah tetap dapat bekerja sama sampai acara terlaksana. Saya belum memiliki tanggapan langsung dari siswa non-Muslim untuk menilai bagaimana keputusan itu memengaruhi hubungan mereka dengan panitia. |
+| Relationship outcome | Panitia dan sekolah tetap dapat bekerja sama sampai acara terlaksana. Satu anggota Rohkatris ingin ikut, tetapi mendahulukan suasana yang tidak tegang. Saya belum mengetahui dampaknya bagi siswa non-Muslim lain. |
 
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima.** Dalam evaluasi setelah acara, persoalan ini hanya dibahas singkat. Kami tetap menyayangkan bahwa kegiatan makan bersama tidak dapat melibatkan seluruh siswa. Evaluasi itu memberi gambaran tentang tanggapan dari forum yang saya pimpin. Saya belum memiliki masukan langsung dari siswa non-Muslim sebagai pihak yang terdampak.
+**Feedback yang diterima.** Dalam evaluasi setelah acara, persoalan ini hanya dibahas singkat. Kami tetap menyayangkan bahwa kegiatan makan bersama tidak dapat melibatkan seluruh siswa. Evaluasi itu memberi gambaran tentang tanggapan dari forum yang saya pimpin. Masukan langsung dari pihak terdampak baru saya peroleh melalui konfirmasi susulan, bukan saat evaluasi.
 
-**Adaptasi yang dilakukan.** Saat persiapan, kami menyesuaikan anggaran dan susunan acara setelah mendapat keputusan sekolah. Setelah pelaksanaan, saya memimpin evaluasi. Dari pembahasan yang saya ingat, saya belum bisa menyebut ada perubahan lanjutan terkait persoalan ini.
+**Adaptasi yang dilakukan.** Saat persiapan, kami menyesuaikan anggaran dan susunan acara setelah mendapat keputusan sekolah. Setelah pelaksanaan, saya memimpin evaluasi. Dari pembahasan yang saya ingat, saya belum bisa menyebut ada perubahan lanjutan terkait persoalan ini. Jawaban anggota Rohkatris kemudian saya gunakan untuk menyusun safeguard dan review plan di atas.
 
 **Latihan berikutnya.** Jika kembali memimpin rapat serupa, saya ingin menambahkan satu pertanyaan sebelum keputusan ditutup, yaitu “Siapa yang terdampak oleh keputusan ini dan belum kita dengar?” Kalau memungkinkan, saya ingin menyepakati siapa yang akan meminta masukan mereka dan kapan masukan itu dibahas kembali.
+
+**Replay (latihan, bukan percakapan asli):**
+
+> "Sebelum kami membawa usulan ke sekolah, saya ingin mendengar pendapat pribadimu, bukan mewakili semua teman. Apa yang kamu harapkan dari acara ini, dan apa yang membuatmu tidak nyaman? Kamu boleh tidak menjawab. Nanti saya bacakan dulu rangkumannya supaya kamu bisa mengoreksi."
+
+## Penggunaan AI
+
+AI membantu menyusun revisi halaman ini, termasuk safeguard, replay, dan pertanyaan tentang lima opsi. Saya sendiri yang mengirim pertanyaan, dan jawabannya disalin dari chat asli. Jalannya rapat berasal dari ingatan saya.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Dasar penilaian |
 |---|---:|---|
-| Person & Character | 3/4 | Saya dapat membedakan peran, wewenang, dan dampak pada tiap pihak. Pandangan siswa non-Muslim belum tergali secara langsung. |
+| Person & Character | 4/4 | Saya dapat membedakan peran, wewenang, dan dampak pada tiap pihak. Suara satu pihak terdampak didengar tanpa dianggap mewakili semuanya, dan perubahan peran anggota Rohkatris dikenali. |
 | Objective & State | 3/4 | Tujuan awal dan perubahannya terlihat dari rapat internal, pertemuan dengan sekolah, dan keputusan pelaksanaan. |
-| Repertoire, Language & AI | 3/4 | Saya menggunakan dua forum untuk membawa aspirasi panitia. Pilihan yang dibahas saat kejadian masih terbatas pada dua opsi. |
-| Response & Adaptation | 3/4 | Penolakan izin diikuti penyesuaian anggaran dan *rundown*. Evaluasi dilakukan, meskipun persoalan keterlibatan siswa hanya dibahas singkat. |
-| Agreement, Action & Relationship | 3/4 | Acara terlaksana dan keberatan panitia dapat dijelaskan. Pelaksanaan penjelasan kepada siswa terdampak serta tanggapan mereka belum terkonfirmasi. |
+| Repertoire, Language & AI | 3/4 | Saya menggunakan dua forum untuk membawa aspirasi panitia. Saat kejadian hanya dua opsi yang dibahas. Kelima opsi baru diuji kepada satu pihak terdampak saat refleksi. |
+| Response & Adaptation | 4/4 | Penolakan izin diikuti penyesuaian anggaran dan *rundown*. Jawaban anggota Rohkatris membantah dugaan saya dan mengubah rencana tindak lanjut, meskipun masukannya terlambat. |
+| Agreement, Action & Relationship | 3/4 | Acara terlaksana dan keberatan panitia dapat dijelaskan. Penjelasan dikonfirmasi oleh satu penerima. Review plan sudah disusun, tetapi belum dijalankan. |
 
-**Total penilaian diri: 15/20.**
+**Total penilaian diri: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen
