@@ -47,7 +47,7 @@ Ada perbedaan power karena Kating A lebih senior dan wawancara ini bagian dari O
 
 ## Rekonstruksi percakapan
 
-Wawancara tidak direkam. Potongan berikut ditulis berdasarkan ingatan dan catatan saya, sehingga susunan katanya mungkin tidak persis sama.
+Wawancara tidak direkam. Potongan berikut ditulis berdasarkan ingatan dan catatan saya, lalu kutipan Kating A dikonfirmasi olehnya secara tertulis (lihat bagian berikut).
 
 > **Saya:** "Jujur Kak, awal mau wawancara kami sempat ragu dan takut katingnya bakal galak atau senioritas."  
 > **Kating A:** "Santai aja, bro. Kita di kampus itu sama-sama belajar. OSJ itu dibuat bukan buat nakut-nakutin, tapi biar kalian kenal kultur jurusan dan nggak kaget pas masuk labtek."  
@@ -55,6 +55,30 @@ Wawancara tidak direkam. Potongan berikut ditulis berdasarkan ingatan dan catata
 > **Kating A:** "Yup, betul banget. Banyak maba pusing di awal karena kaget sama alur tugas kelompok dan kaku mau nanya ke kating. Padahal kalau mau diajak nongkrong atau diskusi santai, kita terbuka banget."  
 > **Saya:** "Apa yang perlu tetap kita jaga pas interaksi santai kayak gini?"  
 > **Kating A:** "Tetap saling respek aja, tahu batasan waktu kalau mau nanya tugas, dan jangan sungkan buat inisiasi sapa atau ajak ngobrol duluan."
+
+### Kutipan dikonfirmasi Kating A
+
+Pada 18 Desember 2026, saya mengirim ketiga kutipan Kating A di atas kepadanya dan memintanya mengoreksi bagian yang salah.
+
+![Konfirmasi kutipan wawancara oleh Kating A.](evidence-week-05-kutipan.jpg){fig-alt="Saya mengirim tiga kutipan wawancara kepada Kating A. Ia menjawab kurang lebih seperti itu dan sudah benar." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 17.03 | Saya | "Bang, maaf ganggu lagi hehe. Buat tugas KIPP yang tadi, gua nulis ulang beberapa omongan lu pas wwc OSJ dari ingatan gua. Bener ga kurang lebih lu ngomong gini? Kalau ada yang salah, koreksi aja bang: "Santai aja, bro. Kita di kampus itu sama-sama belajar. OSJ itu dibuat bukan buat nakut-nakutin, tapi biar kalian kenal kultur jurusan dan nggak kaget pas masuk labtek." "Banyak maba pusing di awal karena kaget sama alur tugas kelompok dan kaku mau nanya ke kating. Padahal kalau mau diajak nongkrong atau diskusi santai, kita terbuka banget." "Tetap saling respek aja, tahu batasan waktu kalau mau nanya tugas, dan jangan sungkan buat inisiasi sapa atau ajak ngobrol duluan."" |
+| 17.05 | Kating A | "oitt yoi syaa" |
+| 17.05 | Kating A | "kurang lebih kayak gituu uda bener kok" |
+| 17.06 | Kating A | "ini tugas apan dah kok ga kelar2 wkwkwkkw" |
+
+| Kutipan kunci | Sumber yang dapat diperiksa |
+|---|---|
+| "Santai aja, bro ... nggak kaget pas masuk labtek." | Dikonfirmasi Kating A: "kurang lebih kayak gituu uda bener kok" |
+| "Banyak maba pusing di awal ... kita terbuka banget." | Dikonfirmasi Kating A, chat yang sama |
+| "Tetap saling respek aja ... ajak ngobrol duluan." | Dikonfirmasi Kating A, chat yang sama |
+| Problem statement tanpa solusi | Dikonfirmasi Kating A: "basically kayak gitu bener sih" (chat 18 Desember, di bawah) |
+
+Pembuka "Yup, betul banget" adalah jawaban Kating A atas parafrase saya dalam wawancara. Isi kalimat sesudahnya termasuk kutipan kedua yang ia konfirmasi.
 
 ### Ketika narasumber menolak menjawab
 

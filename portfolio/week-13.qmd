@@ -134,9 +134,53 @@ Kata "menolak" dalam jawabannya juga bisa berarti dua hal: menolak larangan atau
 
 > "Rohis belum menentukan apakah kita setuju atau tidak dengan larangan itu."
 
-Penyesuaian ini memperjelas hal yang akan dibahas, tetapi belum diuji lagi.
+### Tes ulang kepada dua kategori pembaca
 
-**Batas tes:** Tes ini hanya melibatkan satu teman, sehingga tidak mewakili siswa non-Muslim, siswa lain, atau orang tua. Pertanyaan tentang kesan pertama tidak dijawab. Ia menyatakan versi perbaikan jelas, tetapi saya tidak memintanya menjelaskan ulang isi pesan.
+Pada 18 Desember 2026, saya mengirim versi yang sudah disesuaikan kepada dua pembaca dari kategori berbeda: **Michael**, teman non-Muslim, dan **Mama**, sebagai orang tua. Keduanya diminta menjelaskan ulang isi pesan dengan kalimat sendiri.
+
+**Pesan yang diuji:**
+
+> "Besok pagi setelah makan kita rapat internal. Pembina melarang siswa non-Muslim ikut makan bersama, dan Rohis belum menentukan apakah kita setuju atau tidak dengan larangan itu. Kita dengar pendapat kalian dulu, lalu hasilnya saya sampaikan ke sekolah karena izin akhirnya ada di sekolah. Tolong jangan diteruskan dulu supaya tidak dikira keputusan final."
+
+![Tes kepada Michael, teman non-Muslim.](evidence-week-13-nonmuslim.jpg){fig-alt="Michael menjelaskan bahwa yang melarang adalah pembina, Rohis belum setuju atau menolak, dan ia merasa campur aduk." width="75%"}
+
+**Salinan teks chat dengan Michael:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 16.18 | Saya | "Eh, bantu tugas KIPP gua bentar dong mike. Anggep aja lu baca pesan ini di grup sekolah: [pesan yang diuji] Coba jelasin pake kalimat lu sendiri: siapa yang ngelarang, Rohis udah setuju atau belum, terus sebagai siswa non-Muslim lu nangkepnya gimana?" |
+| 16.20 | Michael | "yang ngelarang tuh pembina, bukan Rohis." |
+| 16.20 | Michael | "rohis belum setuju atau nolak, mereka masih mau denger pendapat anak-anak dulu besok, terus hasilnya baru disampein ke sekolah soalnya keputusan akhirnya di sekolah." |
+| 16.21 | Michael | "jujur sebagai non-Muslim gua nangkepnya agak campur aduk sih." |
+| 16.22 | Michael | "lumayan lega karena belum final dan Rohis gak langsung nge-iya-in. Cuma tetep kerasa gak enak aja sih, kok hal sesimpel makan bareng aja mesti dibikin larangan sama pembina. jadi kayak masih nunggu nasib aja besok boleh ikut apa nggak." |
+
+![Tes kepada Mama, sebagai orang tua.](evidence-week-13-ortu.jpg){fig-alt="Mama menjelaskan bahwa pesan itu pengumuman rapat, yang melarang adalah pembina, Rohis belum memutuskan, dan pesan diminta tidak disebar agar tidak dikira final." width="75%"}
+
+**Salinan teks chat dengan Mama:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 16.18 | Saya | "Ma, aku lagi ngerjain tugas kuliah. Misalnya Mama baca pesan ini dari grup sekolah anak: [pesan yang diuji] Menurut Mama, isinya apa? Siapa yang melarang, dan Rohis sudah ambil keputusan atau belum?" |
+| 16.20 | Mama | "Oh gitu, kalau Mama/Papa baca sih isinya itu cuma pengumuman buat rapat internal besok pagi bahas aturan makan bersama." |
+| 16.20 | Mama | "Yang melarang siswa non-Muslim ikut itu pembina, bukan dari anak-anak Rohisnya." |
+| 16.21 | Mama | "Kalau Rohis sendiri belum ambil keputusan, mereka belum bilang setuju atau nggak. Masih mau dengar pendapat anggotanya dulu besok, terus nanti baru disampaikan ke pihak sekolah." |
+| 16.22 | Mama | "Soalnya keputusan dan izin akhirnya kan tetap ada di sekolah, makanya diminta jangan disebar dulu biar nggak salah paham dikira udah fix." |
+| 16.23 | Mama | "Cuma ya kalau jadi orang tua baca kayak gitu tetap agak kaget juga sih, kok sampai ada larangan begitu. Untung belum final dan masih dibahas." |
+
+**Perbandingan pemahaman tiga pembaca:**
+
+| Unsur pesan | atus (17 Des, versi awal perbaikan) | Michael (non-Muslim) | Mama (orang tua) |
+|---|---|---|---|
+| Pembuat larangan | Tidak lagi menebak setelah sumbernya disebut | "pembina, bukan Rohis" | "pembina, bukan dari anak-anak Rohisnya" |
+| Sikap Rohis | Jelas | "belum setuju atau nolak" | "belum bilang setuju atau nggak" |
+| Langkah berikutnya | — | Dengar pendapat dulu, lalu disampaikan ke sekolah | Dengar pendapat anggota dulu, lalu disampaikan ke sekolah |
+| Pemegang keputusan akhir | — | "keputusan akhirnya di sekolah" | "keputusan dan izin akhirnya ... di sekolah" |
+| Alasan tidak diteruskan | — | Tidak disebut | "biar nggak salah paham dikira udah fix" |
+| Reaksi | — | "lumayan lega karena belum final", tetapi "kerasa gak enak" | "agak kaget", tetapi "untung belum final" |
+
+Dua pembaca dari kategori berbeda menjelaskan ulang empat unsur inti dengan isi yang sama. Tidak ada yang mengira Rohis pembuat larangan atau mengira keputusannya sudah final. Prediksi salah paham yang dulu terkonfirmasi sebagian pada atus tidak muncul lagi.
+
+Keduanya tetap merasa tidak nyaman, tetapi rasa itu ditujukan pada **isi larangan**, bukan pada cara pesan ditulis. Jawaban Michael menambah satu hal yang tidak terlihat dari Mama: bagi siswa non-Muslim, pesan ini menyisakan penantian, "kayak masih nunggu nasib aja besok boleh ikut apa nggak". Karena itu, pesan untuk siswa non-Muslim perlu menyebut kapan mereka akan diberi kabar, bukan hanya bahwa keputusan belum final.
 
 ## Analisis komunikasi
 
@@ -155,7 +199,7 @@ Penyesuaian ini memperjelas hal yang akan dibahas, tetapi belum diuji lagi.
 
 **Pelajaran dari tes:** Saya terlalu yakin bahwa Rohis akan dikira sebagai pembuat larangan. Masalah yang benar-benar muncul adalah pembaca mengisi sendiri informasi yang tidak ada. Prediksi saya tentang pembaca tetap perlu diuji.
 
-**Latihan berikutnya:** Sebelum mengirim pesan sensitif, saya akan memeriksa tiga hal: siapa yang membuat keputusan, apa yang masih dibahas, dan siapa yang dapat salah paham jika pesan diteruskan. Saya juga akan meminta satu orang di luar grup menjelaskan ulang isi pesan dengan kalimatnya sendiri.
+**Latihan berikutnya:** Sebelum mengirim pesan sensitif, saya akan memeriksa tiga hal: siapa yang membuat keputusan, apa yang masih dibahas, dan siapa yang dapat salah paham jika pesan diteruskan. Saya juga akan meminta minimal dua orang dari kategori berbeda menjelaskan ulang isi pesan dengan kalimatnya sendiri, seperti tes kepada Michael dan Mama.
 
 ## Penggunaan AI
 
@@ -168,7 +212,7 @@ Pengumuman asli di grup panitia ditulis sebelum revisi ini dan tidak diubah. Saa
 | Person & Character | 4/4 | Peran dan batas authority dijelaskan, serta pembaca dibedakan berdasarkan konteks dan dampaknya. |
 | Objective & State | 3/4 | Pesan membedakan persoalan yang sudah diketahui dari sikap Rohis yang belum ditentukan. |
 | Repertoire, Language & AI | 3/4 | Artefak asli diperbaiki tanpa mengubah core meaning. Penggunaan AI dijelaskan dan prediksinya diuji kepada pembaca. |
-| Response & Adaptation | 4/4 | Prediksi diuji kepada pembaca. Satu prediksi terbantah, satu terkonfirmasi sebagian, dan pesan disesuaikan dari jawabannya. |
+| Response & Adaptation | 4/4 | Prediksi diuji kepada atus, pesan disesuaikan, lalu versi baru diuji ulang kepada Michael dan Mama. Keduanya menjelaskan ulang isi pesan secara konsisten. |
 | Agreement, Action & Relationship | 3/4 | Pengumuman berlanjut ke sikap bersama dan penyampaian pendapat kepada sekolah. |
 
 **Total penilaian diri: 17/20 — Lanjut.**
