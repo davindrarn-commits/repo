@@ -65,6 +65,35 @@ Respons ini menjadi signal **Desire** karena dosen tidak lagi sekadar menanyakan
 
 Saya kemudian mengusulkan penggunaan RFID. Dalam alur yang direvisi, mahasiswa datang ke kelas dan melakukan tap kartu pada reader RFID. Setelah tap berhasil, nama mahasiswa baru muncul sebagai pilihan presensi di website. Mahasiswa kemudian melanjutkan tahap selfie. Kelompok kami tidak berhenti pada ide, tetapi benar-benar membuat prototype perangkat keras tersebut.
 
+### Kutipan langsung dosen
+
+Setelah asistensi itu, saya mengirim pesan untuk memastikan bahwa kelompok menangkap keinginan dosen dengan benar, sekaligus meminta persetujuan atas rencana RFID.
+
+![Chat konfirmasi rencana RFID dengan dosen PRD.](evidence-week-07-dosen.jpg){fig-alt="Saya menyampaikan rencana RFID untuk menghindari manipulasi GPS dan selfie sesuai asistensi terakhir. Dosen menjawab boleh banget, bertanya apakah seperti tap kartu saat masuk parkiran, lalu menulis ok lanjut." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 13.21 | Saya | "Selamat siang pak, perkenalkan saya Davindra Rasya Nugroho dengan NIM 18225075 kelompok 8 kelas K1. Izin mengonfirmasi kelompok kami berencana untuk menggunakan validasi RFID untuk menghindari manipulasi GPS dan selfie sesuai dengan asistensi terakhir kami pak. Terimakasih sebelumnya🙏🏻" |
+| 15.11 | Dosen | "selamat siang" |
+| 15.12 | Dosen | "oh ya boleh banget, jadi rencana nya seperti tap kartu saat masuk parkiran?" |
+| 15.20 | Saya | "betul pak" |
+| 15.20 | Saya | "nanti nama nya akan muncul di website kami" |
+| 16.01 | Dosen | "ok lanjut" |
+| 16.10 | Saya | "baik pak terimakasih, untuk modul-modul yang dibutuhkan kira-kira apa saja ya pak?" (pesan terpotong di gambar) |
+
+**Bagaimana respons dosen diolah:**
+
+| Respons dosen | Yang kami tangkap | Tindakan kelompok |
+|---|---|---|
+| Pesan saya menyebut "menghindari manipulasi GPS dan selfie sesuai dengan asistensi terakhir", dan dosen tidak mengoreksinya | Concern dosen memang manipulasi GPS dan *selfie* | Gap pada tabel *current* dan *desired state* dirumuskan dari concern ini |
+| "oh ya boleh banget" | RFID sesuai dengan *desired state* dosen | Kelompok mulai menyiapkan perangkat |
+| "jadi rencana nya seperti tap kartu saat masuk parkiran?" | Dosen membayangkan tap kartu fisik, seperti di gerbang parkir | Saya mengonfirmasi "betul pak" dan menambahkan bagian yang belum ia sebut: "nanti nama nya akan muncul di website kami" |
+| "ok lanjut" | Persetujuan untuk melanjutkan | Saya langsung bertanya modul yang dibutuhkan (16.10), lalu kelompok membeli komponen dan merakit alat |
+
+Kutipan "tap kartu saat masuk parkiran" adalah rumusan *desired state* dari dosen sendiri: ada perangkat fisik yang harus disentuh sebelum seseorang tercatat masuk. Kutipan ini menjadi dasar evidence threshold "kartu dapat dibaca perangkat RFID" yang diuji dalam video di bawah.
+
 Adaptasi ini bersifat substantif karena masukan dosen mengubah arsitektur solusi dari verifikasi yang sepenuhnya berbasis website menjadi gabungan hardware dan website. Kami tidak lagi menyatakan bahwa GPS dan selfie saja cukup untuk mencapai desired state dosen.
 
 ## Risk dan evidence
@@ -122,7 +151,7 @@ Kontribusi saya adalah mengusulkan penggunaan RFID, mengerjakan interface websit
 
 **Adaptation/replay:** Saya mengusulkan RFID dan kelompok mengubah alur presensi. Mahasiswa perlu melakukan tap kartu di kelas sebelum namanya muncul sebagai pilihan pada website dan dapat melanjutkan verifikasi selfie.
 
-**Persetujuan dosen:** Sebelum alat dibuat, saya mengonfirmasi rencana RFID lewat chat. Dosen menjawab "oh ya boleh banget, jadi rencana nya seperti tap kartu saat masuk parkiran?" lalu "ok lanjut". Chat lengkapnya ada di [Week 7](week-07.qmd).
+**Persetujuan dosen:** Dosen menyetujui rencana RFID secara tertulis: "oh ya boleh banget" dan "ok lanjut" (lihat bagian Kutipan langsung dosen).
 
 **Next practice:** Pada asistensi berikutnya, saya akan menanyakan evidence threshold secara eksplisit, lalu membawa video uji seperti di atas sebagai buktinya.
 
