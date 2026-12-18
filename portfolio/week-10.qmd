@@ -2,7 +2,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Selesai"
-self_score: "17/20"
+self_score: "18/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -42,24 +42,73 @@ Kelompok kami sudah memiliki keinginan untuk menambahkan perangkat fisik di kela
 | Prototype beberapa kali gagal bekerja | Seluruh kelompok | Memeriksa ulang rangkaian dan coding sampai prototype dapat berjalan |
 | Interface dan hardware perlu menjadi satu alur presensi | Saya pada interface dan bantuan coding; kelompok pada integrasi prototype | Mengembangkan alur agar perangkat RFID mendukung proses pada website |
 
+### Barrier per dimensi dan pengaruhnya pada keputusan
+
+Saat proyek berjalan, barrier dibahas secara lisan dan dalam chat. Tabel berikut menyusunnya per dimensi dari bukti yang ada.
+
+| Dimensi | Barrier | Bukti | Pengaruh pada keputusan kelompok |
+|---|---|---|---|
+| **Pengetahuan** | Belum ada yang pernah membangun prototype RFID atau memakai Wokwi | Kondisi awal kelompok | Simulasi, perakitan, dan pengujian dikerjakan bersama di kelas, bukan dibebankan ke satu orang |
+| **Waktu** | Deadline proyek 25 Mei 2026; prototype beberapa kali gagal | Uji tap kartu baru berhasil direkam 22 Mei 2026, tiga hari sebelum deadline ([Week 9](week-09.qmd)) | Kelompok memilih mengganti modul daripada terus memeriksa modul yang sama, karena pemeriksaan berulang memakan waktu yang tersisa sedikit |
+| **Uang** | Modul pengganti berarti pembelian kedua | "atas nama gua udh bayar juga" (Anggota B, 10.20) | Karena uangnya milik Anggota B, penggantian ditanyakan ke kelompok dulu, bukan langsung dibeli oleh saya |
+| **Risiko** | Modul yang saya jatuhkan mungkin rusak, tetapi belum pasti | Pembahasan lisan di kelas | Risiko membeli modul yang ternyata tidak perlu diterima, karena risiko terus gagal sebelum deadline lebih besar |
+| **Perubahan** | Solusi berubah dari website saja (GPS dan *selfie*) menjadi website ditambah perangkat fisik | Chat pembagian tugas awal hanya membagi validasi koordinat, interface, coding, dan database | Bagian hardware tidak punya owner di pembagian awal, sehingga perakitan dan pengujian dikerjakan bersama |
+| **Authority** | Dosen memegang arah solusi; Anggota B memegang uang pembelian | Dosen: "ok lanjut" ([Week 7](week-07.qmd)); Anggota B membayar | RFID baru dikerjakan setelah dosen menyetujuinya, dan modul baru diambil setelah pembayar mengonfirmasi |
+| **Sumber daya** | Modul hanya tersedia di toko, dan toko perlu dihubungi dulu | "kabarin ya sya jalan jam brp biar bisa gua chat tokonya" | Pengambilan dijadwalkan dengan dependency: Anggota B menghubungi toko, saya mengabari saat berangkat |
+
+Pemetaan ini menjelaskan mengapa negosiasi penggantian modul berjalan dengan urutan tertentu: konfirmasi keputusan ke kelompok (uang dan authority), pilih ganti daripada periksa ulang (waktu dan risiko), lalu atur siapa menghubungi toko dan kapan saya berangkat (sumber daya).
+
 Authority dalam pengalaman ini bersifat terbagi. Saya bertanggung jawab mengambil komponen, tetapi biayanya ditanggung Anggota B. Karena itu, penggantian modul diputuskan bersama kelompok sebelum saya mengambilnya. Dosen memberikan desired outcome dan menyetujui rencana RFID sebelum alat dibuat, tetapi tidak menjalankan proses perakitan.
 
 ## Options dan trade-off
 
 Ketika RFID-RC522 pertama tidak dapat digunakan, kami menghadapi dua tindakan yang praktis: terus melakukan pemeriksaan pada komponen yang sama atau menggantinya agar proses pengembangan dapat dilanjutkan. Pemeriksaan ulang tidak membutuhkan pembelian baru, tetapi berisiko menghabiskan lebih banyak waktu pada komponen yang tetap tidak berfungsi. Membeli RFID-RC522 baru menambah biaya dan waktu pengadaan, tetapi memberi kelompok kesempatan melanjutkan perakitan dengan komponen pengganti.
 
-Kami membahasnya langsung di kelas setelah berkali-kali gagal merakit. Kelompok yakin masalahnya ada pada RFID-RC522 karena modul itu sempat saya jatuhkan. Saya menanyakan penggantian kepada kelompok lebih dulu, lalu mengambil modul baru setelah disepakati. Setelah modul diganti, rangkaian langsung berfungsi. Pembahasan penyebabnya berlangsung lisan, sedangkan konfirmasi pembayaran dan pengambilan modul tercatat dalam chat di [Week 15](week-15.qmd).
+Kami membahasnya langsung di kelas setelah berkali-kali gagal merakit. Kelompok yakin masalahnya ada pada RFID-RC522 karena modul itu sempat saya jatuhkan. Saya menanyakan penggantian kepada kelompok lebih dulu, lalu mengambil modul baru setelah disepakati. Setelah modul diganti, rangkaian langsung berfungsi. Pembahasan penyebabnya berlangsung lisan, sedangkan konfirmasi pembayaran dan pengambilan modul tercatat dalam chat di bagian Agreement.
 
 ## Agreement dan pembagian action
 
-Pembagian owner dibuat melalui grup chat kelompok setelah asistensi. Tangkapan layar dan salinan lengkapnya ada di [Week 7](week-07.qmd).
+Pembagian owner dibuat melalui grup chat kelompok setelah asistensi.
+
+![Chat pembagian tugas setelah asistensi.](evidence-week-07-chat.jpg){fig-alt="Chat pembagian tugas. Saya mengambil interface website dan Anggota B mengambil validasi koordinat sesuai asistensi dengan dosen." width="50%"}
+
+**Salinan teks chat pembagian tugas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 16.43 | Anggota A | "gais yuk bagi-bagi tugas abis asistensi tadi, siapa yang mau megang validasi koordinat, interface, codingan website sama database?" |
+| 16.50 | Saya | "gua boleh deh megang interface website" |
+| 16.52 | Anggota B | "gua mau validasi koordinat yaa sesuai asistensi sama bapak tadi" |
+| 16.55 | Anggota C | "kemaren kt jadinya tema website nya gmn ya? gua mau megang interface" |
+| 17.00 | Anggota A | "kayak presensi di SIX kita biasaa" |
+| 17.05 | Anggota C | "eh udah rasya ya" |
+
+"Rasya" adalah saya.
+
+![Chat konfirmasi pembelian dan pengambilan modul RFID pengganti.](evidence-week-15-chat.jpg){fig-alt="Chat grup PRD. Saya memastikan modul RFID baru jadi dibeli, dan Anggota B menjawab bahwa toko sudah dihubungi dan modul sudah dibayar." width="50%"}
+
+**Salinan teks chat modul pengganti:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 09.59 | Saya | "gais" |
+| 09.59 | Saya | "ini jadi beli modul rfid yg baru kan?" |
+| 10.03 | Anggota B | "jadi sya gua udh chat toko nya" |
+| 10.05 | Saya | "okee atas nama siapa?" |
+| 10.06 | Saya | "uda bayar kan ya?" |
+| 10.20 | Anggota B | "atas nama gua udh bayar juga" |
+| 10.20 | Anggota B | "kabarin ya sya jalan jam brp biar bisa gua chat tokonya" |
+| 10.22 | Saya | "okk palingan jam 11an si mumpung gua lagi diluar" |
+| 10.22 | Anggota B | "okok ntar kabarin lg aja ya sya kalo udah otw" |
+
+"Sya" adalah panggilan saya.
 
 | Bagian | Owner | Bukti tertulis |
 |---|---|---|
 | Interface website | Saya | Chat pukul 16.50: "gua boleh deh megang interface website" |
 | Validasi koordinat | Anggota B | Chat pukul 16.52: "gua mau validasi koordinat yaa sesuai asistensi sama bapak tadi" |
 | Database | Anggota A dan seorang anggota lain | Pesan Anggota A sesudahnya, terlihat sebagian di bagian bawah tangkapan layar |
-| Pembayaran komponen | Anggota B | Chat pukul 10.20: "atas nama gua udh bayar juga" ([Week 15](week-15.qmd)) |
+| Pembayaran komponen | Anggota B | Chat pukul 10.20: "atas nama gua udh bayar juga" |
 | Pengambilan modul RFID | Saya | Chat pukul 10.22: "okk palingan jam 11an si mumpung gua lagi diluar" |
 
 Chat pengambilan modul juga menunjukkan cara kelompok menyepakati action dengan waktu yang jelas:
@@ -127,19 +176,19 @@ Kontribusi saya adalah mengambil komponen dan modul RFID-RC522 pengganti di toko
 
 ## Penggunaan AI
 
-AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya tetap diuji pada rangkaian nyata. Revisi halaman ini juga dibantu AI berdasarkan ingatan saya serta chat kelompok di Week 7 dan Week 15.
+AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya tetap diuji pada rangkaian nyata. Revisi halaman ini, termasuk penyusunan tabel barrier per dimensi, dibantu AI berdasarkan ingatan saya serta chat kelompok yang dilampirkan di halaman ini.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 3 | Responsibility saya pada pengadaan, interface, dan bantuan coding dapat diidentifikasi |
-| Objective & State | 3 | Desire–action gap dan barrier pengalaman serta komponen dijelaskan |
+| Objective & State | 4 | Desire–action gap dijelaskan, dan barrier dipetakan per dimensi (pengetahuan, waktu, uang, risiko, perubahan, authority, sumber daya) beserta pengaruhnya pada keputusan |
 | Repertoire, Language & AI | 3 | Grup chat, pembahasan di kelas, simulasi, dan pengujian dipakai sesuai kebutuhan. Penggunaan AI dijelaskan |
 | Response & Adaptation | 4 | RFID-RC522 yang gagal diganti dan prototype diperbaiki melalui percobaan berulang |
 | Agreement, Action & Relationship | 4 | Owner tiap bagian tercatat di chat. Penggantian modul mengelola trade-off, authority (siapa membayar dan siapa mengambil), waktu, checkpoint, dan perbaikan setelah modul rusak |
 
-**Total: 17/20 — Lanjut.**
+**Total: 18/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

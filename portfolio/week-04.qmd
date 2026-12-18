@@ -36,7 +36,7 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
 ## Evidence understanding
 
-Pemahaman diperiksa dua kali: pertama dari respons Sisi di grup chat tim saat pengumuman keluar, lalu dari uji pemahaman versi *friend* kepada Sisi.
+Pemahaman diperiksa tiga kali: dari respons Sisi di grup chat tim saat pengumuman keluar, dari uji pemahaman versi *friend* kepada Sisi, dan dari uji pemahaman versi *technical peer* kepada Theo.
 
 **Artefak Respons Target (Screenshot Chat Group):**
 
@@ -84,6 +84,41 @@ Pada 18 Desember 2026, saya mengirim versi *friend* kepada Sisi dan memintanya m
 | Pilihan tindakan | "review atau revisi ... lg ga atau submit aja sekarang" | Tepat. Sisi juga menambahkan kata "revisi", sama dengan kesimpulannya di grup |
 | Bagian yang membingungkan | Tidak ada yang disebut. Reaksi "hahh, apaan ni" muncul karena permintaan tugasnya mendadak, bukan karena isi pesan | Versi *friend* tidak perlu diubah |
 
+### Uji pemahaman versi technical peer
+
+Pada 18 Desember 2026, saya mengirim versi *technical peer* kepada Theo, anggota tim ketiga, dan memintanya menjelaskan ulang tenggat, berkas, dan tindakan yang perlu dilakukan.
+
+![Uji pemahaman versi technical peer kepada Theo.](evidence-week-04-theo.jpg){fig-alt="Saya mengirim versi technical peer kepada Theo. Theo menjelaskan ulang tenggat 19 Agustus 23.59, berkas deck dan voice note, dan tindakan hold lalu review sebelum upload, serta menafsirkan refinement sebagai revisi kecil." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 16.50 | Saya | "Theo, bantu tugas KIPP gua bentar dong. Anggep aja ini chat gua ke lu soal CompFest kemarin: "Update submission CompFest: deadline di-extend ke 19 Agustus 23.59 WIB. Berkas deck & audio track voice note bisa kita hold dulu buat refinement/review ulang alur slide sebelum final upload." Coba jelasin ulang pake kalimat lu sendiri: deadline-nya kapan, berkas apa aja, dan kita harus ngapain? Ada istilah yang bikin bingung ga?" |
+| 16.52 | Theo | "Oalah, jadi intinya deadline-nya diundur ke 19 Agustus jam 23.59 WIB ya." |
+| 16.52 | Theo | "Berkas yang mau disubmit itu deck sama audio voice note." |
+| 16.53 | Theo | "Kita hold dulu, jangan langsung upload mending direview atau dipoles ulang dulu alur slidenya baru nanti final upload." |
+| 16.53 | Theo | "Istilahnya aman semua kok, nggak ada yang bikin bingung. Paling itu aja, "refinement" ya maksudnya revisi/rapiin dikit gitu kan." |
+
+**Perbandingan dengan core meaning:**
+
+| Komponen fakta kunci | Penjelasan ulang Theo | Hasil |
+|---|---|---|
+| Tenggat | "diundur ke 19 Agustus jam 23.59 WIB" | Tepat |
+| Berkas | "deck sama audio voice note" | Tepat |
+| Opsi tindakan | "Kita hold dulu, jangan langsung upload mending direview" | **Bergeser.** Core meaning menyebut revisi sebagai pilihan, sedangkan Theo menangkapnya sebagai anjuran untuk tidak langsung upload |
+| Istilah teknis | "refinement" ditafsirkan sebagai "revisi/rapiin dikit gitu kan" | Tepat, tetapi Theo masih menutupnya dengan pertanyaan |
+
+**Adaptasi setelah tes:** Kata "bisa kita *hold* dulu" ternyata terbaca sebagai saran untuk menunda, bukan salah satu dari dua pilihan. Sisi menangkap pilihan itu karena versi *friend* menyebut keduanya secara eksplisit, yaitu *review* dulu atau langsung *submit*. Versi *technical peer* saya revisi dengan cara yang sama, dan "*refinement*" diganti dengan istilah yang tidak perlu ditebak:
+
+> "Update submission CompFest: *deadline* di-extend ke 19 Agustus 23.59 WIB. Opsi 1: *deck* & *voice note* kita *hold* dulu buat revisi kecil alur slide, lalu *final upload* sebelum tenggat. Opsi 2: langsung *upload* sekarang kalau udah oke. Pilih yang mana?"
+
+| Perubahan | Alasan dari tes |
+|---|---|
+| Menulis dua opsi secara eksplisit | Theo membaca "bisa *hold* dulu" sebagai anjuran tunggal |
+| "*refinement*" diganti "revisi kecil" | Theo menebak artinya dengan nada bertanya |
+| Menutup dengan "Pilih yang mana?" | Meminta keputusan tim, bukan hanya menyampaikan informasi |
+
 ## Analisis dan batas
 
 Variasi bahasa yang digunakan beradaptasi dari gaya percakapan intim antar-rekan tim, arahan kerja fungsional, laporan formal, petunjuk peserta, hingga pengumuman publik. Pemilihan *repertoire* memastikan pesan disampaikan tepat sasaran: rekan tim butuh kejelasan langkah revisi, panitia butuh *status update*, sedangkan publik hanya butuh informasi umum mengenai tenggat baru.
@@ -97,7 +132,7 @@ AI dimanfaatkan untuk memeriksa apakah kelima versi tetap konsisten mempertahank
 | Person & Character | 3 | Lima target audiens dibedakan berdasarkan kebutuhan informasi masing-masing |
 | Objective & State | 3 | *Core meaning* perubahan *deadline* dan kelengkapan berkas konsisten di semua versi |
 | Repertoire, Language & AI | 4 | Menggunakan lima variasi *repertoire* dengan justifikasi adaptasi dan validasi fakta via AI |
-| Response & Adaptation | 4 | Kesimpulan Sisi di grup ("kalo mau revisi gas aja") membentuk versi *friend*, lalu Sisi menjelaskan ulang versi itu dengan tepat |
+| Response & Adaptation | 4 | Dua target menjelaskan ulang dua versi berbeda. Sisi tepat; Theo tepat pada tenggat dan berkas tetapi menggeser opsi tindakan, sehingga versi *technical peer* direvisi |
 | Agreement, Action & Relationship | 3 | Opsi keputusan tim dan alur finalisasi berkas dinyatakan secara transparan |
 
 **Total: 17/20 — Lanjut.**

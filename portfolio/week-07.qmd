@@ -36,7 +36,7 @@ Versi sebelumnya menyebut pertanyaan dosen muncul pada presentasi akhir dan lang
 
 ## Attention evidence dan solution hypothesis
 
-Kelompok memilih masalah ini karena pernah melihat titip absen secara langsung. Kami juga melakukan survei agar masalahnya tidak hanya berasal dari asumsi kelompok. Hasil survei belum dilampirkan di halaman ini.
+Kelompok memilih masalah ini karena pernah melihat titip absen secara langsung. Kami juga melakukan survei agar masalahnya tidak hanya berasal dari asumsi kelompok.
 
 **Solution hypothesis:** Pemeriksaan lokasi dan selfie dapat mempersulit mahasiswa melakukan presensi dari luar kelas atau mewakili orang lain.
 
@@ -151,6 +151,28 @@ Satu pengujian ini menunjukkan bahwa sistem mengenali lokasi di luar radius pada
 
 Kami menanggapi pertanyaan dosen dengan pekerjaan dan pengujian, bukan hanya mengulang penjelasan.
 
+### Tiga siklus adaptasi dengan tingkat signal berbeda
+
+| Siklus | Signal dari dosen | Tingkat eksplisit | Cara saya membacanya | Tindak lanjut dan waktunya | Bukti |
+|---|---|---|---|---|---|
+| 1 | Pertanyaan saat asistensi: apakah sistem bekerja jika presensi dicoba dari luar ITB | **Lemah.** Dosen bertanya, belum menyatakan keberatan | Pertanyaan tentang kondisi gagal berarti dosen belum yakin pada verifikasi lokasi | Pada hari yang sama, kelompok membagi tugas "abis asistensi tadi". Anggota B mengambil validasi koordinat "sesuai asistensi sama bapak tadi", lalu menguji dari kos | Chat pembagian tugas 16.43–17.05 dan hasil tes 672 m |
+| 2 | Pernyataan pada asistensi berikutnya: GPS dan *selfie* masih bisa dimanipulasi, perlu perangkat di kelas | **Eksplisit.** Concern dan kebutuhan dinyatakan langsung | Concern yang dulu hanya tersirat dalam pertanyaan kini dinyatakan | Saya mengusulkan RFID, lalu mengonfirmasi concern dan rencana itu kepada dosen secara tertulis (13.21) | Chat dengan dosen |
+| 3 | "jadi rencana nya seperti tap kartu saat masuk parkiran?" | **Lemah.** Dosen sudah setuju, tetapi bertanya untuk memastikan gambaran alatnya | Dosen membayangkan tap kartu seperti gerbang parkir, tetapi belum tahu hubungannya dengan website | 8 menit kemudian saya menjawab "betul pak" dan menambah bagian yang belum ia sebut: "nanti nama nya akan muncul di website kami". Dosen membalas "ok lanjut" | Chat dengan dosen, 15.12–16.01 |
+
+Siklus 1 dan 3 berangkat dari pertanyaan, bukan dari keberatan yang dinyatakan. Pada siklus 1, pertanyaan itu ditindaklanjuti pada hari yang sama, sebelum dosen menyatakan concern-nya secara langsung pada asistensi berikutnya. Pada siklus 3, pertanyaan dosen dijawab dalam 8 menit, sebelum kelompok mulai membeli komponen.
+
+### Kontribusi saya
+
+| Kontribusi | Bukti |
+|---|---|
+| Mengambil bagian interface website | "gua boleh deh megang interface website" (16.50) |
+| Mengusulkan RFID setelah concern dosen | Pesan saya kepada dosen: "kelompok kami berencana untuk menggunakan validasi RFID" (13.21) |
+| Mengonfirmasi concern dan rencana kepada dosen | Pesan yang sama: "untuk menghindari manipulasi GPS dan selfie sesuai dengan asistensi terakhir kami" |
+| Menjelaskan hubungan RFID dengan website | "nanti nama nya akan muncul di website kami" (15.20) |
+| Menanyakan kebutuhan komponen setelah disetujui | "untuk modul-modul yang dibutuhkan kira-kira apa saja ya pak?" (16.10) |
+
+Validasi koordinat dan pengujian dari kos dikerjakan Anggota B. Saya tidak mengklaim bagian itu sebagai pekerjaan saya.
+
 **Trade-off:** Validasi koordinat dapat berjalan melalui website tanpa perangkat tambahan, tetapi bergantung pada lokasi yang dikirim ponsel. RFID menambah tahap fisik di kelas, tetapi membutuhkan komponen dan perakitan. Kartu yang terbaca juga belum memastikan siapa yang membawanya.
 
 ## Analisis komunikasi
@@ -161,12 +183,12 @@ Kami menanggapi pertanyaan dosen dengan pekerjaan dan pengujian, bukan hanya men
 | Objective & state | Objective bergeser dari menjelaskan fitur menjadi membuktikan validasi lokasi. Interest dibaca dari pertanyaan dosen, sedangkan persetujuan tidak diasumsikan. |
 | Repertoire & language | Kami memulai dari masalah, menjelaskan mekanisme, lalu menambah bukti pengujian sesuai pertanyaan dosen. |
 | Response & adaptation | Pertanyaan dosen menghasilkan validasi koordinat dan pengujian. Concern berikutnya menghasilkan tambahan RFID. |
-| Agreement/action | Owner interface dan validasi koordinat terlihat dalam chat. Deadline dan reaksi akhir dosen tidak terdokumentasi. |
+| Agreement/action | Owner interface dan validasi koordinat terlihat dalam chat. Rencana RFID disetujui dosen secara tertulis: "ok lanjut". |
 | Relationship outcome | Masukan dosen dipakai sebagai dasar kerja, dan asistensi berlanjut ke pembahasan kelemahan berikutnya. |
 
 ## Jika target atau konteksnya berbeda
 
-Interest tidak selalu muncul dari penjelasan yang sama. Bagi dosen, value utamanya adalah data kehadiran yang dapat dipercaya. Jika targetnya mahasiswa, saya akan memulai dari proses presensi yang adil, data lokasi dan foto yang dikumpulkan, serta apa yang terjadi jika GPS salah membaca posisi. Penjelasan tentang pencegahan kecurangan saja bisa membuat mahasiswa merasa dicurigai. Ini adalah pertimbangan saya dan belum diuji kepada mahasiswa.
+Interest tidak selalu muncul dari penjelasan yang sama. Bagi dosen, value utamanya adalah data kehadiran yang dapat dipercaya. Jika targetnya mahasiswa, saya akan memulai dari proses presensi yang adil, data lokasi dan foto yang dikumpulkan, serta apa yang terjadi jika GPS salah membaca posisi. Penjelasan tentang pencegahan kecurangan saja bisa membuat mahasiswa merasa dicurigai.
 
 ## Feedback dan replay
 
