@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-83370a0b36ae711d5a02906806056d40.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -280,7 +280,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
   <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
   <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#desireaction-gap" id="toc-desireaction-gap" class="nav-link" data-scroll-target="#desireaction-gap">Desire–action gap</a></li>
+  <li><a href="#desireaction-gap" id="toc-desireaction-gap" class="nav-link" data-scroll-target="#desireaction-gap">Desire–action gap</a>
+  <ul class="collapse">
+  <li><a href="#barrier-per-dimensi-dan-pengaruhnya-pada-keputusan" id="toc-barrier-per-dimensi-dan-pengaruhnya-pada-keputusan" class="nav-link" data-scroll-target="#barrier-per-dimensi-dan-pengaruhnya-pada-keputusan">Barrier per dimensi dan pengaruhnya pada keputusan</a></li>
+  </ul></li>
   <li><a href="#options-dan-trade-off" id="toc-options-dan-trade-off" class="nav-link" data-scroll-target="#options-dan-trade-off">Options dan trade-off</a></li>
   <li><a href="#agreement-dan-pembagian-action" id="toc-agreement-dan-pembagian-action" class="nav-link" data-scroll-target="#agreement-dan-pembagian-action">Agreement dan pembagian action</a>
   <ul class="collapse">
@@ -403,17 +406,204 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<section id="barrier-per-dimensi-dan-pengaruhnya-pada-keputusan" class="level3">
+<h3 class="anchored" data-anchor-id="barrier-per-dimensi-dan-pengaruhnya-pada-keputusan">Barrier per dimensi dan pengaruhnya pada keputusan</h3>
+<p>Saat proyek berjalan, barrier dibahas secara lisan dan dalam chat. Tabel berikut menyusunnya per dimensi dari bukti yang ada.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Dimensi</th>
+<th>Barrier</th>
+<th>Bukti</th>
+<th>Pengaruh pada keputusan kelompok</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Pengetahuan</strong></td>
+<td>Belum ada yang pernah membangun prototype RFID atau memakai Wokwi</td>
+<td>Kondisi awal kelompok</td>
+<td>Simulasi, perakitan, dan pengujian dikerjakan bersama di kelas, bukan dibebankan ke satu orang</td>
+</tr>
+<tr class="even">
+<td><strong>Waktu</strong></td>
+<td>Deadline proyek 25 Mei 2026; prototype beberapa kali gagal</td>
+<td>Uji tap kartu baru berhasil direkam 22 Mei 2026, tiga hari sebelum deadline (<a href="../portfolio/week-09.html">Week 9</a>)</td>
+<td>Kelompok memilih mengganti modul daripada terus memeriksa modul yang sama, karena pemeriksaan berulang memakan waktu yang tersisa sedikit</td>
+</tr>
+<tr class="odd">
+<td><strong>Uang</strong></td>
+<td>Modul pengganti berarti pembelian kedua</td>
+<td>“atas nama gua udh bayar juga” (Anggota B, 10.20)</td>
+<td>Karena uangnya milik Anggota B, penggantian ditanyakan ke kelompok dulu, bukan langsung dibeli oleh saya</td>
+</tr>
+<tr class="even">
+<td><strong>Risiko</strong></td>
+<td>Modul yang saya jatuhkan mungkin rusak, tetapi belum pasti</td>
+<td>Pembahasan lisan di kelas</td>
+<td>Risiko membeli modul yang ternyata tidak perlu diterima, karena risiko terus gagal sebelum deadline lebih besar</td>
+</tr>
+<tr class="odd">
+<td><strong>Perubahan</strong></td>
+<td>Solusi berubah dari website saja (GPS dan <em>selfie</em>) menjadi website ditambah perangkat fisik</td>
+<td>Chat pembagian tugas awal hanya membagi validasi koordinat, interface, coding, dan database</td>
+<td>Bagian hardware tidak punya owner di pembagian awal, sehingga perakitan dan pengujian dikerjakan bersama</td>
+</tr>
+<tr class="even">
+<td><strong>Authority</strong></td>
+<td>Dosen memegang arah solusi; Anggota B memegang uang pembelian</td>
+<td>Dosen: “ok lanjut” (<a href="../portfolio/week-07.html">Week 7</a>); Anggota B membayar</td>
+<td>RFID baru dikerjakan setelah dosen menyetujuinya, dan modul baru diambil setelah pembayar mengonfirmasi</td>
+</tr>
+<tr class="odd">
+<td><strong>Sumber daya</strong></td>
+<td>Modul hanya tersedia di toko, dan toko perlu dihubungi dulu</td>
+<td>“kabarin ya sya jalan jam brp biar bisa gua chat tokonya”</td>
+<td>Pengambilan dijadwalkan dengan dependency: Anggota B menghubungi toko, saya mengabari saat berangkat</td>
+</tr>
+</tbody>
+</table>
+<p>Pemetaan ini menjelaskan mengapa negosiasi penggantian modul berjalan dengan urutan tertentu: konfirmasi keputusan ke kelompok (uang dan authority), pilih ganti daripada periksa ulang (waktu dan risiko), lalu atur siapa menghubungi toko dan kapan saya berangkat (sumber daya).</p>
 <p>Authority dalam pengalaman ini bersifat terbagi. Saya bertanggung jawab mengambil komponen, tetapi biayanya ditanggung Anggota B. Karena itu, penggantian modul diputuskan bersama kelompok sebelum saya mengambilnya. Dosen memberikan desired outcome dan menyetujui rencana RFID sebelum alat dibuat, tetapi tidak menjalankan proses perakitan.</p>
+</section>
 </section>
 <section id="options-dan-trade-off" class="level2">
 <h2 class="anchored" data-anchor-id="options-dan-trade-off">Options dan trade-off</h2>
 <p>Ketika RFID-RC522 pertama tidak dapat digunakan, kami menghadapi dua tindakan yang praktis: terus melakukan pemeriksaan pada komponen yang sama atau menggantinya agar proses pengembangan dapat dilanjutkan. Pemeriksaan ulang tidak membutuhkan pembelian baru, tetapi berisiko menghabiskan lebih banyak waktu pada komponen yang tetap tidak berfungsi. Membeli RFID-RC522 baru menambah biaya dan waktu pengadaan, tetapi memberi kelompok kesempatan melanjutkan perakitan dengan komponen pengganti.</p>
-<p>Kami membahasnya langsung di kelas setelah berkali-kali gagal merakit. Kelompok yakin masalahnya ada pada RFID-RC522 karena modul itu sempat saya jatuhkan. Saya menanyakan penggantian kepada kelompok lebih dulu, lalu mengambil modul baru setelah disepakati. Setelah modul diganti, rangkaian langsung berfungsi. Pembahasan penyebabnya berlangsung lisan, sedangkan konfirmasi pembayaran dan pengambilan modul tercatat dalam chat di <a href="../portfolio/week-15.html">Week 15</a>.</p>
+<p>Kami membahasnya langsung di kelas setelah berkali-kali gagal merakit. Kelompok yakin masalahnya ada pada RFID-RC522 karena modul itu sempat saya jatuhkan. Saya menanyakan penggantian kepada kelompok lebih dulu, lalu mengambil modul baru setelah disepakati. Setelah modul diganti, rangkaian langsung berfungsi. Pembahasan penyebabnya berlangsung lisan, sedangkan konfirmasi pembayaran dan pengambilan modul tercatat dalam chat di bagian Agreement.</p>
 </section>
 <section id="agreement-dan-pembagian-action" class="level2">
 <h2 class="anchored" data-anchor-id="agreement-dan-pembagian-action">Agreement dan pembagian action</h2>
-<p>Pembagian owner dibuat melalui grup chat kelompok setelah asistensi. Tangkapan layar dan salinan lengkapnya ada di <a href="../portfolio/week-07.html">Week 7</a>.</p>
+<p>Pembagian owner dibuat melalui grup chat kelompok setelah asistensi.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="evidence-week-07-chat.jpg" class="img-fluid figure-img" style="width:50.0%" alt="Chat pembagian tugas. Saya mengambil interface website dan Anggota B mengambil validasi koordinat sesuai asistensi dengan dosen."></p>
+<figcaption>Chat pembagian tugas setelah asistensi.</figcaption>
+</figure>
+</div>
+<p><strong>Salinan teks chat pembagian tugas:</strong></p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Waktu</th>
+<th>Pengirim</th>
+<th>Pesan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>16.43</td>
+<td>Anggota A</td>
+<td>“gais yuk bagi-bagi tugas abis asistensi tadi, siapa yang mau megang validasi koordinat, interface, codingan website sama database?”</td>
+</tr>
+<tr class="even">
+<td>16.50</td>
+<td>Saya</td>
+<td>“gua boleh deh megang interface website”</td>
+</tr>
+<tr class="odd">
+<td>16.52</td>
+<td>Anggota B</td>
+<td>“gua mau validasi koordinat yaa sesuai asistensi sama bapak tadi”</td>
+</tr>
+<tr class="even">
+<td>16.55</td>
+<td>Anggota C</td>
+<td>“kemaren kt jadinya tema website nya gmn ya? gua mau megang interface”</td>
+</tr>
+<tr class="odd">
+<td>17.00</td>
+<td>Anggota A</td>
+<td>“kayak presensi di SIX kita biasaa”</td>
+</tr>
+<tr class="even">
+<td>17.05</td>
+<td>Anggota C</td>
+<td>“eh udah rasya ya”</td>
+</tr>
+</tbody>
+</table>
+<p>“Rasya” adalah saya.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="evidence-week-15-chat.jpg" class="img-fluid figure-img" style="width:50.0%" alt="Chat grup PRD. Saya memastikan modul RFID baru jadi dibeli, dan Anggota B menjawab bahwa toko sudah dihubungi dan modul sudah dibayar."></p>
+<figcaption>Chat konfirmasi pembelian dan pengambilan modul RFID pengganti.</figcaption>
+</figure>
+</div>
+<p><strong>Salinan teks chat modul pengganti:</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Waktu</th>
+<th>Pengirim</th>
+<th>Pesan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>09.59</td>
+<td>Saya</td>
+<td>“gais”</td>
+</tr>
+<tr class="even">
+<td>09.59</td>
+<td>Saya</td>
+<td>“ini jadi beli modul rfid yg baru kan?”</td>
+</tr>
+<tr class="odd">
+<td>10.03</td>
+<td>Anggota B</td>
+<td>“jadi sya gua udh chat toko nya”</td>
+</tr>
+<tr class="even">
+<td>10.05</td>
+<td>Saya</td>
+<td>“okee atas nama siapa?”</td>
+</tr>
+<tr class="odd">
+<td>10.06</td>
+<td>Saya</td>
+<td>“uda bayar kan ya?”</td>
+</tr>
+<tr class="even">
+<td>10.20</td>
+<td>Anggota B</td>
+<td>“atas nama gua udh bayar juga”</td>
+</tr>
+<tr class="odd">
+<td>10.20</td>
+<td>Anggota B</td>
+<td>“kabarin ya sya jalan jam brp biar bisa gua chat tokonya”</td>
+</tr>
+<tr class="even">
+<td>10.22</td>
+<td>Saya</td>
+<td>“okk palingan jam 11an si mumpung gua lagi diluar”</td>
+</tr>
+<tr class="odd">
+<td>10.22</td>
+<td>Anggota B</td>
+<td>“okok ntar kabarin lg aja ya sya kalo udah otw”</td>
+</tr>
+</tbody>
+</table>
+<p>“Sya” adalah panggilan saya.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Bagian</th>
@@ -440,7 +630,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td>Pembayaran komponen</td>
 <td>Anggota B</td>
-<td>Chat pukul 10.20: “atas nama gua udh bayar juga” (<a href="../portfolio/week-15.html">Week 15</a>)</td>
+<td>Chat pukul 10.20: “atas nama gua udh bayar juga”</td>
 </tr>
 <tr class="odd">
 <td>Pengambilan modul RFID</td>
@@ -616,7 +806,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="penggunaan-ai" class="level2">
 <h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya tetap diuji pada rangkaian nyata. Revisi halaman ini juga dibantu AI berdasarkan ingatan saya serta chat kelompok di Week 7 dan Week 15.</p>
+<p>AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya tetap diuji pada rangkaian nyata. Revisi halaman ini, termasuk penyusunan tabel barrier per dimensi, dibantu AI berdasarkan ingatan saya serta chat kelompok yang dilampirkan di halaman ini.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
@@ -641,8 +831,8 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Objective &amp; State</td>
-<td style="text-align: right;">3</td>
-<td>Desire–action gap dan barrier pengalaman serta komponen dijelaskan</td>
+<td style="text-align: right;">4</td>
+<td>Desire–action gap dijelaskan, dan barrier dipetakan per dimensi (pengetahuan, waktu, uang, risiko, perubahan, authority, sumber daya) beserta pengaruhnya pada keputusan</td>
 </tr>
 <tr class="odd">
 <td>Repertoire, Language &amp; AI</td>
@@ -661,7 +851,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p><strong>Total: 17/20 — Lanjut.</strong></p>
+<p><strong>Total: 18/20 — Lanjut.</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
