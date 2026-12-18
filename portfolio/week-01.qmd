@@ -2,7 +2,7 @@
 title: "Character Map"
 week: 1
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Evidence person, personality, character, objective, repertoire, language, action, dan relationship."
 categories: [Fondasi, Person]
@@ -79,15 +79,58 @@ Saya menanggapi keraguan itu dengan meyakinkannya lagi. Respons tersebut membant
 |---|---|---|
 | Damar | Program berjalan dan beban kerja berkurang | Sebagai penanggung jawab, ia berwenang membagi tugas, tetapi pengaruhnya terbatas ketika anggota tidak mendengarkan |
 | Saya | Membantu teman tanpa mengambil alih pekerjaannya | Saya hanya teman sesama Rohis dan tidak berwenang memerintah anggota divisinya |
-| Anggota divisi | Belum saya ketahui karena tidak bertanya langsung kepada mereka | Dapat menerima, menolak, atau tidak menjalankan tugas |
+| Anggota divisi | Ikut menjalankan Ramadhan Cup di tengah kesibukan lain; butuh tahu harus mulai dari mana (lihat bagian berikut) | Dapat menerima, menolak, atau tidak menjalankan tugas |
 
 Ada trade-off antara mempercepat pembagian tugas dan memastikan anggota benar-benar bersedia. Jika saya langsung menghubungi anggota, pekerjaan mungkin bergerak lebih cepat, tetapi posisi Damar sebagai penanggung jawab dapat melemah. Karena itu, keputusan dan pembagian tugas tetap berada pada Damar.
+
+### Menggali state pihak ketiga
+
+Pada 18 Desember 2026, saya menanyakan state anggota divisi dari dua sudut: langsung kepada Athar, salah satu anggota divisi, dan kepada Damar sebagai penanggung jawab.
+
+![Chat dengan Athar, anggota divisi Ramadhan Cup.](evidence-week-01-anggota.jpg){fig-alt="Saya bertanya kepada Athar bagaimana kondisinya sebelum dan sesudah Damar membagi tugas. Athar menjawab ia sibuk sehingga tidak sempat membaca dan berinisiatif, lalu langsung mulai setelah tugas dibagi." width="50%"}
+
+**Salinan teks chat dengan Athar:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 13.29 | Saya | "...soal Ramadhan Cup dulu. Mau nanya bentar: waktu itu sebelum Damar bagi-bagi tugas, lu sendiri gimana? Bingung mau ngapain, sibuk, atau gimana? Terus pas akhirnya dikasih tugas, rasanya gimana?" |
+| 13.31 | Athar | "jujur gua waktu itu ga mulai2 soalnya lagi sibuk sih" |
+| 13.31 | Athar | "jadi nya ga sempet baca2 dan inisiatif gua harus apa" |
+| 13.32 | Athar | "terus abis dibagiin tugas sama damar akhirnya gua langsung mulai" |
+| 13.32 | Athar | "karena udah tau harus mulai darimana" |
+| 13.33 | Saya | "okk thank u tar" |
+
+![Chat dengan Damar.](evidence-week-01-damar.jpg){fig-alt="Saya bertanya kepada Damar kenapa anggota divisi tidak berinisiatif dan apakah ada yang menolak pembagian tugas. Damar menjawab mereka punya banyak kesibukan dan tidak ada yang menolak." width="50%"}
+
+**Salinan teks chat dengan Damar:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 13.29 | Saya | "Mar, gua lagi nulis tugas KIPP soal Ramadhan Cup waktu lu kewalahan itu. Mau nanya: waktu itu menurut lu kenapa anak-anak divisi ga inisiatif nanya tugas? Terus pas lu bagi tugas, ada yang nolak atau keberatan ga?" |
+| 13.30 | Damar | "oitt" |
+| 13.30 | Damar | "kayanya ya" |
+| 13.30 | Damar | "ya nama nya anak pradita punya kesibukan banyak bgt" |
+| 13.31 | Damar | "jadi ya mungkin itu yg bikin mereka ga inisiatif" |
+| 13.31 | Damar | "abis gua bagi pada gada yg nolak sih mungkin karena emg akhirnya mereka tau harus mulai darimana" |
+| 13.31 | Saya | "okk thank u mar" |
+
+**Peta objective dan state setelah digali:**
+
+| Pihak | State sebelum tugas dibagi | State sesudah tugas dibagi | Objective | Sumber |
+|---|---|---|---|---|
+| Damar | Lelah, mengerjakan banyak hal sendiri, ragu anggota akan mau | Beban lebih ringan; tidak ada anggota yang menolak | Program berjalan tanpa ia menanggung semuanya | Percakapan asli dan chat 18 Desember |
+| Athar (anggota divisi) | Sibuk, "ga sempet baca2 dan inisiatif gua harus apa" | "langsung mulai" | Ikut berkontribusi, tetapi butuh arahan yang jelas di tengah kesibukan | Chat dengan Athar |
+| Anggota divisi menurut Damar | Banyak kesibukan sehingga tidak berinisiatif | Tidak ada yang menolak karena "tau harus mulai darimana" | Sama dengan Athar | Chat dengan Damar |
+
+Kedua jawaban saling menguatkan. Dugaan awal Damar bahwa anggota "tidak mendengarkan" ternyata lebih tepat dibaca sebagai **tidak tahu harus mulai dari mana di tengah kesibukan**. Karena itu, pembagian tugas yang jelas menjadi solusi yang tepat, bukan sekadar menambah tekanan.
+
+**Pertanyaan pihak ketiga pada replay:** Jika mengulang, sebelum menyarankan pembagian tugas saya akan bertanya, "Lu udah tanya ke anak divisi, mereka sebenernya kenapa belum mulai?" Jawaban Athar menunjukkan informasi itu bisa didapat dengan satu pertanyaan.
 
 ### Agreement dan batas evidence
 
 Damar setuju membagi beberapa tugas kepada anggota, tetap mengurus pihak eksternal, dan memantau timeline. Setelah itu, ia menyampaikan bahwa bebannya menjadi lebih ringan, dan Ramadhan Cup tetap berjalan.
 
-Kesepakatan saat itu masih umum. Saya tidak memiliki catatan tentang tugas setiap anggota, deadline, atau waktu pengecekan. Saya juga tidak mengetahui apakah semua anggota menjalankan tugasnya dengan baik.
+Kesepakatan saat itu masih umum. Saya tidak memiliki catatan tentang tugas setiap anggota, deadline, atau waktu pengecekan. Menurut Damar, tidak ada anggota yang menolak, dan Athar langsung mulai mengerjakan tugasnya.
 
 ### Replay agreement
 
@@ -117,12 +160,12 @@ Sebagai **HR staff**, saya menggunakan bahasa yang lebih terstruktur dan berorie
 | Dimensi | Skor | Alasan |
 |---|---:|---|
 | Person & Character | 4 | Person, personality, dan character dibedakan, serta batas peran saya sebagai teman dan authority Damar dijelaskan |
-| Objective & State | 3 | State Damar ditelusuri dari lelah, ragu, bersedia mencoba, sampai merasa lebih ringan |
+| Objective & State | 4 | State Damar ditelusuri dari lelah sampai lebih ringan; state dan objective anggota divisi dipetakan dari jawaban Athar dan Damar |
 | Repertoire, Language & AI | 3 | Observasi, pertanyaan, saran, dan dorongan digunakan; language dibandingkan antara sahabat dan HR staff |
 | Response & Adaptation | 3 | Keraguan Damar ditanggapi, lalu kekurangan respons saya diperbaiki dalam replay |
 | Agreement, Action & Relationship | 3 | Pembagian tugas disetujui dan dijalankan, sedangkan owner serta deadline yang tidak tercatat dinyatakan terbuka |
 
-**Total: 16/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 1](../examples/week-01.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.

@@ -2,7 +2,7 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
@@ -88,17 +88,40 @@ Percakapan dengan Kating A tidak mendukung asumsi awal saya bahwa kating akan ga
 | **Constraint** | "Tahu batasan waktu kalau mau nanya tugas" dan tetap saling menghargai | Keterbukaan kating tidak berarti ia selalu tersedia |
 | **Kemungkinan solusi** | Diskusi santai dan inisiatif menyapa lebih dulu | Nongkrong adalah salah satu cara, bukan masalah atau kebutuhan itu sendiri |
 
-**Shared problem statement yang dikonfirmasi Kating A:**
+**Rumusan awal yang disetujui Kating A saat wawancara:**
 
 > "Mahasiswa baru dan kating membutuhkan ruang interaksi informal yang santai (seperti nongkrong bareng) untuk mencairkan rasa canggung dan mempermudah transfer pengalaman akademik, karena kesan awal yang kaku membuat maba sungkan meminta bantuan saat mengalami kesulitan belajar."
 
 Kating A menyetujui frasa ini dan menambahkan bahwa ia mengapresiasi inisiatif maba untuk menyapa atau mengajak diskusi lebih dulu. Persetujuan tersebut berlaku untuk rumusan masalah, bukan janji bahwa kating akan mengadakan kegiatan tertentu.
 
-**Perbaikan setelah refleksi:** Rumusan di atas masih menggabungkan masalah dengan solusi berupa ruang informal. Versi yang lebih hati-hati adalah:
+### Rumusan masalah tanpa solusi, dikonfirmasi ulang
 
-> "Sebagian mahasiswa baru sungkan bertanya kepada kating ketika mengalami kesulitan beradaptasi dengan tugas. Mereka membutuhkan cara bertanya yang nyaman dan tetap menghargai waktu kating."
+Rumusan awal masih memuat solusi, yaitu "ruang interaksi informal" dan "nongkrong bareng". Saya menulis ulang rumusan itu tanpa solusi, lalu mengirimkannya kepada Kating A pada 18 Desember 2026 untuk dikonfirmasi atau dikoreksi.
 
-Versi ini saya susun pada 16 Desember 2026 dan belum dikonfirmasi kepada Kating A.
+![Chat konfirmasi rumusan masalah dengan Kating A.](evidence-week-5.jpg){fig-alt="Saya mengirim rumusan masalah tanpa solusi. Kating A menjawab bahwa rumusannya benar dan menambahkan faktor bingung mau bertanya ke mana." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 12.39 | Saya | "bang, gua ada tugas KIPP terkait wwc kita kemarin pas osjur. kalo gua rangkum masalah yang lu ceritain waktu itu jadi gini: "Di awal kuliah, sebagian maba kaget dengan alur tugas kelompok dan sungkan bertanya ke kating. Akibatnya, kesulitan mereka nggak cepat teratasi." menurut lu udah sesuai belom? apa gua salah nangkep?" |
+| 12.41 | Kating A | "oitt" |
+| 12.41 | Kating A | "wkwwkwk" |
+| 12.41 | Kating A | "basically kayak gitu bener sih" |
+| 12.42 | Kating A | "selain itu menurut gua ada faktor bingung mau nanya kemana juga" |
+| 12.42 | Saya | "okede bang makasii, uda cukup banget jwban lu" |
+
+| Bagian | Isi |
+|---|---|
+| Konfirmasi | "basically kayak gitu bener sih" |
+| Koreksi atau tambahan | Faktor baru: maba "bingung mau nanya kemana" |
+| Kata solusi dalam rumusan | Tidak ada. Rumusan tidak memuat "ruang", "nongkrong", atau bentuk kegiatan apa pun |
+
+**Shared problem statement akhir, setelah tambahan Kating A:**
+
+> "Di awal kuliah, sebagian maba kaget dengan alur tugas kelompok, sungkan bertanya ke kating, dan bingung harus bertanya ke mana. Akibatnya, kesulitan mereka tidak cepat teratasi."
+
+Tambahan dari Kating A memperluas masalahnya. Selain rasa sungkan, ada persoalan tidak tahu harus bertanya kepada siapa. Solusi baru dibahas setelah rumusan ini disepakati, yaitu pada bagian berikut.
 
 ## Boundary, trade-off, dan agreement
 
@@ -110,7 +133,7 @@ Versi ini saya susun pada 16 Desember 2026 dan belum dikonfirmasi kepada Kating 
 
 Dari jawaban Kating A, saya memilih prinsip **mulai menyapa, tanyakan ketersediaan, lalu hormati jawabannya**. Trade-off-nya, saya mungkin tidak langsung mendapat jawaban, tetapi hubungan tidak dibangun dengan mengabaikan waktu kating.
 
-Agreement yang tercapai adalah persetujuan atas problem statement serta batas interaksi berupa saling menghargai dan memperhatikan waktu. Jadwal pertemuan lanjutan dan owner suatu kegiatan tidak disepakati.
+Agreement yang tercapai adalah persetujuan atas problem statement serta batas interaksi berupa saling menghargai dan memperhatikan waktu. Problem statement itu dikonfirmasi ulang secara tertulis oleh Kating A pada 18 Desember 2026.
 
 ## Evidence, feedback, dan next step
 
@@ -118,8 +141,8 @@ Agreement yang tercapai adalah persetujuan atas problem statement serta batas in
 
 ![Sesi wawancara OSJ melalui Google Meet, 6 Agustus 2026.](./wwc-kating.jpg)
 
-- **Yang dibuktikan gambar:** Wawancara berlangsung dan saya hadir di dalamnya. Isi percakapan serta persetujuan atas problem statement bersumber dari ingatan dan catatan saya, bukan dari gambar ini.
-- **Refleksi saya:** Percakapan terasa lebih santai setelah saya menyampaikan keraguan secara jujur dan Kating A menanggapinya dengan terbuka. Tidak ada feedback observer yang tercatat secara terpisah.
+- **Yang dibuktikan gambar:** Wawancara berlangsung dan saya hadir di dalamnya. Isi wawancara bersumber dari catatan saya, sedangkan konfirmasi problem statement ada pada chat di atas.
+- **Refleksi saya:** Percakapan terasa lebih santai setelah saya menyampaikan keraguan secara jujur dan Kating A menanggapinya dengan terbuka.
 - **Next practice:** Saya akan memperbanyak pertanyaan terbuka. Pertanyaan saya tentang "tantangan utama" sudah memuat jawaban yang saya duga, sehingga narasumber dapat terdorong untuk sekadar mengiyakan.
 
 **Replay pertanyaan (latihan, bukan percakapan asli):**
@@ -130,7 +153,7 @@ Agreement yang tercapai adalah persetujuan atas problem statement serta batas in
 
 ## Penggunaan AI
 
-AI digunakan untuk merapikan sintesis percakapan dan mengelompokkan kutipan ke dalam fakta, interpretasi, dan solusi. Revisi pada 16 Desember 2026 juga disusun dengan bantuan AI berdasarkan ingatan saya, rekonstruksi percakapan, dan dokumentasi yang sudah ada. Kating A hanya disebut dengan inisial dalam tulisan.
+AI digunakan untuk merapikan sintesis percakapan dan mengelompokkan kutipan ke dalam fakta, interpretasi, dan solusi. Revisi pada 16 Desember 2026 juga disusun dengan bantuan AI berdasarkan ingatan saya, rekonstruksi percakapan, dan dokumentasi yang sudah ada. Rumusan yang dikirim kepada Kating A ditulis dengan bantuan AI, tetapi jawabannya berasal dari Kating A sendiri. Kating A hanya disebut dengan inisial dalam tulisan.
 
 ## Self-assessment
 
@@ -140,6 +163,6 @@ AI digunakan untuk merapikan sintesis percakapan dan mengelompokkan kutipan ke d
 | Objective & State | 3 | Asumsi "kating galak" diuji, lalu problem, need, constraint, dan solusi dibedakan |
 | Repertoire, Language & AI | 3 | Pertanyaan dan paraphrase digunakan; penggunaan AI dijelaskan |
 | Response & Adaptation | 4 | Fokus berubah dari senioritas ke kesulitan adaptasi; penolakan ditanggapi dengan ringan, lalu risiko candaan itu dievaluasi |
-| Agreement, Action & Relationship | 3 | Problem statement dikonfirmasi, serta trade-off dan batas topik maupun waktu dijelaskan |
+| Agreement, Action & Relationship | 4 | Problem statement tanpa solusi dikonfirmasi tertulis dan diperluas oleh Kating A. Trade-off serta batas topik dan waktu dijelaskan |
 
-**Total: 16/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**

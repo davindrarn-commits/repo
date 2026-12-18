@@ -24,32 +24,71 @@ Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
 ## Core meaning
 
-**Fakta yang tidak boleh berubah:** *Deadline submission* kompetisi CompFest (terdiri dari pengumpulan *pitch deck* dan rekaman *voice note* presentasi) yang semula dijadwalkan tanggal 16 Agustus diperpanjang hingga tanggal 19 Agustus. Tim (Davindra, Sisi, dan Theo) yang sudah menyelesaikan draf pada 16 Agustus siang memiliki opsi untuk melakukan revisi atau penyempurnaan sebelum tenggat baru.
+**Fakta yang tidak boleh berubah:** Pada 18 Agustus 2026, panitia mengumumkan bahwa *deadline submission* Business-IT Case CompFest (pengumpulan *deck* dan rekaman *voice note* presentasi) diperpanjang hingga **19 Agustus 2026 pukul 23.59 WIB**, setelah ada kesalahan tanggal submisi di website COMPFEST. Tim (Davindra, Sisi, dan Theo) boleh merevisi *deck* dan *voice note* sebelum tenggat baru atau langsung mengumpulkannya.
 
 | Target/character | Versi language | Alasan adaptasi |
 |---|---|---|
-| **Friend (Sisi & Theo)** | "Mantap Sisi infonya! Berhubung pengumpulan CompFest diundur sampe tanggal 19, deck sm VN yang kita selesain siang ini mau kita review tipis-tipis dulu atau langsung submit sekarang biar tenang?" | Kasual, merespons kabar dari Sisi, mengapresiasi pencapaian tim yang sudah selesai tepat waktu, dan menawarkan pilihan aksi santai. |
-| **Technical peer** | "Update submission CompFest: *deadline* di-extend dari 16 Agustus ke 19 Agustus. Berkas *deck* & *audio track voice note* yang udah rampung siang ini bisa kita *hold* dulu buat *refinement/review* ulang alur slide sebelum *final upload*." | Menggunakan terminologi teknis penyusunan berkas (*hold*, *refinement*, *final upload*), lugas, dan berfokus pada alur kerja eksekusi. |
-| **Manager (Panitia/Koordinator Lomba)** | "Pengumuman resmi dari panitia CompFest menyatakan perpanjangan tenggat pengumpulan *deck* dan *voice note* presentasi hingga 19 Agustus. Draf tim kami telah selesai per 16 Agustus siang dan siap diunggah sesuai prosedur teknis terbaru." | Formal, terstruktur, menekankan status kesiapan tim (*status update*) serta kepatuhan pada keputusan regulasi. |
-| **Customer/User (Maba/Peserta Lomba Lain)** | "Bagi peserta Business Case Competition CompFest, batas akhir pengumpulan berkas *deck* dan rekaman *voice note* presentasi resmi diperpanjang hingga 19 Agustus pukul 23.59 WIB. Pastikan tautan berkas Anda terakses." | Menjelaskan perubahan jadwal dan instruksi tindakan utama tanpa mencampurkan dinamika internal kelompok. |
-| **Public** | "Pengumpulan karya Business Case Competition CompFest diperpanjang hingga 19 Agustus! Manfaatkan waktu tambahan ini untuk mematangkan *deck* dan presentasi terbaik kalian." | Komunikatif, memberikan semangat, fokus pada pesan umum tanpa membeberkan detail teknis internal. |
+| **Friend (Sisi)** | "Si, pengumpulan CompFest diundur sampe 19 Agustus jam 23.59. Deck sama VN kita mau di-review dulu atau langsung submit aja biar tenang?" | Santai dan pendek, memakai singkatan yang dipakai tim (VN), lalu langsung menawarkan dua pilihan karena Sisi sendiri sebelumnya bilang "kalo mau revisi gas aja". Versi ini ditulis dan dikirim kepada Sisi pada 18 Desember 2026 untuk uji pemahaman. |
+| **Technical peer** | "Update submission CompFest: *deadline* di-extend ke 19 Agustus 23.59 WIB. Berkas *deck* & *audio track voice note* bisa kita *hold* dulu buat *refinement/review* ulang alur slide sebelum *final upload*." | Menggunakan terminologi teknis penyusunan berkas (*hold*, *refinement*, *final upload*), lugas, dan berfokus pada alur kerja eksekusi. |
+| **Manager (Panitia/Koordinator Lomba)** | "Pengumuman resmi dari panitia CompFest menyatakan perpanjangan tenggat pengumpulan *deck* dan *voice note* presentasi hingga 19 Agustus 2026 pukul 23.59 WIB. Tim kami akan mengunggah berkas sebelum tenggat tersebut sesuai prosedur terbaru." | Formal, terstruktur, menekankan status kesiapan tim (*status update*) serta kepatuhan pada keputusan regulasi. |
+| **Customer/User (Maba/Peserta Lomba Lain)** | "Bagi peserta Business-IT Case CompFest, batas akhir pengumpulan berkas *deck* dan rekaman *voice note* presentasi resmi diperpanjang hingga 19 Agustus pukul 23.59 WIB. Pastikan tautan berkas Anda terakses." | Menjelaskan perubahan jadwal dan instruksi tindakan utama tanpa mencampurkan dinamika internal kelompok. |
+| **Public** | "Pengumpulan karya Business-IT Case CompFest diperpanjang hingga 19 Agustus pukul 23.59 WIB! Manfaatkan waktu tambahan ini untuk mematangkan *deck* dan presentasi terbaik kalian." | Komunikatif, memberikan semangat, fokus pada pesan umum tanpa membeberkan detail teknis internal. |
 
 ## Evidence understanding
 
-Uji pemahaman dilakukan langsung di dalam grup chat setelah Sisi membagikan pengumuman perpanjangan *deadline*.
+Pemahaman diperiksa dua kali: pertama dari respons Sisi di grup chat tim saat pengumuman keluar, lalu dari uji pemahaman versi *friend* kepada Sisi.
 
 **Artefak Respons Target (Screenshot Chat Group):**
 
 ![Bukti Chat Pengumuman & Adaptasi Respon Target](chat-sisi.png)
 
-**Adaptasi Kalimat Berdasarkan Umpan Balik:**  
-Tanggapan dari Sisi dan Theo pada bukti tangkapan layar mengonfirmasi pemahaman tim terhadap perubahan *deadline* ke tanggal 19 Agustus. Pertanyaan dan konfirmasi lanjutan dari tim memicu penjelasan adaptif bahwa revisi draf bersifat opsional, sehingga tim dapat menyepakati alur *submission* tanpa kebingungan.
+**Salinan teks chat di atas (Selasa, 18 Agustus):**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 12.05 | Sisi | Meneruskan pengumuman panitia: "[DEADLINE SUBMISSION BUSINESS-IT CASE EXTENDED] ... deadline submission Business-IT Case akan kami extend menjadi tanggal 19 Agustus 2026 pukul 23.59 WIB." Panitia juga meminta maaf atas kesalahan tanggal submisi PPT di website COMPFEST. |
+| 12.05 | Sisi | Reaksi singkat (kata disensor pada gambar) |
+| 12.11 | Theo | Reaksi singkat (kata disensor pada gambar) |
+| 12.13 | Saya | Stiker |
+| 12.35 | Sisi | "kalo mau revisi gas aja" |
+
+**Bukti pemahaman target:**
+
+| Yang diuji | Bukti dari chat |
+|---|---|
+| Tanggal baru dipahami | Sisi sendiri meneruskan pengumuman yang menyebut 19 Agustus 2026 pukul 23.59 WIB |
+| Akibat perpanjangan dipahami | Sisi menyimpulkan dengan kalimatnya sendiri bahwa tim boleh merevisi: "kalo mau revisi gas aja" |
+
+**Pengaruh feedback terhadap adaptasi:** Kesimpulan Sisi bahwa revisi bersifat pilihan menjadi dasar versi *friend*, *technical peer*, dan *public*. Ketiganya menyebut bahwa waktu tambahan bisa dipakai untuk *review* sebelum mengumpulkan, alih-alih hanya mengulang tanggal baru.
+
+### Uji pemahaman versi friend
+
+Pada 18 Desember 2026, saya mengirim versi *friend* kepada Sisi dan memintanya menjelaskan ulang dengan kalimatnya sendiri.
+
+![Uji pemahaman versi friend kepada Sisi.](evidence-week-04.jpg){fig-alt="Saya mengirim versi friend kepada Sisi dan memintanya menjelaskan ulang. Sisi menjawab bahwa deadline diundur sampai tanggal 19 tengah malam dan tim ditanya mau review atau revisi dulu atau langsung submit." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 12.55 | Saya | "Si, bantu tugas KIPP gua bentar dong. Anggep aja ini chat gua ke lu soal CompFest kemarin: "Si, pengumpulan CompFest diundur sampe 19 Agustus jam 23.59. Deck sama VN kita mau di-review dulu atau langsung submit aja biar tenang?" Coba jelasin ulang pake kalimat lu sendiri, intinya apa dan kita harus ngapain? Terus ada yang bikin bingung ga?" |
+| 12.56 | Sisi | "hahh" |
+| 12.56 | Sisi | "apaan ni wkkwwkwk" |
+| 12.57 | Sisi | "yg gua tangkep deadline pengumpulan diundur sampe tgl 19 tengah malem, terus lu nanya kita mau review atau revisi deck sama vn lg ga atau submit aja sekarang?" |
+| 12.58 | Saya | "okokk makasi sii" |
+
+| Bagian pesan | Penjelasan ulang Sisi | Hasil |
+|---|---|---|
+| Tenggat baru 19 Agustus pukul 23.59 | "diundur sampe tgl 19 tengah malem" | Tepat |
+| Berkas yang dimaksud | "deck sama vn" | Tepat |
+| Pilihan tindakan | "review atau revisi ... lg ga atau submit aja sekarang" | Tepat. Sisi juga menambahkan kata "revisi", sama dengan kesimpulannya di grup |
+| Bagian yang membingungkan | Tidak ada yang disebut. Reaksi "hahh, apaan ni" muncul karena permintaan tugasnya mendadak, bukan karena isi pesan | Versi *friend* tidak perlu diubah |
 
 ## Analisis dan batas
 
 Variasi bahasa yang digunakan beradaptasi dari gaya percakapan intim antar-rekan tim, arahan kerja fungsional, laporan formal, petunjuk peserta, hingga pengumuman publik. Pemilihan *repertoire* memastikan pesan disampaikan tepat sasaran: rekan tim butuh kejelasan langkah revisi, panitia butuh *status update*, sedangkan publik hanya butuh informasi umum mengenai tenggat baru.
 
-AI dimanfaatkan untuk memeriksa apakah kelima versi tetap konsisten mempertahankan komponen fakta kunci: identitas lomba (CompFest), tanggal lama (16 Agustus), tanggal baru (19 Agustus), serta komponen berkas wajib (*deck* dan *voice note*).
+AI dimanfaatkan untuk memeriksa apakah kelima versi tetap konsisten mempertahankan komponen fakta kunci: identitas lomba (Business-IT Case CompFest), tenggat baru (19 Agustus 2026 pukul 23.59 WIB), serta komponen berkas wajib (*deck* dan *voice note*).
 
 ## Self-assessment
 
@@ -58,7 +97,7 @@ AI dimanfaatkan untuk memeriksa apakah kelima versi tetap konsisten mempertahank
 | Person & Character | 3 | Lima target audiens dibedakan berdasarkan kebutuhan informasi masing-masing |
 | Objective & State | 3 | *Core meaning* perubahan *deadline* dan kelengkapan berkas konsisten di semua versi |
 | Repertoire, Language & AI | 4 | Menggunakan lima variasi *repertoire* dengan justifikasi adaptasi dan validasi fakta via AI |
-| Response & Adaptation | 4 | Artefak screenshot chat bersama Sisi dan Theo menunjukkan loop adaptasi nyata dari pengumuman hingga kesepakatan draf |
+| Response & Adaptation | 4 | Kesimpulan Sisi di grup ("kalo mau revisi gas aja") membentuk versi *friend*, lalu Sisi menjelaskan ulang versi itu dengan tepat |
 | Agreement, Action & Relationship | 3 | Opsi keputusan tim dan alur finalisasi berkas dinyatakan secara transparan |
 
 **Total: 17/20 — Lanjut.**
