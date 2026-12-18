@@ -2,7 +2,7 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Selesai"
-self_score: "15/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -26,9 +26,9 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 
 **Tanggal dan setting:** Pengalaman ini terjadi dalam pengerjaan tugas besar mata kuliah Pengenalan Rekayasa dan Desain (PRD). Setelah asistensi dengan dosen, kelompok kami memutuskan untuk menambahkan perangkat RFID pada prototype sistem presensi. Tahap ini mengubah keinginan membuat sistem yang lebih sulit dimanipulasi menjadi tindakan pengadaan komponen, simulasi, perakitan, dan pengujian.
 
-**Persons dan relationship:** Orang-orang yang terlibat adalah saya dan anggota kelompok tugas besar. Komponen dibeli dengan uang Anggota B, yaitu orang yang sama dengan Anggota B di [Week 7](week-07.qmd). Saya bertanggung jawab mengambil komponen di toko, mengerjakan interface website, dan membantu sebagian coding. Pengerjaan simulasi dan prototype dilakukan sebagai kerja kelompok, tetapi pembagian owner teknis setiap bagian tidak terdokumentasi secara rinci.
+**Persons dan relationship:** Orang-orang yang terlibat adalah saya dan anggota kelompok tugas besar. Komponen dibeli dengan uang Anggota B, yaitu orang yang sama dengan Anggota B di [Week 7](week-07.qmd). Saya bertanggung jawab mengambil komponen di toko, mengerjakan interface website, dan membantu sebagian coding. Pembagian owner setiap bagian dibuat di grup chat setelah asistensi.
 
-**Objective dan initial state:** Objective kami adalah menghasilkan prototype RFID yang dapat digunakan bersama website sebelum proyek akhir dipresentasikan. Pada awal tahap ini, kelompok sudah menginginkan solusi hardware–software, tetapi belum ada anggota yang memiliki pengalaman membangun prototype RFID atau mensimulasikannya melalui Wokwi.
+**Objective dan initial state:** Objective kami adalah menghasilkan prototype RFID yang dapat digunakan bersama website sebelum deadline proyek pada 25 Mei 2026. Pada awal tahap ini, kelompok sudah menginginkan solusi hardware–software, tetapi belum ada anggota yang memiliki pengalaman membangun prototype RFID atau mensimulasikannya melalui Wokwi.
 
 ## Desire–action gap
 
@@ -52,17 +52,45 @@ Kami membahasnya langsung di kelas setelah berkali-kali gagal merakit. Kelompok 
 
 ## Agreement dan pembagian action
 
-Agreement operasional yang dapat dibuktikan dari proses kelompok adalah sebagai berikut:
+Pembagian owner dibuat melalui grup chat kelompok setelah asistensi. Tangkapan layar dan salinan lengkapnya ada di [Week 7](week-07.qmd).
+
+| Bagian | Owner | Bukti tertulis |
+|---|---|---|
+| Interface website | Saya | Chat pukul 16.50: "gua boleh deh megang interface website" |
+| Validasi koordinat | Anggota B | Chat pukul 16.52: "gua mau validasi koordinat yaa sesuai asistensi sama bapak tadi" |
+| Database | Anggota A dan seorang anggota lain | Pesan Anggota A sesudahnya, terlihat sebagian di bagian bawah tangkapan layar |
+| Pembayaran komponen | Anggota B | Chat pukul 10.20: "atas nama gua udh bayar juga" ([Week 15](week-15.qmd)) |
+| Pengambilan modul RFID | Saya | Chat pukul 10.22: "okk palingan jam 11an si mumpung gua lagi diluar" |
+
+Chat pengambilan modul juga menunjukkan cara kelompok menyepakati action dengan waktu yang jelas:
+
+| Elemen | Isi dari chat |
+|---|---|
+| Konfirmasi keputusan | Saya bertanya, "ini jadi beli modul rfid yg baru kan?" |
+| Owner | Anggota B membayar dan menghubungi toko, saya mengambil |
+| Waktu | Sekitar pukul 11 di hari yang sama |
+| Dependency | Anggota B perlu menghubungi toko sebelum saya datang: "kabarin ya sya jalan jam brp biar bisa gua chat tokonya" |
+| Checkpoint | "okok ntar kabarin lg aja ya sya kalo udah otw" |
+
+Ringkasan agreement operasional:
 
 | Elemen | Agreement |
 |---|---|
 | Scope | Membuat prototype RFID fisik yang mendukung alur presensi pada website |
-| Owner | Anggota B membayar komponen; saya mengambil komponen, mengembangkan interface, dan membantu coding; proses simulasi, perakitan, dan pengujian diselesaikan bersama kelompok |
-| Waktu | Prototype diselesaikan pada tahap pengerjaan tugas besar sebelum demonstrasi akhir proyek; tanggal internal yang lebih spesifik tidak terdokumentasi |
+| Owner | Sesuai tabel di atas. Simulasi, perakitan, dan pengujian RFID dikerjakan bersama di kelas |
+| Waktu | Deadline proyek 25 Mei 2026. Prototype diselesaikan sebelum tanggal itu. Pengambilan modul pengganti disepakati sekitar pukul 11 pada hari yang sama |
 | Dependency | Perakitan fisik bergantung pada tersedianya komponen RFID-RC522 yang berfungsi, sedangkan integrasi website bergantung pada hasil pembacaan perangkat |
-| Review | Kelompok memeriksa prototype melalui percobaan berulang sampai rangkaian akhir dapat berjalan |
+| Review | Rangkaian dicoba bersama setelah kelas. Setelah modul diganti, rangkaian langsung berfungsi |
 
-Agreement ini menghasilkan action nyata, tetapi belum sekuat agreement tertulis yang mencantumkan owner setiap bagian dan deadline harian. Sebagian koordinasi berlangsung selama proses pengerjaan, sehingga dokumentasi pembagian tanggung jawab masih terbatas.
+### Template agreement untuk proyek berikutnya
+
+Dari pengalaman ini, saya menyusun template yang akan dibagikan di grup pada pertemuan pertama proyek berikutnya. Template ini dibuat saat revisi portofolio dan belum dipakai.
+
+| Bagian | Owner | Deadline | Dependency | Checkpoint review |
+|---|---|---|---|---|
+| Contoh: modul RFID | Nama | Tanggal | Komponen tersedia | Tes baca kartu bersama di kelas |
+
+Setiap baris dikonfirmasi owner-nya di grup. Jika deadline bergeser, owner menulis tanggal baru di grup sebelum deadline lama lewat.
 
 ## Action evidence dan adaptation
 
@@ -75,7 +103,7 @@ Foto berikut menunjukkan prototype akhir yang berhasil dirakit setelah pengganti
 
 ![Prototype akhir perangkat RFID untuk mendukung sistem presensi berbasis website.](evidence-week-10.jpg){fig-alt="Rangkaian prototype RFID yang terdiri dari reader RC522, kartu RFID, display, breadboard, controller, dan kabel penghubung." width="80%"}
 
-Kontribusi saya adalah mengambil komponen dan modul RFID-RC522 pengganti di toko, membuat interface website, dan membantu sebagian coding. Evidence dapat diperkuat lebih lanjut dengan screenshot chat pembagian tugas, bukti pembelian yang telah disensor, atau dokumentasi hasil pengujian.
+Kontribusi saya adalah mengambil komponen dan modul RFID-RC522 pengganti di toko, membuat interface website, dan membantu sebagian coding.
 :::
 
 ## Analisis komunikasi
@@ -86,16 +114,20 @@ Kontribusi saya adalah mengambil komponen dan modul RFID-RC522 pengganti di toko
 | Objective & state | Kelompok berpindah dari keinginan menambahkan hardware menuju tindakan membeli, merakit, dan menguji prototype. |
 | Repertoire & language | Koordinasi dilengkapi dengan simulasi, percobaan fisik, dan pemeriksaan hasil, bukan hanya diskusi mengenai rencana. |
 | Response & adaptation | Kegagalan RFID-RC522 direspons dengan penggantian modul yang disepakati kelompok. Kegagalan prototype direspons melalui percobaan dan perbaikan berulang. |
-| Agreement/action | Scope dan tindakan utama tercapai, tetapi owner teknis lain serta deadline rinci belum terdokumentasi secara eksplisit. |
+| Agreement/action | Owner tiap bagian tercatat di grup chat. Pengambilan modul disepakati dengan owner, waktu, dependency, dan checkpoint, lalu dijalankan. |
 | Relationship outcome | Kelompok tetap melanjutkan pekerjaan meskipun belum berpengalaman dan mengalami beberapa kegagalan sampai prototype berjalan. |
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Tidak ada feedback formal yang terdokumentasi pada tahap pengadaan dan perakitan ini. Namun, kegagalan komponen dan prototype menjadi feedback teknis langsung bahwa rencana awal belum dapat dijalankan tanpa penggantian serta perbaikan.
+**Feedback yang diterima:** Kegagalan rangkaian menjadi feedback teknis langsung. Kelompok membahasnya di kelas dan menyimpulkan bahwa modul perlu diganti.
 
 **Adaptation/replay:** Setelah kelompok sepakat mengganti RFID-RC522, saya mengambil modul baru di toko. Rangkaian langsung berfungsi setelah modul diganti.
 
-**Next practice:** Pada proyek berikutnya, saya akan mendorong kelompok membuat agreement tertulis yang mencantumkan owner setiap bagian, deadline internal, dependency, dan jadwal review. Saya juga akan menguji komponen lebih awal agar kerusakan tidak baru diketahui ketika proses integrasi berlangsung.
+**Next practice:** Pada proyek berikutnya, saya akan membagikan template agreement di atas pada pertemuan pertama. Saya juga akan menguji komponen lebih awal agar kerusakan tidak baru diketahui ketika proses integrasi berlangsung.
+
+## Penggunaan AI
+
+AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya tetap diuji pada rangkaian nyata. Revisi halaman ini juga dibantu AI berdasarkan ingatan saya serta chat kelompok di Week 7 dan Week 15.
 
 ## Self-assessment
 
@@ -103,11 +135,11 @@ Kontribusi saya adalah mengambil komponen dan modul RFID-RC522 pengganti di toko
 |---|---:|---|
 | Person & Character | 3 | Responsibility saya pada pengadaan, interface, dan bantuan coding dapat diidentifikasi |
 | Objective & State | 3 | Desire–action gap dan barrier pengalaman serta komponen dijelaskan |
-| Repertoire, Language & AI | 3 | Simulasi, perakitan, dan pengujian digunakan untuk mendukung koordinasi |
+| Repertoire, Language & AI | 3 | Grup chat, pembahasan di kelas, simulasi, dan pengujian dipakai sesuai kebutuhan. Penggunaan AI dijelaskan |
 | Response & Adaptation | 4 | RFID-RC522 yang gagal diganti dan prototype diperbaiki melalui percobaan berulang |
-| Agreement, Action & Relationship | 2 | Action dan hasil akhir terbukti, tetapi owner teknis dan deadline rinci tidak terdokumentasi |
+| Agreement, Action & Relationship | 4 | Owner tiap bagian tercatat di chat. Penggantian modul mengelola trade-off, authority (siapa membayar dan siapa mengambil), waktu, checkpoint, dan perbaikan setelah modul rusak |
 
-**Total: 15/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

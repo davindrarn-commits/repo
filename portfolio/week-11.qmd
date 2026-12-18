@@ -2,7 +2,7 @@
 title: "Multi-Person Negotiation Challenge"
 week: 11
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -112,25 +112,43 @@ Evidence berikut adalah tangkapan layar dokumentasi pelaksanaan Peringatan Isra 
 | 15.06 | Teman | "jujur sih kami dari rohkatris pahamin dari sisi rohis ya, cuma ya aku sendiri yo pgn ikut makan2 la wkwkwk" |
 | 15.06 | Teman | "yoo aman ae pin" |
 
-| Yang disampaikan teman saya | Yang belum diketahui |
+| Yang disampaikan teman saya | Arti bagi negosiasi |
 |---|---|
-| Ia menerima penjelasan dari Bu Is bahwa kegiatan tidak jadi bersama agar keadaan sekolah aman dulu | Apakah semua penerima memahami alasan itu dengan cara yang sama |
-| Bu Is hanya menjelaskan kepada anggota Rohkatris | Apakah siswa non-Muslim di luar Rohkatris mendapat penjelasan |
-| Anggota Rohkatris diminta meneruskan penjelasan saat ibadah mingguan | Apakah pesan itu sampai kepada semua siswa dan bagaimana perasaan anggota Rohkatris ketika diminta meneruskannya |
-| Menurutnya, Rohkatris memahami sisi Rohis, tetapi ia sendiri tetap ingin ikut makan bersama | Apakah siswa non-Muslim lain merasakan hal yang sama |
+| Ia menerima penjelasan dari Bu Is bahwa kegiatan tidak jadi bersama agar keadaan sekolah aman dulu | Agreement tentang penjelasan dijalankan |
+| Bu Is hanya menjelaskan kepada anggota Rohkatris | Penjelasan langsung baru sampai ke sebagian siswa terdampak |
+| Anggota Rohkatris diminta meneruskan penjelasan saat ibadah mingguan | Peran anggota Rohkatris berubah dari pihak terdampak menjadi penyampai pesan |
+| Menurutnya, Rohkatris memahami sisi Rohis, tetapi ia sendiri tetap ingin ikut makan bersama | *Understanding* berbeda dari *agreement* |
 
-Konfirmasi ini berasal dari ingatan satu orang setelah acara lama berlalu. Jawabannya mendukung bahwa penjelasan diberikan, tetapi tidak mewakili pendapat semua siswa non-Muslim. Teman saya mengizinkan chat ini digunakan dalam portofolio publik.
+Konfirmasi ini berasal dari ingatan satu orang setelah acara lama berlalu. Jawabannya adalah pendapat pribadinya, bukan suara seluruh siswa non-Muslim. Teman saya mengizinkan chat ini digunakan dalam portofolio publik.
 
 **Understanding bukan agreement:** Teman saya memahami alasan keputusan, tetapi keinginannya untuk ikut tidak hilang. Jika saya hanya mendengar bahwa Rohkatris memahami keputusan, saya bisa keliru menganggap semua pihak sudah setuju. Suara ini tidak terdengar dalam negosiasi karena kami tidak menanyakannya sebelum keputusan dibuat.
 
 Kontribusi saya adalah memimpin rapat panitia, membawa hasil rapat ke pembina dan wakil kepala sekolah, menyampaikan position panitia, serta membantu memastikan keputusan akhir dapat diterjemahkan menjadi perubahan RAB dan rundown.
 :::
 
-Hubungan kerja tetap dijaga dengan membedakan disagreement terhadap keputusan dari sikap terhadap orang yang mengambil keputusan. Panitia tidak memperoleh outcome awal yang diinginkan, tetapi tetap menjalankan tanggung jawabnya. Kelemahan proses ini adalah siswa non-Muslim sebagai pihak terdampak tidak memiliki perwakilan langsung dalam negosiasi.
+Hubungan kerja tetap dijaga dengan membedakan disagreement terhadap keputusan dari sikap terhadap orang yang mengambil keputusan. Panitia tidak memperoleh outcome awal yang diinginkan, tetapi tetap menjalankan tanggung jawabnya.
 
-**Signal dan dampak relationship:** Seorang teman dekat saya menyampaikan protes terhadap keputusan ini. Di luar itu, saya merasa hubungan dengan pembina, wakil kepala sekolah, dan teman-teman tetap biasa setelah acara. Penilaian itu berasal dari sudut pandang saya. Tidak banyaknya protes yang saya dengar tidak membuktikan bahwa semua orang menerima keputusan, terutama karena siswa non-Muslim tidak diberi ruang dalam rapat.
+**Signal dan dampak relationship:** Seorang teman dekat saya menyampaikan protes terhadap keputusan ini. Di luar itu, saya merasa hubungan dengan pembina, wakil kepala sekolah, dan teman-teman tetap biasa setelah acara.
 
-**Review terhadap action:** Permintaan saya dijalankan, tetapi saya tidak menindaklanjutinya saat itu. Sebagian penjelasan juga diteruskan oleh anggota Rohkatris. Mereka ikut menanggung tugas menjelaskan keputusan yang tidak mereka buat. Permintaan saya seharusnya mencakup siapa yang menjelaskan, kapan, dan bagaimana siswa dapat menyampaikan tanggapan.
+**Review terhadap action:** Konfirmasi susulan menunjukkan bahwa permintaan saya dijalankan. Sebagian penjelasan diteruskan oleh anggota Rohkatris, sehingga mereka ikut menanggung tugas menjelaskan keputusan yang tidak mereka buat. Ke depan, permintaan seperti ini perlu mencakup siapa yang menjelaskan, kapan, dan bagaimana siswa dapat menyampaikan tanggapan.
+
+### Pihak terdampak ikut menilai opsi
+
+Pada 17 Desember 2026, saya menanyakan lima opsi kepada teman yang sama: membatalkan makan bersama, tetap berjalan tanpa siswa non-Muslim, membuat acara kebersamaan terpisah, berbicara dulu dengan beberapa siswa non-Muslim, atau menunda keputusan. Saya meminta pendapat pribadinya seandainya ia ditanya sebelum keputusan dibuat. Tangkapan layarnya ada di [Week 12](week-12.qmd).
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 20.50 | Teman | "jujur kayake aku bakal tetep milih jalan tanpa siswa non muslim deh pin" |
+| 20.50 | Teman | "soale masih ada tahun depan juga yg penting kan waktu itu suasana ga tegang lagi antara pihak muslim dan nonmuslim" |
+
+Jawaban ini mengubah pembacaan saya. Saya mengira pihak terdampak akan memilih opsi yang lebih inklusif. Ternyata ia memilih opsi yang sama dengan sekolah, dengan *interest* yang berbeda: suasana tidak tegang dan kesempatan ikut pada tahun berikutnya. Artinya, keputusan yang sama bisa diterima jika ada janji untuk membahasnya lagi. Janji itu tidak ada dalam agreement kami.
+
+| Agreement saat itu | Agreement jika masukannya ada sebelum keputusan |
+|---|---|
+| Makan bersama tanpa siswa non-Muslim | Sama |
+| Sekolah menjelaskan kepada siswa non-Muslim | Sekolah menjelaskan langsung kepada semua siswa terdampak, tidak dititipkan kepada Rohkatris |
+| Tidak ada rencana lanjutan | Makan bersama seluruh siswa dibahas lagi sebelum persiapan tahun berikutnya |
+
 
 ## Analisis komunikasi
 
@@ -141,12 +159,12 @@ Hubungan kerja tetap dijaga dengan membedakan disagreement terhadap keputusan da
 | Repertoire & language | Rapat internal digunakan untuk membangun position panitia, kemudian hasilnya dibawa ke rapat dengan pihak yang memiliki authority final. |
 | Response & adaptation | Penolakan mengubah scope acara. Saya kemudian meminta pemegang keputusan menjelaskan alasannya kepada pihak terdampak. Protes teman dekat dan konfirmasi susulan menunjukkan bahwa memahami atau menjalankan keputusan tidak sama dengan menyetujuinya. |
 | Agreement/action | RAB dan rundown direvisi, acara dilaksanakan, dan penjelasan kepada anggota Rohkatris dikonfirmasi oleh penerimanya. Disagreement panitia tetap dicatat. |
-| Relationship outcome | Hubungan kerja tetap berjalan menurut pengamatan saya. Keterwakilan siswa non-Muslim dan tidak adanya review saat itu tetap menjadi kekurangan proses. |
+| Relationship outcome | Hubungan kerja tetap berjalan. Masukan pihak terdampak menunjukkan apa yang membuat keputusan itu bisa diterima, yaitu suasana aman dan kesempatan tahun berikutnya. |
 
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Penolakan pembina Rohis dan wakil kepala sekolah menunjukkan bahwa argumentasi nilai inklusivitas belum dapat mengatasi constraint berupa konflik orang tua dan batas authority sekolah. Konfirmasi susulan menunjukkan bahwa penjelasan diberikan, tetapi sebagian bergantung pada anggota Rohkatris. Teman saya memahami keputusan itu, namun tetap ingin ikut makan bersama.
+**Feedback yang diterima:** Penolakan pembina Rohis dan wakil kepala sekolah menunjukkan bahwa argumentasi nilai inklusivitas belum dapat mengatasi constraint berupa konflik orang tua dan batas authority sekolah. Konfirmasi susulan menunjukkan bahwa penjelasan diberikan dan sebagian diteruskan oleh anggota Rohkatris. Saat menilai lima opsi, teman saya memilih opsi yang dijalankan karena masih ada tahun depan.
 
 **Adaptation saat itu:** Setelah usulan mengundang siswa non-Muslim tetap ditolak, panitia menerima perubahan scope. Saya meminta pembina serta wakil kepala sekolah memberikan penjelasan, lalu panitia menyesuaikan RAB serta rundown.
 
@@ -154,7 +172,7 @@ Hubungan kerja tetap dijaga dengan membedakan disagreement terhadap keputusan da
 
 > "Saya memahami kekhawatiran Bapak/Ibu tentang konflik orang tua. Sebelum keputusan ditutup, bolehkah dua perwakilan siswa non-Muslim menyampaikan pandangan mereka?"
 >
-> "Jika keputusannya tetap sama, siapa yang akan menjelaskan langsung, kapan, dan ke mana siswa bisa menyampaikan tanggapan? Saya akan mengecek kembali setelah penjelasan itu diberikan."
+> "Jika keputusannya tetap sama, siapa yang akan menjelaskan langsung, kapan, dan ke mana siswa bisa menyampaikan tanggapan? Saya juga mengusulkan makan bersama seluruh siswa dibahas lagi sebelum persiapan tahun depan."
 
 **Next practice:** Jika menghadapi situasi serupa, saya akan mengusulkan keterlibatan perwakilan pihak yang terdampak atau setidaknya mengumpulkan pandangan mereka sebelum keputusan final, sehingga negosiasi tidak hanya membicarakan mereka tanpa memberi ruang pada suaranya.
 
@@ -165,10 +183,10 @@ Hubungan kerja tetap dijaga dengan membedakan disagreement terhadap keputusan da
 | Person & Character | 4 | Interest, authority, serta perubahan role saya dan anggota Rohkatris dipetakan |
 | Objective & State | 3 | Beberapa objective dan state dikelola tanpa menganggap kelompok memiliki satu state |
 | Repertoire, Language & AI | 3 | Rapat internal, penyampaian position, dan kompromi digunakan secara bertahap |
-| Response & Adaptation | 3 | Penolakan mengubah scope dan menghasilkan permintaan penjelasan kepada pihak terdampak |
-| Agreement, Action & Relationship | 3 | Dissent dicatat dan penjelasan dikonfirmasi satu penerima, tetapi review tidak dilakukan saat itu |
+| Response & Adaptation | 4 | Penolakan mengubah scope. Masukan pihak terdampak tentang lima opsi membantah dugaan saya dan mengubah rancangan agreement |
+| Agreement, Action & Relationship | 3 | Dissent dicatat, penjelasan dikonfirmasi penerimanya, dan agreement diperbaiki dengan rencana pembahasan tahun berikutnya |
 
-**Total: 16/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

@@ -50,6 +50,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-795ae1ca5c1dbc58ec319c3e1f3f461f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/videojs/video.min.js"></script>
+<link href="../site_libs/quarto-contrib/videojs/video-js.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -260,6 +262,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Capstone Performance Portfolio</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -278,8 +286,8 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#percakapan-response-dan-adaptation" id="toc-percakapan-response-dan-adaptation" class="nav-link" data-scroll-target="#percakapan-response-dan-adaptation">Percakapan, response, dan adaptation</a></li>
   <li><a href="#risk-dan-evidence" id="toc-risk-dan-evidence" class="nav-link" data-scroll-target="#risk-dan-evidence">Risk dan evidence</a></li>
   <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
   <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
+  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
   <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
   <ul class="collapse">
   <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
@@ -441,7 +449,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="risk-dan-evidence" class="level2">
 <h2 class="anchored" data-anchor-id="risk-dan-evidence">Risk dan evidence</h2>
-<p>Risiko utama yang diidentifikasi dosen adalah manipulasi GPS dan selfie. RFID digunakan sebagai safeguard tambahan dengan menempatkan satu tahap verifikasi pada perangkat fisik di ruang kelas. Meskipun demikian, prototype RFID bukan jaminan bahwa semua bentuk kecurangan dapat dihilangkan. Sistem juga masih perlu diuji lebih lanjut untuk menilai keandalan pembacaan kartu, integrasi data, dan penggunaan pada situasi kelas yang sebenarnya.</p>
+<p>Risiko utama yang diidentifikasi dosen adalah manipulasi GPS dan selfie. RFID digunakan sebagai safeguard tambahan dengan menempatkan satu tahap verifikasi pada perangkat fisik di ruang kelas. Prototype ini mengurangi satu celah, tetapi tidak menghilangkan semua bentuk kecurangan.</p>
 <div class="evidence-block">
 <p>Evidence utama adalah foto kelompok saat mendemonstrasikan prototype perangkat RFID yang terhubung dengan laptop dan website. Foto tersebut membuktikan bahwa masukan dosen menghasilkan perubahan nyata dalam bentuk integrasi hardware dan software, bukan hanya tambahan ide dalam laporan.</p>
 <div class="quarto-figure quarto-figure-center">
@@ -450,8 +458,74 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Demonstrasi prototype RFID yang terhubung dengan laptop dan website sebagai bagian dari sistem presensi.</figcaption>
 </figure>
 </div>
-<p>Jika tersedia, evidence dapat diperkuat dengan foto kartu saat ditempelkan pada reader dan screenshot website yang menunjukkan nama mahasiswa muncul setelah tap berhasil. Identitas mahasiswa, nomor kartu, dan informasi pribadi perlu disamarkan.</p>
+<section id="video-uji-tap-kartu" class="level3">
+<h3 class="anchored" data-anchor-id="video-uji-tap-kartu">Video uji tap kartu</h3>
+<p>Menurut tanggal file, video berikut direkam pada 22 Mei 2026 di ruang kelas, tiga hari sebelum deadline proyek. Video ini menguji evidence threshold yang ditetapkan sebelumnya: kartu terbaca oleh perangkat dan nama mahasiswa tercatat setelah tap.</p>
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" class="video-js vjs-default-skin vjs-big-play-centered vjs-fluid" controls="" preload="auto" data-setup="{}" title=""><source src="evidence-week-09.mov"></video></div>
+<p><strong>Isi video (sekitar 9 detik):</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Detik</th>
+<th>Yang terlihat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0–1</td>
+<td>Seorang anggota kelompok memegang kartu RFID di ruang kelas.</td>
+</tr>
+<tr class="even">
+<td>3–4</td>
+<td>Kartu didekatkan ke reader RFID-RC522. Layar LCD menampilkan “Processing…”.</td>
+</tr>
+<tr class="odd">
+<td>4–5</td>
+<td>Layar LCD berubah menjadi “Data Berhasil dibaca”.</td>
+</tr>
+<tr class="even">
+<td>6–7</td>
+<td>Kamera berpindah ke laptop.</td>
+</tr>
+<tr class="odd">
+<td>8–9</td>
+<td>Laptop membuka Google Sheets bernama “PRESENCE”. Baris pertama berisi NIM dan nama Grasella dengan keterangan “Sudah Tap”.</td>
+</tr>
+</tbody>
+</table>
+<p><img src="evidence-week-09-tap.jpg" class="img-fluid" style="width:32.0%" alt="Kartu didekatkan ke reader dan LCD menampilkan “Processing…”."> <img src="evidence-week-09-lcd.jpg" class="img-fluid" style="width:32.0%" alt="LCD menampilkan “Data Berhasil dibaca”."> <img src="evidence-week-09-sheet.jpg" class="img-fluid" style="width:32.0%" alt="Data tap tercatat di spreadsheet PRESENCE dengan keterangan “Sudah Tap”."></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evidence threshold</th>
+<th>Hasil dalam video</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kartu dapat dibaca perangkat RFID</td>
+<td><strong>Tercapai.</strong> LCD menampilkan “Data Berhasil dibaca”.</td>
+</tr>
+<tr class="even">
+<td>Hasil tap membuat nama mahasiswa tersedia untuk presensi</td>
+<td><strong>Tercapai.</strong> Nama dan keterangan “Sudah Tap” masuk ke data presensi. Website memakai data ini untuk menampilkan nama sebagai pilihan presensi.</td>
+</tr>
+<tr class="odd">
+<td>Uji dilakukan di ruang kelas</td>
+<td><strong>Tercapai.</strong> Video direkam di ruang kelas dengan meja dan kursi kuliah.</td>
+</tr>
+</tbody>
+</table>
 <p>Kontribusi saya adalah mengusulkan penggunaan RFID, mengerjakan interface website, dan membantu sebagian coding prototype.</p>
+</section>
 </div>
 </section>
 <section id="analisis-komunikasi" class="level2">
@@ -495,15 +569,16 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>AI digunakan setelah pengalaman berlangsung untuk membantu menyusun pengalaman ke dalam struktur portofolio Week 9 dan menguji hubungan antara current state, desired state, feature, benefit, value, serta outcome. AI tidak digunakan untuk menciptakan masukan dosen, prototype RFID, atau evidence. Saya memeriksa kembali hasilnya agar tidak menambahkan hasil pengujian, kutipan, atau kemampuan teknis yang belum dibuktikan.</p>
-</section>
 <section id="feedback-dan-tindak-lanjut" class="level2">
 <h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
 <p><strong>Feedback yang diterima:</strong> Dosen menyampaikan bahwa verifikasi GPS dan selfie masih dapat dimanipulasi. Ia menginginkan adanya perangkat keras di ruang kelas agar solusi tidak hanya mengandalkan website.</p>
 <p><strong>Adaptation/replay:</strong> Saya mengusulkan RFID dan kelompok mengubah alur presensi. Mahasiswa perlu melakukan tap kartu di kelas sebelum namanya muncul sebagai pilihan pada website dan dapat melanjutkan verifikasi selfie.</p>
-<p><strong>Next practice:</strong> Pada asistensi berikutnya, saya akan menanyakan evidence threshold secara lebih eksplisit, misalnya demonstrasi atau hasil pengujian apa yang perlu dilihat dosen agar solusi dinilai telah memenuhi desired state.</p>
+<p><strong>Persetujuan dosen:</strong> Sebelum alat dibuat, saya mengonfirmasi rencana RFID lewat chat. Dosen menjawab “oh ya boleh banget, jadi rencana nya seperti tap kartu saat masuk parkiran?” lalu “ok lanjut”. Chat lengkapnya ada di <a href="../portfolio/week-07.html">Week 7</a>.</p>
+<p><strong>Next practice:</strong> Pada asistensi berikutnya, saya akan menanyakan evidence threshold secara eksplisit, lalu membawa video uji seperti di atas sebagai buktinya.</p>
+</section>
+<section id="penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
+<p>AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya diuji pada rangkaian nyata, seperti terlihat dalam video. Revisi halaman ini dibantu AI, termasuk mendeskripsikan isi video. Saya memeriksa deskripsi itu terhadap videonya.</p>
 </section>
 <section id="self-assessment" class="level2">
 <h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
@@ -543,12 +618,12 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">2</td>
-<td>Prototype benar-benar dibuat, tetapi respons akhir dosen dan uji kelas belum terdokumentasi</td>
+<td style="text-align: right;">3</td>
+<td>Dosen menyetujui rencana RFID, prototype dibuat, dan video uji di kelas menunjukkan evidence threshold tercapai</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total: 16/20 — Kompeten.</strong></p>
+<p><strong>Total: 17/20 — Lanjut.</strong></p>
 <section id="assessment-dosen" class="level3 assessor-only">
 <h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
 <p><strong>Skor:</strong> — / 20<br>
@@ -987,6 +1062,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
   </div>
 </footer>
+<script>videojs(video_shortcode_videojs_video1);</script>
 
 
 

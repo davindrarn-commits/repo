@@ -2,7 +2,7 @@
 title: "Target–Attention Challenge"
 week: 6
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -51,7 +51,22 @@ Pesan ini tidak hanya menyatakan bahwa ada kesalahan, tetapi juga menjelaskan ev
 ![Percakapan dengan ketua kelompok mengenai pemeriksaan jawaban tugas. Nama dan informasi pribadi telah disamarkan.](evidence-week-06.png){fig-alt="Screenshot percakapan anonim dengan ketua kelompok tentang kemungkinan kesalahan jawaban tugas."}
 
 ::: {.evidence-block}
-Evidence utama adalah screenshot percakapan pribadi saya dengan ketua kelompok. Percakapan tersebut menunjukkan bahwa saya melaporkan kemungkinan kesalahan, meminta konfirmasi, dan tidak langsung menyalahkan anggota lain. Nama, foto profil, dan informasi pribadi perlu disamarkan sebelum screenshot ditampilkan dalam portofolio.
+Evidence utama adalah screenshot percakapan pribadi saya dengan ketua kelompok. Percakapan tersebut menunjukkan bahwa saya melaporkan kemungkinan kesalahan, meminta konfirmasi, dan tidak langsung menyalahkan anggota lain.
+
+**Salinan teks percakapan di atas:**
+
+| Waktu | Pengirim | Isi |
+|---|---|---|
+| 15.59 | Saya | Tangkapan layar diagram ER di diagrams.net dan dokumen deskripsi sistem "IF2040_Milestone1_K01_G08". Kalimat yang saya tandai: "Setiap alokasi juga terhubung dengan tepat satu Tempat Tidur melalui relasi MENEMPATI, sedangkan satu tempat tidur dapat dipakai pada banyak alokasi di waktu yang berbeda." |
+| 15.59 | Saya | "ini kmrn yg rapihin deskripsi sistem bukan gua, terus itu yg bener mana alokasi sama tempat tidur many to many atau many to one?" |
+| 16.05 | Ketua kelompok | "Eh iya ya" |
+
+| Bagian pesan | Fungsi dalam pitch |
+|---|---|
+| Tangkapan layar dengan kalimat yang ditandai | *Evidence*: ketua bisa melihat langsung bagian deskripsi dan diagram yang tidak cocok |
+| "bukan gua" yang merapikan deskripsi | Menjelaskan bahwa bagian itu dikerjakan anggota lain, tanpa menyebut nama |
+| "yg bener mana ... many to many atau many to one?" | Disampaikan sebagai pertanyaan, bukan tuduhan |
+| "Eh iya ya" | Signal **Attention**: ketua mengakui ada masalah dalam enam menit |
 
 Kontribusi saya terlihat dari proses membaca kembali jawaban sebelumnya, menemukan ketidaksesuaian ketika mengerjakan bagian lanjutan, dan menyampaikan masalah tersebut kepada ketua kelompok.
 :::
@@ -60,7 +75,7 @@ Kontribusi saya terlihat dari proses membaca kembali jawaban sebelumnya, menemuk
 
 Setelah menerima pesan saya, ketua kelompok memeriksa kedua jawaban untuk memastikan sumber kesalahannya. Hasil pemeriksaan menunjukkan bahwa jawaban anggota sebelumnya memang salah, bukan jawaban saya. Ketua kelompok kemudian menyampaikan masalah tersebut kepada anggota yang mengerjakannya dan meminta perbaikan.
 
-Respons ini menunjukkan bahwa state ketua kelompok berpindah dari **belum mengetahui masalah** menjadi **Attention**, karena ia mengakui bahwa masalah tersebut relevan dan perlu diperiksa. Setelah memastikan adanya kesalahan dan mengambil tindakan, responsnya juga mulai mengarah pada **Action**.
+Respons ini menunjukkan bahwa state ketua kelompok berpindah dari **belum mengetahui masalah** menjadi **Attention**. Jawabannya, "Eh iya ya", mengakui bahwa masalah tersebut relevan. Setelah memastikan adanya kesalahan dan mengambil tindakan, responsnya juga mulai mengarah pada **Action**.
 
 Anggota yang menerima informasi tersebut langsung memperbaiki jawabannya karena ia juga baru menyadari bahwa jawabannya salah. Tidak ada penolakan terhadap koreksi yang diberikan.
 
@@ -76,16 +91,16 @@ Agreement yang tercapai adalah ketua kelompok bersedia memeriksa jawaban dan men
 |---|---|
 | Person & character | Saya memilih ketua kelompok karena ia memiliki peran koordinasi dan dapat menjadi penghubung dengan anggota yang tidak terlalu dekat dengan saya. |
 | Objective & state | Objective saya adalah memastikan letak kesalahan sebelum meminta perbaikan. Ketua kelompok awalnya belum mengetahui masalah, lalu mengakui relevansinya setelah memeriksa jawaban. |
-| Repertoire & language | Saya menggunakan pesan pribadi dan menyampaikan masalah sebagai temuan yang masih perlu dikonfirmasi. Bahasa tersebut membantu menghindari tuduhan langsung. |
+| Repertoire & language | Saya menggunakan pesan pribadi, melampirkan bagian yang bermasalah, dan menyampaikan masalah sebagai pertanyaan many-to-many atau many-to-one. Bahasa tersebut membantu menghindari tuduhan langsung. |
 | Response & adaptation | Ketua kelompok menanggapi dengan melakukan pemeriksaan. Saya mempertahankan sikap terbuka terhadap kemungkinan bahwa jawaban saya sendiri yang salah. |
 | Agreement/action | Ketua kelompok menyampaikan hasil pemeriksaan kepada anggota terkait, kemudian anggota tersebut langsung memperbaiki jawabannya. |
 | Relationship outcome | Masalah dapat diselesaikan melalui koordinasi ketua kelompok tanpa konflik langsung dengan anggota yang melakukan kesalahan. |
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Tidak ada feedback formal. Namun, tindakan ketua kelompok yang bersedia memeriksa jawaban serta respons anggota yang langsung melakukan perbaikan menunjukkan bahwa masalah berhasil disampaikan dengan cukup jelas.
+**Feedback yang diterima:** Ketua kelompok menjawab "Eh iya ya" enam menit setelah pesan dikirim. Tindakan ketua kelompok yang bersedia memeriksa jawaban serta respons anggota yang langsung melakukan perbaikan menunjukkan bahwa masalah berhasil disampaikan dengan cukup jelas.
 
-**Adaptation/replay:** Jika mengulang situasi ini, saya akan tetap meminta konfirmasi sebelum menyimpulkan siapa yang salah. Saya juga dapat menyertakan bagian jawaban yang bermasalah dan alasan singkat mengapa bagian tersebut tidak sesuai agar proses pemeriksaan menjadi lebih cepat.
+**Adaptation/replay:** Jika mengulang situasi ini, saya akan tetap meminta konfirmasi sebelum menyimpulkan siapa yang salah. Saya akan tetap melampirkan bagian yang bermasalah seperti di chat ini, lalu menambahkan satu kalimat alasan mengapa relasinya tidak cocok.
 
 **Next practice:** Saya akan berlatih menyampaikan koreksi secara langsung tetapi tetap sopan kepada anggota yang bersangkutan, terutama dengan berfokus pada evidence dan memberikan ruang bagi orang tersebut untuk memeriksa jawabannya sendiri.
 
@@ -95,11 +110,11 @@ Agreement yang tercapai adalah ketua kelompok bersedia memeriksa jawaban dan men
 |---|---:|---|
 | Person & Character | 3 | Ketua kelompok dipilih berdasarkan peran koordinasi dan hubungan antaranggota |
 | Objective & State | 3 | Objective dan perubahan state ketua kelompok dapat diidentifikasi |
-| Repertoire, Language & AI | 3 | Pesan disampaikan sebagai permintaan konfirmasi dan penggunaan AI dijelaskan |
+| Repertoire, Language & AI | 4 | Bagian yang bermasalah dilampirkan, pesan dibingkai sebagai pertanyaan tanpa menyebut nama, dan alasan memilih ketua sebagai jalur dijelaskan |
 | Response & Adaptation | 3 | Respons diperiksa dan saya terbuka terhadap kemungkinan jawaban saya yang salah |
 | Agreement, Action & Relationship | 4 | Pemeriksaan menghasilkan perbaikan konkret tanpa menimbulkan konflik |
 
-**Total: 16/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

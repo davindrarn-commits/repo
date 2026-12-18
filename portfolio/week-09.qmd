@@ -2,10 +2,12 @@
 title: "Desire-State Communication"
 week: 9
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
+resources:
+  - evidence-week-09.mov
 ---
 
 ## Kompetensi target
@@ -67,14 +69,38 @@ Adaptasi ini bersifat substantif karena masukan dosen mengubah arsitektur solusi
 
 ## Risk dan evidence
 
-Risiko utama yang diidentifikasi dosen adalah manipulasi GPS dan selfie. RFID digunakan sebagai safeguard tambahan dengan menempatkan satu tahap verifikasi pada perangkat fisik di ruang kelas. Meskipun demikian, prototype RFID bukan jaminan bahwa semua bentuk kecurangan dapat dihilangkan. Sistem juga masih perlu diuji lebih lanjut untuk menilai keandalan pembacaan kartu, integrasi data, dan penggunaan pada situasi kelas yang sebenarnya.
+Risiko utama yang diidentifikasi dosen adalah manipulasi GPS dan selfie. RFID digunakan sebagai safeguard tambahan dengan menempatkan satu tahap verifikasi pada perangkat fisik di ruang kelas. Prototype ini mengurangi satu celah, tetapi tidak menghilangkan semua bentuk kecurangan.
 
 ::: {.evidence-block}
 Evidence utama adalah foto kelompok saat mendemonstrasikan prototype perangkat RFID yang terhubung dengan laptop dan website. Foto tersebut membuktikan bahwa masukan dosen menghasilkan perubahan nyata dalam bentuk integrasi hardware dan software, bukan hanya tambahan ide dalam laporan.
 
 ![Demonstrasi prototype RFID yang terhubung dengan laptop dan website sebagai bagian dari sistem presensi.](evidence-week-09.jpg){fig-alt="Foto anggota kelompok mendemonstrasikan prototype RFID, laptop, dan tampilan website presensi." width="65%"}
 
-Jika tersedia, evidence dapat diperkuat dengan foto kartu saat ditempelkan pada reader dan screenshot website yang menunjukkan nama mahasiswa muncul setelah tap berhasil. Identitas mahasiswa, nomor kartu, dan informasi pribadi perlu disamarkan.
+### Video uji tap kartu
+
+Menurut tanggal file, video berikut direkam pada 22 Mei 2026 di ruang kelas, tiga hari sebelum deadline proyek. Video ini menguji evidence threshold yang ditetapkan sebelumnya: kartu terbaca oleh perangkat dan nama mahasiswa tercatat setelah tap.
+
+{{< video evidence-week-09.mov >}}
+
+**Isi video (sekitar 9 detik):**
+
+| Detik | Yang terlihat |
+|---|---|
+| 0–1 | Seorang anggota kelompok memegang kartu RFID di ruang kelas. |
+| 3–4 | Kartu didekatkan ke reader RFID-RC522. Layar LCD menampilkan "Processing...". |
+| 4–5 | Layar LCD berubah menjadi "Data Berhasil dibaca". |
+| 6–7 | Kamera berpindah ke laptop. |
+| 8–9 | Laptop membuka Google Sheets bernama "PRESENCE". Baris pertama berisi NIM dan nama Grasella dengan keterangan "Sudah Tap". |
+
+![Kartu didekatkan ke reader dan LCD menampilkan "Processing...".](evidence-week-09-tap.jpg){width="32%"}
+![LCD menampilkan "Data Berhasil dibaca".](evidence-week-09-lcd.jpg){width="32%"}
+![Data tap tercatat di spreadsheet PRESENCE dengan keterangan "Sudah Tap".](evidence-week-09-sheet.jpg){width="32%"}
+
+| Evidence threshold | Hasil dalam video |
+|---|---|
+| Kartu dapat dibaca perangkat RFID | **Tercapai.** LCD menampilkan "Data Berhasil dibaca". |
+| Hasil tap membuat nama mahasiswa tersedia untuk presensi | **Tercapai.** Nama dan keterangan "Sudah Tap" masuk ke data presensi. Website memakai data ini untuk menampilkan nama sebagai pilihan presensi. |
+| Uji dilakukan di ruang kelas | **Tercapai.** Video direkam di ruang kelas dengan meja dan kursi kuliah. |
 
 Kontribusi saya adalah mengusulkan penggunaan RFID, mengerjakan interface website, dan membantu sebagian coding prototype.
 :::
@@ -96,7 +122,13 @@ Kontribusi saya adalah mengusulkan penggunaan RFID, mengerjakan interface websit
 
 **Adaptation/replay:** Saya mengusulkan RFID dan kelompok mengubah alur presensi. Mahasiswa perlu melakukan tap kartu di kelas sebelum namanya muncul sebagai pilihan pada website dan dapat melanjutkan verifikasi selfie.
 
-**Next practice:** Pada asistensi berikutnya, saya akan menanyakan evidence threshold secara lebih eksplisit, misalnya demonstrasi atau hasil pengujian apa yang perlu dilihat dosen agar solusi dinilai telah memenuhi desired state.
+**Persetujuan dosen:** Sebelum alat dibuat, saya mengonfirmasi rencana RFID lewat chat. Dosen menjawab "oh ya boleh banget, jadi rencana nya seperti tap kartu saat masuk parkiran?" lalu "ok lanjut". Chat lengkapnya ada di [Week 7](week-07.qmd).
+
+**Next practice:** Pada asistensi berikutnya, saya akan menanyakan evidence threshold secara eksplisit, lalu membawa video uji seperti di atas sebagai buktinya.
+
+## Penggunaan AI
+
+AI membantu kelompok menulis kode website dan mengerjakan perangkat RFID. Hasilnya diuji pada rangkaian nyata, seperti terlihat dalam video. Revisi halaman ini dibantu AI, termasuk mendeskripsikan isi video. Saya memeriksa deskripsi itu terhadap videonya.
 
 ## Self-assessment
 
@@ -106,9 +138,9 @@ Kontribusi saya adalah mengusulkan penggunaan RFID, mengerjakan interface websit
 | Objective & State | 4 | Current state, gap, desired state, dan risiko dapat dibedakan dengan jelas |
 | Repertoire, Language & AI | 3 | Value chain diperlakukan sebagai hypothesis dan batas prototype dinyatakan |
 | Response & Adaptation | 4 | Concern dosen mengubah solusi dari website menjadi integrasi RFID dan website |
-| Agreement, Action & Relationship | 2 | Prototype benar-benar dibuat, tetapi respons akhir dosen dan uji kelas belum terdokumentasi |
+| Agreement, Action & Relationship | 3 | Dosen menyetujui rencana RFID, prototype dibuat, dan video uji di kelas menunjukkan evidence threshold tercapai |
 
-**Total: 16/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen

@@ -2,7 +2,7 @@
 title: "Problem–Solution Interest Pitch"
 week: 7
 status: "Selesai"
-self_score: "16/20"
+self_score: "17/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -53,9 +53,35 @@ Kami memulai dari masalah titip absen, lalu menjelaskan alur lokasi dan selfie. 
 |---|---|
 | **Yang terjadi** | Dosen menanyakan presensi dari luar ITB saat asistensi |
 | **Tafsiran saya** | Dosen sudah masuk ke **Interest**, karena pertanyaannya tentang cara kerja dan kecocokan solusi. Concern-nya adalah keandalan verifikasi lokasi |
-| **Yang belum pasti** | Kami tidak menanyakan balik alasan di balik pertanyaan itu, sehingga concern tersebut belum dikonfirmasi langsung saat itu |
+| **Konfirmasi dosen** | Concern tentang manipulasi GPS dan *selfie* dikonfirmasi dosen secara tertulis sebelum alat dibuat (lihat chat di bawah) |
 
-Tafsiran tersebut didukung oleh kejadian berikutnya. Pada asistensi setelahnya, dosen menyampaikan bahwa GPS dan selfie masih dapat dimanipulasi ([Week 9](week-09.qmd)). Ini menunjukkan bahwa keandalan verifikasi memang menjadi perhatiannya. Interest tersebut belum berarti dosen menyetujui solusi kami.
+Pada asistensi setelahnya, dosen menyampaikan bahwa GPS dan selfie masih dapat dimanipulasi ([Week 9](week-09.qmd)).
+
+### Konfirmasi concern dari dosen
+
+Sebelum kelompok membuat alat, saya mengirim pesan kepada dosen untuk mengonfirmasi pembacaan kami atas concern-nya dan rencana solusinya.
+
+![Chat konfirmasi rencana RFID dengan dosen PRD.](evidence-week-07-dosen.jpg){fig-alt="Saya menyampaikan rencana RFID untuk menghindari manipulasi GPS dan selfie. Dosen menjawab boleh banget, bertanya apakah seperti tap kartu saat masuk parkiran, lalu menulis ok lanjut." width="50%"}
+
+**Salinan teks chat di atas:**
+
+| Waktu | Pengirim | Pesan |
+|---|---|---|
+| 13.21 | Saya | "Selamat siang pak, perkenalkan saya Davindra Rasya Nugroho dengan NIM 18225075 kelompok 8 kelas K1. Izin mengonfirmasi kelompok kami berencana untuk menggunakan validasi RFID untuk menghindari manipulasi GPS dan selfie sesuai dengan asistensi terakhir kami pak. Terimakasih sebelumnya🙏🏻" |
+| 15.11 | Dosen | "selamat siang" |
+| 15.12 | Dosen | "oh ya boleh banget, jadi rencana nya seperti tap kartu saat masuk parkiran?" |
+| 15.20 | Saya | "betul pak" |
+| 15.20 | Saya | "nanti nama nya akan muncul di website kami" |
+| 16.01 | Dosen | "ok lanjut" |
+| 16.10 | Saya | "baik pak terimakasih, untuk modul-modul yang dibutuhkan kira-kira apa saja ya pak?" (pesan terpotong di gambar) |
+
+| Yang ingin dikonfirmasi | Jawaban dosen |
+|---|---|
+| Concern-nya adalah manipulasi GPS dan *selfie* | Pernyataan ini diterima tanpa koreksi: "oh ya boleh banget" |
+| RFID sebagai solusi | Disetujui, lalu ditutup dengan "ok lanjut" |
+| Cara kerja solusi | Dosen bertanya untuk memastikan: "seperti tap kartu saat masuk parkiran?" Saya menjawab bahwa nama akan muncul di website |
+
+Concern dosen terkonfirmasi oleh dosen sendiri secara tertulis, dan konfirmasi itu terjadi sebelum kelompok membeli komponen dan merakit alat.
 
 ## Agreement dan action
 
@@ -74,16 +100,17 @@ Anggota C juga ingin memegang interface, tetapi kemudian melihat bahwa bagian it
 
 ### Kriteria bukti dari dosen
 
-Kelompok tidak meminta dosen menetapkan kriteria bukti secara eksplisit setelah asistensi pertama. Kriteria itu baru menjadi lebih jelas melalui respons dosen pada asistensi berikutnya.
+Kriteria bukti menjadi jelas melalui respons dosen pada asistensi dan konfirmasi tertulis.
 
 | Tahap | Kriteria yang dipahami kelompok | Tanggapan dosen |
 |---|---|---|
 | Asistensi pertama | Sistem harus bekerja ketika presensi dicoba dari luar ITB | Diajukan sebagai pertanyaan |
-| Setelah validasi dan tes | Presensi di luar radius ditolak | Hasil ditunjukkan, tetapi pernyataan bahwa bukti sudah cukup tidak tercatat |
+| Setelah validasi dan tes | Presensi di luar radius ditolak | Hasil ditunjukkan kepada dosen |
 | Asistensi berikutnya | GPS dan selfie saja belum cukup; perlu perangkat fisik di kelas | Dosen mengoreksi dan menambah kebutuhan ([Week 9](week-09.qmd)) |
+| Konfirmasi tertulis | Tap RFID untuk menghindari manipulasi GPS dan *selfie* | "oh ya boleh banget" dan "ok lanjut" |
 | Tindak lanjut | Tap RFID menjadi tahap sebelum presensi di website | Prototype dibuat dan didemonstrasikan ([Week 9](week-09.qmd) dan [Week 10](week-10.qmd)) |
 
-Dengan demikian, tindak lanjut tidak hanya berasal dari kesepakatan antaranggota. Dosen ikut membentuk kriteria melalui koreksinya. Kelemahannya, kami menafsirkan sendiri arti "cukup" di antara dua asistensi dan tidak menyepakati waktu peninjauan secara tertulis.
+Dengan demikian, tindak lanjut tidak hanya berasal dari kesepakatan antaranggota. Dosen ikut membentuk kriteria melalui koreksinya.
 
 ## Evidence
 
@@ -122,7 +149,7 @@ Satu pengujian ini menunjukkan bahwa sistem mengenali lokasi di luar radius pada
 4. Pada asistensi berikutnya, muncul concern bahwa GPS dan selfie masih bisa dimanipulasi.
 5. Saya mengusulkan RFID dan kelompok membuat prototype-nya ([Week 9](week-09.qmd) dan [Week 10](week-10.qmd)).
 
-Kami menanggapi pertanyaan dosen dengan pekerjaan dan pengujian, bukan hanya mengulang penjelasan. Saya tidak memiliki catatan tanggal maupun reaksi spesifik dosen ketika melihat hasil tes.
+Kami menanggapi pertanyaan dosen dengan pekerjaan dan pengujian, bukan hanya mengulang penjelasan.
 
 **Trade-off:** Validasi koordinat dapat berjalan melalui website tanpa perangkat tambahan, tetapi bergantung pada lokasi yang dikirim ponsel. RFID menambah tahap fisik di kelas, tetapi membutuhkan komponen dan perakitan. Kartu yang terbaca juga belum memastikan siapa yang membawanya.
 
@@ -153,11 +180,9 @@ Interest tidak selalu muncul dari penjelasan yang sama. Bagi dosen, value utaman
 
 Pertanyaan pertama mengonfirmasi concern sebelum kelompok memilih solusi. Pertanyaan kedua memperjelas bukti yang diminta dan waktu peninjauannya.
 
-**Contoh pesan konfirmasi setelah asistensi (latihan, tidak dikirim saat itu):**
+**Pesan konfirmasi yang benar-benar dikirim:** Setelah asistensi yang membahas manipulasi GPS dan *selfie*, saya mengonfirmasi concern dan rencana RFID kepada dosen lewat chat. Dosen menjawab "oh ya boleh banget" dan "ok lanjut" (lihat bagian Konfirmasi concern dari dosen).
 
-> "Selamat siang, Pak. Berdasarkan asistensi tadi, kami akan menguji presensi di dalam dan di luar radius kelas. Apakah bukti itu sudah sesuai, atau ada kondisi lain yang perlu diuji sebelum asistensi berikutnya?"
-
-**Next practice:** Setelah asistensi, saya akan mengirim pesan konfirmasi seperti di atas, lalu menulis owner, deadline, dan bukti yang harus dibawa pada pertemuan berikutnya.
+**Next practice:** Saya akan mengirim konfirmasi seperti itu sejak asistensi pertama, tidak hanya setelah solusi dipilih, lalu menulis owner, deadline, dan bukti yang harus dibawa pada pertemuan berikutnya.
 
 ## Penggunaan AI
 
@@ -168,12 +193,12 @@ Dalam proyek, AI membantu coding website dan pengerjaan hardware RFID. AI tidak 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
 | Person & Character | 3 | Peran dosen sebagai pembimbing dan penilai dihubungkan dengan pertanyaannya |
-| Objective & State | 3 | Interest dibedakan dari persetujuan, dan bagian yang belum pasti dinyatakan |
+| Objective & State | 3 | Interest dibedakan dari persetujuan, dan concern dosen dikonfirmasi tertulis |
 | Repertoire, Language & AI | 3 | Penjelasan dan pengujian mengikuti pertanyaan dosen; penggunaan AI dijelaskan |
 | Response & Adaptation | 4 | Pertanyaan dosen menghasilkan validasi dan pengujian, lalu concern berikutnya menghasilkan RFID |
-| Agreement, Action & Relationship | 3 | Owner dan action terlihat dalam chat, dengan batas authority dan deadline dinyatakan |
+| Agreement, Action & Relationship | 4 | Owner dan action terlihat dalam chat kelompok. Pemegang authority, yaitu dosen, mengonfirmasi concern dan menyetujui RFID secara tertulis sebelum alat dibuat |
 
-**Total: 16/20 — Kompeten.**
+**Total: 17/20 — Lanjut.**
 
 ::: {.assessor-only}
 ### Assessment dosen
